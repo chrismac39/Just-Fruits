@@ -380,92 +380,92 @@ listed areas; those cells show the exact scope ID.
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Tecuci (`tecuci`) | Bârlad (`barlad_province`) | Moldavia (`moldavia_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Dorohoi (`dorohoi`) | Dorohoi (`dorohei_province`) | Moldavia (`moldavia_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Târgu Lǎpuşnei (`targu_lapusnei`) | Orhei (`orhei_province`) | Moldavia (`moldavia_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Starý Tekov (`stary_tekov`) | Hont (`hont_province`) | Slovakia (`slovakia_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Gemer (`gemer`) | Nógrád (`nograd_province`) | Slovakia (`slovakia_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Nógrád (`nograd`) | Nógrád (`nograd_province`) | Slovakia (`slovakia_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Nitra (`nitra`) | Pozsony (`pozsony_province`) | Slovakia (`slovakia_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Lipova (`lipova`) | Zaránd (`zarand_hun_province`) | South Alföld (`south_alfold_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Kalocsa (`kalocsa`) | Fejér (`fejer_province`) | Transdanubia (`transdanubia_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `zalaegerszeg` | Zala (`zala_province`) | Transdanubia (`transdanubia_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Târgoviște (`targoviste`) | North Muntenia (`north_muntenia_province`) | Wallachia (`wallachia_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Tecuci (`tecuci`) | Bârlad (`barlad_province`) | Moldavia (`moldavia_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Dorohoi (`dorohoi`) | Dorohoi (`dorohei_province`) | Moldavia (`moldavia_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Târgu Lǎpuşnei (`targu_lapusnei`) | Orhei (`orhei_province`) | Moldavia (`moldavia_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Starý Tekov (`stary_tekov`) | Hont (`hont_province`) | Slovakia (`slovakia_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Gemer (`gemer`) | Nógrád (`nograd_province`) | Slovakia (`slovakia_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Nógrád (`nograd`) | Nógrád (`nograd_province`) | Slovakia (`slovakia_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Nitra (`nitra`) | Pozsony (`pozsony_province`) | Slovakia (`slovakia_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Lipova (`lipova`) | Zaránd (`zarand_hun_province`) | South Alföld (`south_alfold_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Kalocsa (`kalocsa`) | Fejér (`fejer_province`) | Transdanubia (`transdanubia_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| `zalaegerszeg` | Zala (`zala_province`) | Transdanubia (`transdanubia_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Târgoviște (`targoviste`) | North Muntenia (`north_muntenia_province`) | Wallachia (`wallachia_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
 
 ### Caucasus (`caucasus_region`) ? 4 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Kumayri (`kumayri`) | Ani (`ani_province`) | Armenia (`armenia_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Hizan (`hizan`) | Bitlis (`bitlis_province`) | Armenian Highlands (`armenian_highlands_area`) | `continental` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Tsalenjikha (`tsalenjikha`) | Samegrelo (`samegrelo_province`) | Georgia (`georgia_area`) | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Ardahan (`ardahan`) | Samtskhe (`samtskhe_province`) | Georgia (`georgia_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Kumayri (`kumayri`) | Ani (`ani_province`) | Armenia (`armenia_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Hizan (`hizan`) | Bitlis (`bitlis_province`) | Armenian Highlands (`armenian_highlands_area`) | `continental` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Tsalenjikha (`tsalenjikha`) | Samegrelo (`samegrelo_province`) | Georgia (`georgia_area`) | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Ardahan (`ardahan`) | Samtskhe (`samtskhe_province`) | Georgia (`georgia_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
 
 ### Central Africa (`central_africa_region`) ? 8 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Poli (`poli`) | Eastern Adamawa (`eastern_adamawa_province`) | Adamawa (`adamawa_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Dungu (`dungu`) | Bomokandi (`bomokandi_province`) | Central Africa (`central_africa_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Gbabiri (`gbabiri`) | Bouar (`bouar_province`) | Central Africa (`central_africa_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Bria (`bria`) | Ouaka (`ouaka_province`) | Central Africa (`central_africa_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Sanaga (`sanaga`) | Sanaga (`sanaga_province`) | Central Africa (`central_africa_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Seke Gabun (`seke_gabun`) | Moyen Ogoowe (`moyen_ogoowe_province`) | North Gabun (`north_gabun_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Ngume (`ngume`) | Ogoowe Benje (`ogoowe_benje_province`) | North Gabun (`north_gabun_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Mai-Ndombe (`mai_ndombe`) | East Lekumu (`east_lekumu_province`) | South Gabun (`south_gabun_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Poli (`poli`) | Eastern Adamawa (`eastern_adamawa_province`) | Adamawa (`adamawa_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Dungu (`dungu`) | Bomokandi (`bomokandi_province`) | Central Africa (`central_africa_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Gbabiri (`gbabiri`) | Bouar (`bouar_province`) | Central Africa (`central_africa_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
+| Bria (`bria`) | Ouaka (`ouaka_province`) | Central Africa (`central_africa_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Sanaga (`sanaga`) | Sanaga (`sanaga_province`) | Central Africa (`central_africa_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Seke Gabun (`seke_gabun`) | Moyen Ogoowe (`moyen_ogoowe_province`) | North Gabun (`north_gabun_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
+| Ngume (`ngume`) | Ogoowe Benje (`ogoowe_benje_province`) | North Gabun (`north_gabun_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
+| Mai-Ndombe (`mai_ndombe`) | East Lekumu (`east_lekumu_province`) | South Gabun (`south_gabun_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
 
 ### Central America (`central_america_region`) ? 9 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Nagarando (`nagarando`) | Imabite (`imabite_province`) | Imabite (`imabite_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Nacaome (`nacaome`) | Choluteca (`choluteca_province`) | Kuskatan (`kuskatan_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Papayeca (`papayeca`) | Pech (`pech_province`) | Kuskatan (`kuskatan_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Coctu (`coctu`) | Boruca (`boruca_province`) | Nekokiaw (`nekokiaw_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Chuchures (`chuchures`) | Panama (`panama_province`) | Panama (`panama_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Escoria (`escoria`) | Parita (`parita_province`) | Panama (`panama_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Tariaca (`tariaca`) | Tariaca (`tariaca_province`) | Panama (`panama_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Terbi (`terbi`) | Tariaca (`tariaca_province`) | Panama (`panama_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Seibal (`ceibal`) | Seibal (`ceibal_province`) | Peten (`peten_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Nagarando (`nagarando`) | Imabite (`imabite_province`) | Imabite (`imabite_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_tropical_orchard` |  |
+| Nacaome (`nacaome`) | Choluteca (`choluteca_province`) | Kuskatan (`kuskatan_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_tropical_orchard` |  |
+| Papayeca (`papayeca`) | Pech (`pech_province`) | Kuskatan (`kuskatan_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `pineapple` |  |
+| Coctu (`coctu`) | Boruca (`boruca_province`) | Nekokiaw (`nekokiaw_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Chuchures (`chuchures`) | Panama (`panama_province`) | Panama (`panama_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `pineapple` |  |
+| Escoria (`escoria`) | Parita (`parita_province`) | Panama (`panama_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `america_tropical_orchard` |  |
+| Tariaca (`tariaca`) | Tariaca (`tariaca_province`) | Panama (`panama_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `pineapple` |  |
+| Terbi (`terbi`) | Tariaca (`tariaca_province`) | Panama (`panama_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `america_tropical_orchard` |  |
+| Seibal (`ceibal`) | Seibal (`ceibal_province`) | Peten (`peten_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `america_tropical_orchard` |  |
 
 ### Central India (`central_india_region`) ? 1 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Akola (`akola`) | Lower Vidarbha (`lower_vidarbha`) | Vidarbha (`vidarbha_area`) | `hot_semi_arid` | `farmland` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Akola (`akola`) | Lower Vidarbha (`lower_vidarbha`) | Vidarbha (`vidarbha_area`) | `hot_semi_arid` | `farmland` | `fruit` | `fruit` | ? | `fruit` | `mango` |  |
 
 ### Chaco (`chaco_region`) ? 12 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Totobiegosode (`totobiegosode`) | Ayoreo (`ayoreo_province`) | Ayoreo (`ayoreo_area`) | `arid` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Tunupegosode (`tunupegosode`) | Ayoreo (`ayoreo_province`) | Ayoreo (`ayoreo_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Enxet (`enxet`) | Enlhet (`enlhet_province`) | Ayoreo (`ayoreo_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Nenlhet (`nenlhet`) | Enlhet (`enlhet_province`) | Ayoreo (`ayoreo_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Tapiete (`tapiete`) | Lumnanas (`lumnanas_province`) | Ayoreo (`ayoreo_area`) | `arid` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Qom Caia (`qom_caia`) | Chipion (`chipion_province`) | Moqoit (`moqoit_area`) | `subtropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Cuareim (`cuareim`) | Ibera (`ibera_province`) | Moqoit (`moqoit_area`) | `subtropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Pairindi (`pairindi`) | Ibera (`ibera_province`) | Moqoit (`moqoit_area`) | `subtropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Uruguay (`uruguay`) | Ibera (`ibera_province`) | Moqoit (`moqoit_area`) | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Qollaxalec (`qollaxalec`) | Moqoit (`moqoit_province`) | Moqoit (`moqoit_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Niyaj (`niyaj`) | Wichi (`wichi_province`) | Moqoit (`moqoit_area`) | `arid` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Takuru Puku (`takuru_puku`) | Paraguay (`paraguay_province`) | Paraguay (`paraguay_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Totobiegosode (`totobiegosode`) | Ayoreo (`ayoreo_province`) | Ayoreo (`ayoreo_area`) | `arid` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_tropical_orchard` |  |
+| Tunupegosode (`tunupegosode`) | Ayoreo (`ayoreo_province`) | Ayoreo (`ayoreo_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_tropical_orchard` |  |
+| Enxet (`enxet`) | Enlhet (`enlhet_province`) | Ayoreo (`ayoreo_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_tropical_orchard` |  |
+| Nenlhet (`nenlhet`) | Enlhet (`enlhet_province`) | Ayoreo (`ayoreo_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_tropical_orchard` |  |
+| Tapiete (`tapiete`) | Lumnanas (`lumnanas_province`) | Ayoreo (`ayoreo_area`) | `arid` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_tropical_orchard` |  |
+| Qom Caia (`qom_caia`) | Chipion (`chipion_province`) | Moqoit (`moqoit_area`) | `subtropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `america_tropical_orchard` |  |
+| Cuareim (`cuareim`) | Ibera (`ibera_province`) | Moqoit (`moqoit_area`) | `subtropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `america_tropical_orchard` |  |
+| Pairindi (`pairindi`) | Ibera (`ibera_province`) | Moqoit (`moqoit_area`) | `subtropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `america_tropical_orchard` |  |
+| Uruguay (`uruguay`) | Ibera (`ibera_province`) | Moqoit (`moqoit_area`) | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `america_tropical_orchard` |  |
+| Qollaxalec (`qollaxalec`) | Moqoit (`moqoit_province`) | Moqoit (`moqoit_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_tropical_orchard` |  |
+| Niyaj (`niyaj`) | Wichi (`wichi_province`) | Moqoit (`moqoit_area`) | `arid` | `forest` | `fruit` | `fruit` | ? | `fruit` | `pineapple` |  |
+| Takuru Puku (`takuru_puku`) | Paraguay (`paraguay_province`) | Paraguay (`paraguay_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `pineapple` |  |
 
 ### Colombia (`colombia_region`) ? 11 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Iscuande (`iscuande`) | `tumaco_province` | `caly_area` | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Nirgua (`nirgua`) | `nirgua_province` | `caracas_area` | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Demerara (`demerara`) | `essequibo_province` | `guayana_area` | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Waini (`waini`) | `guayana_province` | `guayana_area` | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Iaremappo (`iaremappo`) | `paramaribo_province` | `guayana_area` | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Ndyuka (`ndyuka`) | `paramaribo_province` | `guayana_area` | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Palikur (`palikur`) | `paramaribo_province` | `guayana_area` | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Turuepano (`turuepano`) | `karu_pana_province` | `orinucu_area` | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Chayrama (`chayrama`) | `magdalena_province` | `sinu_area` | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Necocli (`necocli`) | `sinu_province` | `sinu_area` | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Jauregui (`jauregui`) | `suchiimma_province` | `suchiimma_area` | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Iscuande (`iscuande`) | `tumaco_province` | `caly_area` | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Nirgua (`nirgua`) | `nirgua_province` | `caracas_area` | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `pineapple` |  |
+| Demerara (`demerara`) | `essequibo_province` | `guayana_area` | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `pineapple` |  |
+| Waini (`waini`) | `guayana_province` | `guayana_area` | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `pineapple` |  |
+| Iaremappo (`iaremappo`) | `paramaribo_province` | `guayana_area` | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `pineapple` |  |
+| Ndyuka (`ndyuka`) | `paramaribo_province` | `guayana_area` | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `america_tropical_orchard` |  |
+| Palikur (`palikur`) | `paramaribo_province` | `guayana_area` | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `america_tropical_orchard` |  |
+| Turuepano (`turuepano`) | `karu_pana_province` | `orinucu_area` | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `pineapple` |  |
+| Chayrama (`chayrama`) | `magdalena_province` | `sinu_area` | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `pineapple` |  |
+| Necocli (`necocli`) | `sinu_province` | `sinu_area` | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `pineapple` |  |
+| Jauregui (`jauregui`) | `suchiimma_province` | `suchiimma_area` | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `pineapple` |  |
 
 ### Crescent (`crescent_region`) ? 14 locations
 
@@ -808,7 +808,7 @@ listed areas; those cells show the exact scope ID.
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Patos (`patos`) | Jacui (`jacui_province`) | Pampa (`pampa_area`) | `subtropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Yaros (`yaros`) | La Plata (`la_plata_province`) | Pampa (`pampa_area`) | `subtropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Yaros (`yaros`) | La Plata (`la_plata_province`) | Pampa (`pampa_area`) | `subtropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `pineapple` |  |
 | Chivilco (`chivilco`) | Rangkullmapu (`rangkullmapu_province`) | Pampa (`pampa_area`) | `subtropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
 | Gaiman (`gaiman`) | Chadimapu (`chadimapu_province`) | Puelmapu (`puelmapu_area`) | `cold_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
 
