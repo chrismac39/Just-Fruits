@@ -105,6 +105,26 @@ The specific locations and their final RGO assignments require a separate
 geographic review; these categories do not by themselves authorize a
 location-by-location change.
 
+## Food-output balancing direction
+
+The grouped Eurasian orchard RGOs should provide more food than the
+standalone prestige-fruit RGOs and the broad `africa_orchard` and
+`america_tropical_orchard` categories. This is a starting-date abstraction of
+differences in agricultural intensity, orchard management, and supporting
+production systems rather than a claim that the represented African or
+American societies lacked agriculture.
+
+`asia_tropical_orchard` is the exception among the broad regional orchard
+categories: its food output should be comparable to the grouped Eurasian
+orchards. It represents highly productive tropical cultivation and
+agroforestry supporting a wide variety of fruit crops.
+
+Later events or decisions associated with the Columbian Exchange should allow
+appropriate African and American orchard systems to improve their food
+productivity as crop exchange and more intensive agricultural management
+develop. The exact starting outputs, improved outputs, progression mechanics,
+and balance values remain intentionally undecided.
+
 ## Crop diffusion and RGO switching
 
 Just Fruits should provide specific player-facing options for switching

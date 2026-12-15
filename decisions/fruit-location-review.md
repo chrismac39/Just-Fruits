@@ -471,38 +471,38 @@ listed areas; those cells show the exact scope ID.
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Abdas (`abdas`) | Basra (`basra_province`) | Irâk al-'Arabi (`iraq_arabi_area`) | `arid` | `desert` | `clay` | `fruit` | ? | `fruit` |  |  |
-| Akre (`akre`) | Garmian (`garmian_province`) | Irâk al-'Arabi (`iraq_arabi_area`) | `mediterranean` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Karbala (`karbala`) | Al-Kufa (`kufa_province`) | Irâk al-'Arabi (`iraq_arabi_area`) | `arid` | `farmland` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Kirkuk (`kirkuk`) | Safhat al-Jibal (`safhat_jibal_province`) | Irâk al-'Arabi (`iraq_arabi_area`) | `hot_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Ukbara (`ukbara`) | Samarra (`samarra_province`) | Irâk al-'Arabi (`iraq_arabi_area`) | `arid` | `farmland` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `anah` | Al-Furat (`furat_province`) | Jazira (`jazira_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Tal Afar (`tal_afar`) | Mosul (`mosul_province`) | Jazira (`jazira_area`) | `hot_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Raqqa (`raqqa`) | Ar-Raqqah (`raqqa_province`) | Jazira (`jazira_area`) | `hot_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `sukhnah` | Deir ez-Zor (`deir_province`) | Levant (`levant_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Jaffa (`jaffa`) | Filastin (`filastin_province`) | Levant (`levant_area`) | `mediterranean` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `dara` | Al-Hawran (`hawran_province`) | Levant (`levant_area`) | `mediterranean` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `masyaf` | Hims (`hims_province`) | Levant (`levant_area`) | `mediterranean` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `baalbek` | Libnan (`lebanon_province`) | Levant (`levant_area`) | `mediterranean` | `farmland` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `qaryatayn` | Tadmur (`tadmur_province`) | Levant (`levant_area`) | `cold_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Abdas (`abdas`) | Basra (`basra_province`) | Irâk al-'Arabi (`iraq_arabi_area`) | `arid` | `desert` | `clay` | `fruit` | ? | `fruit` | `datepalm` |  |
+| Akre (`akre`) | Garmian (`garmian_province`) | Irâk al-'Arabi (`iraq_arabi_area`) | `mediterranean` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| Karbala (`karbala`) | Al-Kufa (`kufa_province`) | Irâk al-'Arabi (`iraq_arabi_area`) | `arid` | `farmland` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| Kirkuk (`kirkuk`) | Safhat al-Jibal (`safhat_jibal_province`) | Irâk al-'Arabi (`iraq_arabi_area`) | `hot_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| Ukbara (`ukbara`) | Samarra (`samarra_province`) | Irâk al-'Arabi (`iraq_arabi_area`) | `arid` | `farmland` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| `anah` | Al-Furat (`furat_province`) | Jazira (`jazira_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| Tal Afar (`tal_afar`) | Mosul (`mosul_province`) | Jazira (`jazira_area`) | `hot_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| Raqqa (`raqqa`) | Ar-Raqqah (`raqqa_province`) | Jazira (`jazira_area`) | `hot_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| `sukhnah` | Deir ez-Zor (`deir_province`) | Levant (`levant_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `wheat` | Swap the local fruit assignment to Deir ez-Zor (`deir_ez_zor`), replacing Deir ez-Zor's effective-start `wheat` with `citrus_orchard`. |
+| Jaffa (`jaffa`) | Filastin (`filastin_province`) | Levant (`levant_area`) | `mediterranean` | `woods` | `fruit` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
+| `dara` | Al-Hawran (`hawran_province`) | Levant (`levant_area`) | `mediterranean` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| `masyaf` | Hims (`hims_province`) | Levant (`levant_area`) | `mediterranean` | `forest` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| `baalbek` | Libnan (`lebanon_province`) | Levant (`levant_area`) | `mediterranean` | `farmland` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| `qaryatayn` | Tadmur (`tadmur_province`) | Levant (`levant_area`) | `cold_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
 
 ### Deccan (`deccan_region`) ? 13 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Visakhapatnam (`visakhapatnam`) | Kalingandhra (`kalingandhra`) | Andhra (`andhra_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `kalahasti` | Kosta (`kosta`) | Andhra (`andhra_area`) | `tropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Porumamilla (`porumamilla`) | Northern Rayalaseema (`northern_rayalaseema`) | Andhra (`andhra_area`) | `hot_semi_arid` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Hanagal (`hanagal`) | Chitradurga (`chitradurga_province`) | Karnakassala (`karnakassala_area`) | `hot_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `manyakheta` | Kalyana Karnakassala (`kalyana_karnakassala`) | Karnakassala (`karnakassala_area`) | `hot_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Srigangapatna (`srigangapatna`) | Mysore Plateau (`mysore_plateau`) | Karnakassala (`karnakassala_area`) | `hot_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `madgaon` | Kanara (`kanara`) | Konkan (`konkan_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Kochi (`kochi`) | Kutta Nadu (`kutta_nadu`) | Malabar (`malabar_area`) | `tropical` | `farmland` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Sitavaka (`sitavaka`) | Dakhina Desa (`dakhina_desa`) | Sailan (`sailan_area`) | `tropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Tirukoilur (`tirukoilur`) | Cola Nadu (`cola_nadu`) | Tamil Nadu (`tamil_land_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Tenkasi (`tenkasi`) | Pandya Nadu (`pandya_nadu`) | Tamil Nadu (`tamil_land_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Adilabad (`adilabad`) | Sirpur (`sirpur_province`) | Telingana (`telingana_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `molangur` | Warangal (`warangal_province`) | Telingana (`telingana_area`) | `tropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Visakhapatnam (`visakhapatnam`) | Kalingandhra (`kalingandhra`) | Andhra (`andhra_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| `kalahasti` | Kosta (`kosta`) | Andhra (`andhra_area`) | `tropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `mango` |  |
+| Porumamilla (`porumamilla`) | Northern Rayalaseema (`northern_rayalaseema`) | Andhra (`andhra_area`) | `hot_semi_arid` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `millet` |  |
+| Hanagal (`hanagal`) | Chitradurga (`chitradurga_province`) | Karnakassala (`karnakassala_area`) | `hot_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
+| `manyakheta` | Kalyana Karnakassala (`kalyana_karnakassala`) | Karnakassala (`karnakassala_area`) | `hot_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `mango` |  |
+| Srigangapatna (`srigangapatna`) | Mysore Plateau (`mysore_plateau`) | Karnakassala (`karnakassala_area`) | `hot_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `mango` |  |
+| `madgaon` | Kanara (`kanara`) | Konkan (`konkan_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `mango` |  |
+| Kochi (`kochi`) | Kutta Nadu (`kutta_nadu`) | Malabar (`malabar_area`) | `tropical` | `farmland` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Sitavaka (`sitavaka`) | Dakhina Desa (`dakhina_desa`) | Sailan (`sailan_area`) | `tropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Tirukoilur (`tirukoilur`) | Cola Nadu (`cola_nadu`) | Tamil Nadu (`tamil_land_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
+| Tenkasi (`tenkasi`) | Pandya Nadu (`pandya_nadu`) | Tamil Nadu (`tamil_land_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `mango` |  |
+| Adilabad (`adilabad`) | Sirpur (`sirpur_province`) | Telingana (`telingana_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `rice` |  |
+| `molangur` | Warangal (`warangal_province`) | Telingana (`telingana_area`) | `tropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `millet` |  |
 
 ### East China (`east_china_region`) ? 9 locations
 
