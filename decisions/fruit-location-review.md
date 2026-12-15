@@ -508,130 +508,130 @@ listed areas; those cells show the exact scope ID.
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `pinghe` | `zhangzhou_province` | `fujian_area` | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `zhaoxin` | `chuzhou_province` | `huaixi_area` | `subtropical` | `grasslands` | `wheat` | `fruit` | ? | `fruit` |  |  |
-| `suxi` | `baoqing_province` | `hunan_area` | `subtropical` | `woods` | `livestock` | `fruit` | ? | `fruit` |  |  |
-| `liuyang` | `youzhou_province` | `hunan_area` | `subtropical` | `woods` | `rice` | `fruit` | ? | `fruit` |  |  |
-| `dangtu` | `taiping_province` | `jiangnan_area` | `subtropical` | `woods` | `wheat` | `fruit` | ? | `fruit` |  |  |
-| `dongxiang` | `fuzhou_jiangxi_province` | `jiangxi_area` | `subtropical` | `grasslands` | `livestock` | `fruit` | ? | `fruit` |  |  |
-| `ruijin` | `ningdu_province` | `jiangxi_area` | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Kavalan (`kavalan`) | North Taiwan (`north_taiwan_province`) | `taiwan_area` | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `huangyan` | `taizhou_province` | `zhejiang_area` | `subtropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| `pinghe` | `zhangzhou_province` | `fujian_area` | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| `zhaoxin` | `chuzhou_province` | `huaixi_area` | `subtropical` | `grasslands` | `wheat` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| `suxi` | `baoqing_province` | `hunan_area` | `subtropical` | `woods` | `livestock` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| `liuyang` | `youzhou_province` | `hunan_area` | `subtropical` | `woods` | `rice` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| `dangtu` | `taiping_province` | `jiangnan_area` | `subtropical` | `woods` | `wheat` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
+| `dongxiang` | `fuzhou_jiangxi_province` | `jiangxi_area` | `subtropical` | `grasslands` | `livestock` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| `ruijin` | `ningdu_province` | `jiangxi_area` | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
+| Kavalan (`kavalan`) | North Taiwan (`north_taiwan_province`) | `taiwan_area` | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
+| `huangyan` | `taizhou_province` | `zhejiang_area` | `subtropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
 
 ### East Coast (`east_coast_region`) ? 34 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Cassatees (`koasati`) | Cootcla (`cootcla_province`) | Alabama (`alabama_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Atahachi (`atahachi`) | Talisi (`talisi_province`) | Alabama (`alabama_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Casiste (`casiste`) | Talisi (`talisi_province`) | Alabama (`alabama_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Guazoco (`guazoco`) | Tampa (`tampa_province`) | Florida (`florida_area`) | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Capachequi (`capachequi`) | Chattahoochee (`capachequi_province`) | Georgia (`georgia_us_area`) | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Mikasuki (`mikasuki`) | Hitchiti (`hitchiti_province`) | Georgia (`georgia_us_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Kawenote (`kawenote`) | Adirondacks (`adirondacks_province`) | Haudenosaunee (`haudenosaunee_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Oronia (`oronia`) | Adirondacks (`adirondacks_province`) | Haudenosaunee (`haudenosaunee_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Tsikahiotsisto (`tsikahiotsisto`) | Onondagega (`onondagega_province`) | Haudenosaunee (`haudenosaunee_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Cattaraugus (`cattaraugus`) | Wenro (`wenro_province`) | Haudenosaunee (`haudenosaunee_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Esquatak (`esquatak`) | Mahicannituck (`mahicannituck_province`) | Hudson (`hudson_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Ambraw (`ambraw`) | Mengakonkia (`mengakonkia_province`) | Illinois (`illinois_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Micewehudehik (`micewehudehik`) | Atchakangouen (`atchakangouen_province`) | Indiana (`indiana_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Tywhapita (`tywhapita`) | Lewekomi (`lewekomi_province`) | Kentucky (`kentucky_area`) | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Capino (`capino`) | Oklafalaya (`oklafalaya_province`) | Mississippi (`mississippi_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Koroa (`koroa`) | Yazoo (`yazoo_province`) | Mississippi (`mississippi_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Nashua (`nashua`) | Merrimac (`merrimac_province`) | New Hampshire (`new_hampshire_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Nooherooka (`nooherooka`) | Gowtano (`gowtano_province`) | North Carolina (`north_carolina_area`) | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Pamticough (`pamticough`) | Gowtano (`gowtano_province`) | North Carolina (`north_carolina_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Joara (`joara`) | Joara (`joara_province`) | North Carolina (`north_carolina_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Waxhaw (`waxhaw`) | Waxhaw (`waxhaw_province`) | North Carolina (`north_carolina_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Mahoning (`mahoning_oh`) | Cuyahoga (`cuyahoga_province`) | Ohio (`ohio_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Mineami (`mineami`) | Mineami (`mineami_province`) | Ohio (`ohio_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Tohickon (`tohickon`) | Lehigh (`lehigh_province`) | Pennsylvania (`pennsylvania_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Attaock (`attaock`) | Tesinigh (`tesinigh_province`) | Pennsylvania (`pennsylvania_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Scatacook (`scatacook`) | Quinnipiac (`quinnipiac_province`) | Southern New England (`southern_new_england_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Hatchie (`hatchie`) | Cucalissa (`chucalissa_province`) | Tennessee (`tennessee_area`) | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Pelisipi (`pelisipi`) | Pelisipi (`pelisipi_province`) | Tennessee (`tennessee_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Satapo (`satapo`) | Tanasi (`tanasi_province`) | Tennessee (`tennessee_area`) | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Weyanock (`weyanock`) | Chesapeake (`chesapeake_province`) | Virginia (`virginia_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Mowhemencho (`mowhemencho`) | Monacan (`monacan_province`) | Virginia (`virginia_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Susquehannock (`susquehannock`) | Lycoming (`lycoming_province`) | Allegheny (`westsylvania_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Muahwaosipi (`muhwaosipi`) | Boojwiikwedong (`boojwiikwedong_province`) | Wisconsin (`wisconsin_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Mendota (`mendota`) | Mendota (`mendota_province`) | Wisconsin (`wisconsin_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Cassatees (`koasati`) | Cootcla (`cootcla_province`) | Alabama (`alabama_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Atahachi (`atahachi`) | Talisi (`talisi_province`) | Alabama (`alabama_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Casiste (`casiste`) | Talisi (`talisi_province`) | Alabama (`alabama_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Guazoco (`guazoco`) | Tampa (`tampa_province`) | Florida (`florida_area`) | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Capachequi (`capachequi`) | Chattahoochee (`capachequi_province`) | Georgia (`georgia_us_area`) | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Mikasuki (`mikasuki`) | Hitchiti (`hitchiti_province`) | Georgia (`georgia_us_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Kawenote (`kawenote`) | Adirondacks (`adirondacks_province`) | Haudenosaunee (`haudenosaunee_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Oronia (`oronia`) | Adirondacks (`adirondacks_province`) | Haudenosaunee (`haudenosaunee_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Tsikahiotsisto (`tsikahiotsisto`) | Onondagega (`onondagega_province`) | Haudenosaunee (`haudenosaunee_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Cattaraugus (`cattaraugus`) | Wenro (`wenro_province`) | Haudenosaunee (`haudenosaunee_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Esquatak (`esquatak`) | Mahicannituck (`mahicannituck_province`) | Hudson (`hudson_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Ambraw (`ambraw`) | Mengakonkia (`mengakonkia_province`) | Illinois (`illinois_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Micewehudehik (`micewehudehik`) | Atchakangouen (`atchakangouen_province`) | Indiana (`indiana_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Tywhapita (`tywhapita`) | Lewekomi (`lewekomi_province`) | Kentucky (`kentucky_area`) | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Capino (`capino`) | Oklafalaya (`oklafalaya_province`) | Mississippi (`mississippi_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Koroa (`koroa`) | Yazoo (`yazoo_province`) | Mississippi (`mississippi_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Nashua (`nashua`) | Merrimac (`merrimac_province`) | New Hampshire (`new_hampshire_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Nooherooka (`nooherooka`) | Gowtano (`gowtano_province`) | North Carolina (`north_carolina_area`) | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Pamticough (`pamticough`) | Gowtano (`gowtano_province`) | North Carolina (`north_carolina_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Joara (`joara`) | Joara (`joara_province`) | North Carolina (`north_carolina_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Waxhaw (`waxhaw`) | Waxhaw (`waxhaw_province`) | North Carolina (`north_carolina_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Mahoning (`mahoning_oh`) | Cuyahoga (`cuyahoga_province`) | Ohio (`ohio_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Mineami (`mineami`) | Mineami (`mineami_province`) | Ohio (`ohio_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Tohickon (`tohickon`) | Lehigh (`lehigh_province`) | Pennsylvania (`pennsylvania_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Attaock (`attaock`) | Tesinigh (`tesinigh_province`) | Pennsylvania (`pennsylvania_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Scatacook (`scatacook`) | Quinnipiac (`quinnipiac_province`) | Southern New England (`southern_new_england_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Hatchie (`hatchie`) | Cucalissa (`chucalissa_province`) | Tennessee (`tennessee_area`) | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Pelisipi (`pelisipi`) | Pelisipi (`pelisipi_province`) | Tennessee (`tennessee_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Satapo (`satapo`) | Tanasi (`tanasi_province`) | Tennessee (`tennessee_area`) | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Weyanock (`weyanock`) | Chesapeake (`chesapeake_province`) | Virginia (`virginia_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Mowhemencho (`mowhemencho`) | Monacan (`monacan_province`) | Virginia (`virginia_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Susquehannock (`susquehannock`) | Lycoming (`lycoming_province`) | Allegheny (`westsylvania_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Muahwaosipi (`muhwaosipi`) | Boojwiikwedong (`boojwiikwedong_province`) | Wisconsin (`wisconsin_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Mendota (`mendota`) | Mendota (`mendota_province`) | Wisconsin (`wisconsin_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
 
 ### Egypt (`egypt_region`) ? 9 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `al_bayda` | Al-Bayda (`al_bayda_province`) | Cyrenaica (`cyrenaica_area`) | `mediterranean` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Tmimi (`tmimi`) | Al-Bayda (`al_bayda_province`) | Cyrenaica (`cyrenaica_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| El Alamein (`el_alamein`) | Alexandria (`alexandria_province`) | Lower Egypt (`lower_egypt_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `kharibta` | Buhayra (`buhayra_province`) | Lower Egypt (`lower_egypt_area`) | `arid` | `farmland` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `tarrana` | Buhayra (`buhayra_province`) | Lower Egypt (`lower_egypt_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `ushmum_tannah` | Dakahliyya (`dakahliyya_province`) | Lower Egypt (`lower_egypt_area`) | `arid` | `farmland` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `el_balyana` | Asyut (`asyut_province`) | Upper Egypt (`upper_egypt_area`) | `arid` | `farmland` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `ashmunayn` | Minya (`minya_province`) | Upper Egypt (`upper_egypt_area`) | `arid` | `farmland` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Siwa (`siwa`) | Western Oases (`oasis_province`) | Upper Egypt (`upper_egypt_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| `al_bayda` | Al-Bayda (`al_bayda_province`) | Cyrenaica (`cyrenaica_area`) | `mediterranean` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
+| Tmimi (`tmimi`) | Al-Bayda (`al_bayda_province`) | Cyrenaica (`cyrenaica_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| El Alamein (`el_alamein`) | Alexandria (`alexandria_province`) | Lower Egypt (`lower_egypt_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
+| `kharibta` | Buhayra (`buhayra_province`) | Lower Egypt (`lower_egypt_area`) | `arid` | `farmland` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| `tarrana` | Buhayra (`buhayra_province`) | Lower Egypt (`lower_egypt_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| `ushmum_tannah` | Dakahliyya (`dakahliyya_province`) | Lower Egypt (`lower_egypt_area`) | `arid` | `farmland` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| `el_balyana` | Asyut (`asyut_province`) | Upper Egypt (`upper_egypt_area`) | `arid` | `farmland` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| `ashmunayn` | Minya (`minya_province`) | Upper Egypt (`upper_egypt_area`) | `arid` | `farmland` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| Siwa (`siwa`) | Western Oases (`oasis_province`) | Upper Egypt (`upper_egypt_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
 
 ### Ethiopia (`ethiopia_region`) ? 2 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Manadeley (`manadeley`) | Dobe'a (`dobea_province`) | Central Ethiopia (`central_ethiopia_area`) | `hot_semi_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Debarq (`debarq`) | Semien (`semien_province`) | Central Ethiopia (`central_ethiopia_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Manadeley (`manadeley`) | Dobe'a (`dobea_province`) | Central Ethiopia (`central_ethiopia_area`) | `hot_semi_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
+| Debarq (`debarq`) | Semien (`semien_province`) | Central Ethiopia (`central_ethiopia_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `millet` |  |
 
 ### France (`france_region`) ? 27 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Baugé (`bauge`) | Anjou (`anjou_province`) | Anjou (`anjou_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Beaupréau (`beaupreau`) | Anjou (`anjou_province`) | Anjou (`anjou_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Mauriac (`mauriac`) | Upper-Auvergne (`upper_auvergne_province`) | Auvergne (`auvergne_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Chalon-sur-Saône (`chalon_sur_saone`) | Dijonais (`dijonnais_province`) | Burgundy (`burgundy_area`) | `oceanic` | `farmland` | `wine` | `fruit` | ? | `fruit` |  |  |
-| Château-Thierry (`chateau_thierry`) | Brie Champenoise (`brie_champenois_province`) | Champagne (`champagne_area`) | `oceanic` | `grasslands` | `dyes` | `fruit` | ? | `fruit` |  |  |
-| Brienne (`brienne`) | Champagne (`champagne_province`) | Champagne (`champagne_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Épernay (`epernay`) | Rémois (`remois_province`) | Champagne (`champagne_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Sens (`sens`) | Sénonais (`senonais_province`) | Champagne (`champagne_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Orthez (`orthez`) | Béarn and Bigorre (`bearn_bigorre_province`) | Gascony (`gascony_area`) | `oceanic` | `grasslands` | `wool` | `fruit` | ? | `fruit` |  |  |
-| Bazas (`bazas`) | Bazadais (`bazadais_province`) | Guyenne (`guyenne_area`) | `oceanic` | `grasslands` | `wine` | `fruit` | ? | `fruit` |  |  |
-| Ribérac (`riberac`) | Périgord (`perigord_province`) | Guyenne (`guyenne_area`) | `oceanic` | `grasslands` | `saffron` | `fruit` | ? | `fruit` |  |  |
-| Mantes (`mantes`) | Pays de France (`pays_france_province`) | Île-de-France (`ile_de_france_area`) | `oceanic` | `farmland` | `wine` | `fruit` | ? | `fruit` |  |  |
-| Mirepoix (`mirepoix`) | Foix (`foix_province`) | Languedoc (`languedoc_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Béziers (`beziers`) | Narbonnais (`narbonnais_province`) | Languedoc (`languedoc_area`) | `mediterranean` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Privas (`privas`) | Vivarais (`vivarais_province`) | Languedoc (`languedoc_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `villars` | Beaujolais (`beaujolais_province`) | Lyonnais (`lyonnais_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Gex (`gex`) | Bresse (`bresse_province`) | Lyonnais (`lyonnais_area`) | `continental` | `grasslands` | `fur` | `fruit` | ? | `fruit` |  |  |
-| Coutances (`coutances`) | Cotentin (`cotentin_province`) | Normandy (`normandy_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Blois (`blois`) | Blois (`blois_province`) | Orleanais (`orleanais_area`) | `oceanic` | `woods` | `iron` | `fruit` | ? | `fruit` |  |  |
-| Chartres (`chartres`) | Chartrain (`chartrain_province`) | Orleanais (`orleanais_area`) | `oceanic` | `farmland` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Issoudun (`issoudun`) | Lower-Berry (`lower_berry_province`) | Orleanais (`orleanais_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Amboise (`amboise`) | Touraine (`touraine_province`) | Orleanais (`orleanais_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Chinon (`chinon`) | Touraine (`touraine_province`) | Orleanais (`orleanais_area`) | `oceanic` | `grasslands` | `silk` | `fruit` | ? | `fruit` |  |  |
-| Corbie (`corbie`) | Amienois (`amienois_province`) | Picardy (`picardy_area`) | `oceanic` | `farmland` | `wool` | `fruit` | ? | `fruit` |  |  |
-| Apt (`apt`) | Avignonnais (`avignonnais_province`) | Provence (`provence_area`) | `mediterranean` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Brignoles (`brignoles`) | Dracenois (`dracenois_province`) | Provence (`provence_area`) | `mediterranean` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Saint-Marcellin (`saint_marceilin`) | Viennois (`viennois_province`) | Savoy and Dauphiné (`savoy_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Baugé (`bauge`) | Anjou (`anjou_province`) | Anjou (`anjou_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Beaupréau (`beaupreau`) | Anjou (`anjou_province`) | Anjou (`anjou_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Mauriac (`mauriac`) | Upper-Auvergne (`upper_auvergne_province`) | Auvergne (`auvergne_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Chalon-sur-Saône (`chalon_sur_saone`) | Dijonais (`dijonnais_province`) | Burgundy (`burgundy_area`) | `oceanic` | `farmland` | `wine` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Château-Thierry (`chateau_thierry`) | Brie Champenoise (`brie_champenois_province`) | Champagne (`champagne_area`) | `oceanic` | `grasslands` | `dyes` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Brienne (`brienne`) | Champagne (`champagne_province`) | Champagne (`champagne_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Épernay (`epernay`) | Rémois (`remois_province`) | Champagne (`champagne_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Sens (`sens`) | Sénonais (`senonais_province`) | Champagne (`champagne_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Orthez (`orthez`) | Béarn and Bigorre (`bearn_bigorre_province`) | Gascony (`gascony_area`) | `oceanic` | `grasslands` | `wool` | `fruit` | ? | `fruit` | `grapes` |  |
+| Bazas (`bazas`) | Bazadais (`bazadais_province`) | Guyenne (`guyenne_area`) | `oceanic` | `grasslands` | `wine` | `fruit` | ? | `fruit` | `grapes` |  |
+| Ribérac (`riberac`) | Périgord (`perigord_province`) | Guyenne (`guyenne_area`) | `oceanic` | `grasslands` | `saffron` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Mantes (`mantes`) | Pays de France (`pays_france_province`) | Île-de-France (`ile_de_france_area`) | `oceanic` | `farmland` | `wine` | `fruit` | ? | `fruit` | `grapes` |  |
+| Mirepoix (`mirepoix`) | Foix (`foix_province`) | Languedoc (`languedoc_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Béziers (`beziers`) | Narbonnais (`narbonnais_province`) | Languedoc (`languedoc_area`) | `mediterranean` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Privas (`privas`) | Vivarais (`vivarais_province`) | Languedoc (`languedoc_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| `villars` | Beaujolais (`beaujolais_province`) | Lyonnais (`lyonnais_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Gex (`gex`) | Bresse (`bresse_province`) | Lyonnais (`lyonnais_area`) | `continental` | `grasslands` | `fur` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Coutances (`coutances`) | Cotentin (`cotentin_province`) | Normandy (`normandy_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Blois (`blois`) | Blois (`blois_province`) | Orleanais (`orleanais_area`) | `oceanic` | `woods` | `iron` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Chartres (`chartres`) | Chartrain (`chartrain_province`) | Orleanais (`orleanais_area`) | `oceanic` | `farmland` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Issoudun (`issoudun`) | Lower-Berry (`lower_berry_province`) | Orleanais (`orleanais_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Amboise (`amboise`) | Touraine (`touraine_province`) | Orleanais (`orleanais_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Chinon (`chinon`) | Touraine (`touraine_province`) | Orleanais (`orleanais_area`) | `oceanic` | `grasslands` | `silk` | `fruit` | ? | `fruit` | `grapes` |  |
+| Corbie (`corbie`) | Amienois (`amienois_province`) | Picardy (`picardy_area`) | `oceanic` | `farmland` | `wool` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Apt (`apt`) | Avignonnais (`avignonnais_province`) | Provence (`provence_area`) | `mediterranean` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Brignoles (`brignoles`) | Dracenois (`dracenois_province`) | Provence (`provence_area`) | `mediterranean` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Saint-Marcellin (`saint_marceilin`) | Viennois (`viennois_province`) | Savoy and Dauphiné (`savoy_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
 
 ### Great Lakes (`great_lakes_region`) ? 2 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Isinguro (`isinguro`) | Lower Kagera (`lower_kagera_province`) | Lake Victoria (`victoria_area`) | `tropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Moana Kassongo (`moana_kassongo`) | Ulindi (`ulindi_province`) | Lake Victoria (`victoria_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Isinguro (`isinguro`) | Lower Kagera (`lower_kagera_province`) | Lake Victoria (`victoria_area`) | `tropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Moana Kassongo (`moana_kassongo`) | Ulindi (`ulindi_province`) | Lake Victoria (`victoria_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
 
 ### Great Plains (`great_plains_region`) ? 11 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ayays (`ayays`) | Anilco (`anilco_province`) | Arkansas (`arkansas_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Palisema (`palisema`) | Coligua (`coligua_province`) | Arkansas (`arkansas_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Aguacay (`aguacay`) | Ouachita (`ouachita_province`) | Arkansas (`arkansas_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Owatonna (`owatonna`) | Hokah (`hokah_province`) | Iowa (`iowa_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Maanaagi'iisodagish (`maanaagi_iixodagish`) | Manatara (`manatara_province`) | Iowa (`iowa_area`) | `continental` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Ruhptare (`ruhptare`) | Manatara (`manatara_province`) | Iowa (`iowa_area`) | `continental` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Kisatchie (`kisatchie`) | Natchitoches (`natchitoches_province`) | Louisiana (`louisiana_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Sihabi (`sihabi`) | Sihabi (`sihabi_province`) | Red River (`red_river_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Tewaukon (`tewaukon`) | Tewaukon (`tewaukon_province`) | Red River (`red_river_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Kisiskaciwani Sipiy (`kisiskaciwani_sipiy`) | Notinito Sipiy (`notinito_sipiy_province`) | Saskatchewan (`saskatchewan_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Minichinas (`minichinas`) | Wazihe (`wazihe_province`) | Saskatchewan (`saskatchewan_area`) | `subpolar` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Ayays (`ayays`) | Anilco (`anilco_province`) | Arkansas (`arkansas_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Palisema (`palisema`) | Coligua (`coligua_province`) | Arkansas (`arkansas_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Aguacay (`aguacay`) | Ouachita (`ouachita_province`) | Arkansas (`arkansas_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Owatonna (`owatonna`) | Hokah (`hokah_province`) | Iowa (`iowa_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Maanaagi'iisodagish (`maanaagi_iixodagish`) | Manatara (`manatara_province`) | Iowa (`iowa_area`) | `continental` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Ruhptare (`ruhptare`) | Manatara (`manatara_province`) | Iowa (`iowa_area`) | `continental` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Kisatchie (`kisatchie`) | Natchitoches (`natchitoches_province`) | Louisiana (`louisiana_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Sihabi (`sihabi`) | Sihabi (`sihabi_province`) | Red River (`red_river_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Tewaukon (`tewaukon`) | Tewaukon (`tewaukon_province`) | Red River (`red_river_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Kisiskaciwani Sipiy (`kisiskaciwani_sipiy`) | Notinito Sipiy (`notinito_sipiy_province`) | Saskatchewan (`saskatchewan_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Minichinas (`minichinas`) | Wazihe (`wazihe_province`) | Saskatchewan (`saskatchewan_area`) | `subpolar` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
 
 ### Guinea (`guinea_region`) ? 5 locations
 

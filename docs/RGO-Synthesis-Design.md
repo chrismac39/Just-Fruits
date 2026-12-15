@@ -54,17 +54,18 @@ World / New World agricultural origins.
 | Synthesis category                | Fruits Expanded RGOs represented                                                                          | Design intent                                                                                             |
 | --------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
 | Africa orchards (`africa_orchard`) | Safou, baobab, marula, African star apple, and similar indigenous African tree crops | Represent indigenous African orchard and agroforestry systems without treating them as part of the Asia tropical orchard category. |
-| Eurasia temperate orchards (`eurasia_temperate_orchard`) | Apples, Western Pears, Eastern Pears, Persimmons                                      | Combine temperate Eurasian orchard fruits into one economic category.                                     |
+| Eurasia temperate orchards (`eurasia_temperate_orchard`) | Apples, Western Pears, Eastern Pears, Persimmons, Walnuts, Chestnuts                    | Combine temperate Eurasian orchard and managed nut-tree crops into one economic category.                  |
 | Eurasia stone-fruit orchards (`eurasia_stonefruit_orchard`) | Plums, Peaches, Cherries                                                           | Combine related Eurasian stone-fruit orchard crops.                                                       |
-| Mediterranean fruit orchards      | Figs, Pomegranates                                                                                        | Represent distinctive Mediterranean and semi-arid fruit cultivation together.                             |
+| Mediterranean fruit orchards      | Figs, Pomegranates, Almonds, Pistachios                                                                   | Represent distinctive Mediterranean and semi-arid fruit and managed nut-tree cultivation together.        |
 | Citrus orchards                   | Lemons, both Orange types, Mandarins                                                                      | Consolidate related citrus crops.                                                                         |
 | Asia tropical orchards (`asia_tropical_orchard`) | Jackfruit, breadfruit, durian, rambutan, mangosteen, lychees, and similar indigenous Asian tree crops | Represent diverse Asian tropical orchards and agroforestry without individual goods for each species.      |
 | America tropical orchards (`america_tropical_orchard`) | Avocado, guava, sapote, cherimoya, and similar indigenous American tree crops                  | Represent diverse tropical orchards and agroforestry of the Americas without individual goods for each species. |
+| America temperate orchards (`america_temperate_orchard`) | Pawpaws, American persimmons, native plums, native crabapples, chestnuts, hickories, and similar indigenous North American fruit and nut crops | Replace generic `fruit` with a broad abstraction of Indigenous temperate fruit, nut-tree, forest-garden, and managed-grove production in appropriate North American locations. |
 | Date palms                        | Date-palm agriculture                                                                                     | Represent the distinctive date-palm economy.                                                              |
 | Coconuts                          | Coconut agriculture                                                                                       | Represent a distinctive tropical staple and coconut-palm economy.                                         |
 | Mango                             | Mango                                                                                                     | Keep mango as a distinct crop in historically supported regions; do not subsume it into Asia tropical orchards. |
 | Tamarind (`tamarind`)             | Tamarind                                                                                                  | Keep tamarind as a distinct high-value crop whose African origin, early Old World diffusion, and later expansion can be modeled explicitly. |
-| Grapes                            | Grapes                                                                                                    | Track grape cultivation as an explicit RGO; its production-chain relationship to wine remains a separate open question. |
+| Grapes                            | Grapes                                                                                                    | Replace directly extracted wine RGOs with grape cultivation; wine is manufactured from grapes through the new winery production chain. |
 | Bananas                           | Bananas                                                                                                  | Keep banana as a distinct Old World tropical crop; model its spread to the Americas through the Columbian Exchange. |
 | Pineapples                        | Pineapples                                                                                               | Keep pre-contact New World cultivation distinct; model its spread to the Old World through the Columbian Exchange. |
 
@@ -73,29 +74,42 @@ historically distinctive in the design: mango, tamarind, and banana for the
 Old World; pineapple, cocoa, and chili for the New World. Africa orchards
 remain distinct from Asia tropical orchards. Persimmons and lychees remain
 within their respective broad orchard categories. Nuts are not a separate
-RGO; they are abstracted within the appropriate tree-fruit categories.
+RGO; walnuts, chestnuts, and similar managed tree crops are abstracted within
+the appropriate orchard categories. This permits `eurasia_temperate_orchard`
+assignments in locations whose vanilla `fruit` RGO is better understood as
+significant nut cultivation than as primarily fleshy-fruit production.
+
+The Eurasia temperate orchard artwork will be regenerated to include visible
+walnuts and chestnuts alongside temperate fruits. The revised artwork should
+communicate this broader orchard abstraction without implying a separate nut
+good. Mediterranean orchard artwork should likewise include almonds and
+pistachios alongside figs and pomegranates.
 
 ### Differences from vanilla EU5
 
 Synthesis divides vanilla `fruit` into geographically and climatically
 meaningful agricultural categories:
 
-- Eurasia temperate orchards for continental or temperate apples and pears.
+- Eurasia temperate orchards for continental or temperate apples, pears,
+  walnuts, chestnuts, and similar managed tree crops.
 - Eurasia stone-fruit orchards for regionally appropriate plums, peaches,
   and cherries.
-- Mediterranean fruit orchards for figs and pomegranates.
+- Mediterranean fruit orchards for figs, pomegranates, almonds, and
+  pistachios.
 - Citrus orchards for lemons, oranges, mandarins, and similar citrus.
 - Africa orchards for indigenous African orchard and agroforestry systems.
 - Asia tropical orchards for suitable tropical Asian regions.
 - America tropical orchards for suitable tropical regions of the Americas.
+- America temperate orchards for appropriate Indigenous North American
+  fruit, nut-tree, forest-garden, and managed-grove production.
 - Date palms and coconuts as distinctive agricultural systems.
 - Tuber crops are outside this project's scope; see Just Tubers for cassava,
   taro, and sweet potato.
 - Mango as a standalone Old World crop in historically supported regions.
 - Tamarind as a standalone high-value crop with its origin and diffusion
   modeled explicitly.
-- Grapes as a distinct agricultural RGO; its relationship to vanilla's
-  directly extracted wine remains a separate production-chain question.
+- Grapes as a distinct agricultural RGO replacing vanilla's directly
+  extracted wine assignments; wineries manufacture wine from grapes.
 - Bananas as an Old World crop, with Columbian Exchange introduction to the
   Americas.
 - Pineapples as a New World crop, with subsequent Columbian Exchange
@@ -195,18 +209,24 @@ source audit; no map assignments are implemented yet. Synthesis is intended
 to take Fruits Expanded's place, and Fruits Expanded should not be required
 or included in this playset.
 
-## Production-chain question: grapes and wine
+## Production-chain decision: grapes and wine
 
 Vanilla EU5 has `wine` as a directly extracted RGO, while Fruits Expanded
-adds grapes as a separate agricultural good. A possible broader reform is:
+adds grapes as a separate agricultural good. Just Fruits will use:
 
 `Grape RGO → Winery Building → Wine Good`
 
-This could replace directly extracted wine RGOs, make wine exclusively
-manufactured, and require wineries to consume grapes and employ workers.
-This production-chain change is separate from the Phase 1 agricultural
-taxonomy. Inspect the vanilla winery and orchard building definitions before
-deciding whether or how to implement it.
+All vanilla `wine` RGO assignments will be replaced with `grapes`. Wine will
+remain a distinct good, but it will be produced through a new winery building
+and production chain rather than extracted directly from locations. Wineries
+will consume grapes and employ workers to manufacture wine.
+
+This production-chain direction is decided. The winery's exact construction
+requirements, ownership, employment, production methods, input and output
+values, throughput, and balance remain to be developed. Inspect the installed
+vanilla winery, orchard, building, and production-method definitions before
+implementation, and account for compatibility layers that alter `wine`
+locations.
 
 ## Production methods: monastic fruit cultivation
 
@@ -245,5 +265,6 @@ The goal is greater historical and economic differentiation with fewer
 unnecessary commodity types—not simply increasing the total number of RGOs.
 The intended system distinguishes Eurasia temperate and stone-fruit orchards,
 Mediterranean fruit cultivation, Middle Eastern and Saharan date palms, Asia
-tropical orchards and Old World tubers, America tropical orchards and New
-World tubers, and Pacific coconut-based agricultural economies.
+tropical orchards and Old World tubers, America tropical and temperate
+orchards and New World tubers, and Pacific coconut-based agricultural
+economies.
