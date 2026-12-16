@@ -844,42 +844,42 @@ listed areas; those cells show the exact scope ID.
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ksar Ibn Senane (`ksar_ibn_senane`) | Oran (`oran_province`) | Al-Maġrib al-Awsat (`algiers_area`) | `mediterranean` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Mazouna (`mazouna`) | Ouarsenis (`ouarsenis_province`) | Al-Maġrib al-Awsat (`algiers_area`) | `mediterranean` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Tolga (`tolga`) | Aures (`aures_province`) | Atlas High Plateau (`atlas_high_plateau`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| El Bayadh (`el_bayadh`) | Ksour (`ksour_province`) | Atlas High Plateau (`atlas_high_plateau`) | `cold_semi_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Djanet (`djanet`) | Central Sahara (`central_sahara`) | Sahara Oases (`desert_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Ghadames (`ghadames`) | Central Sahara (`central_sahara`) | Sahara Oases (`desert_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Jawf (`al_jawf`) | East Fezzan (`east_fezzan_province`) | Sahara Oases (`desert_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Maradah (`maradah`) | East Fezzan (`east_fezzan_province`) | Sahara Oases (`desert_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Brak (`brak`) | Fezzan (`fezzan_province`) | Sahara Oases (`desert_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Murzuk (`murzuk`) | Fezzan (`fezzan_province`) | Sahara Oases (`desert_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Adrar (`adrar`) | Gourara (`gourara_province`) | Sahara Oases (`desert_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| El Guerrara (`el_guerrara`) | M'zab (`mzab_province`) | Sahara Oases (`desert_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| El Golèa (`el_golea`) | Ouargla (`ouargla_province`) | Sahara Oases (`desert_area`) | `arid` | `desert` | `wheat` | `fruit` | ? | `fruit` |  |  |
-| Béchar (`bechar`) | Saoura (`saoura_province`) | Sahara Oases (`desert_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Igli (`igli`) | Saoura (`saoura_province`) | Sahara Oases (`desert_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Tabelbala (`tabelbala`) | Saoura (`saoura_province`) | Sahara Oases (`desert_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Echemmaia (`echemmaia`) | Dukkālâ (`dukkala_province`) | Al-Maġrib al-Aqṣā (`morocco_area`) | `hot_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Volubilis (`volubilis`) | Fez (`fez_province`) | Al-Maġrib al-Aqṣā (`morocco_area`) | `mediterranean` | `farmland` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `tednest` | Ḥāḥā (`haha_province`) | Al-Maġrib al-Aqṣā (`morocco_area`) | `hot_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Thagia (`thagia`) | Tamasna (`tamasna_province`) | Al-Maġrib al-Aqṣā (`morocco_area`) | `mediterranean` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Tiznit (`tiznit`) | Sūs (`sus_province`) | $sus_province$ (`sus_area`) | `arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Ajim (`ajim`) | Al-Ǧifāra (`djafara_province`) | Tripoli (`tripolitania_area`) | `arid` | `farmland` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Zuwarah (`zuwarah`) | Al-Ǧifāra (`djafara_province`) | Tripoli (`tripolitania_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `tawurgha` | Misratah (`misratah_province`) | Tripoli (`tripolitania_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Khums (`al_khums`) | Tripolitania (`tripolitania_province`) | Tripoli (`tripolitania_area`) | `cold_semi_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| N'Gaous (`ngaous`) | Constantine (`constantine_province`) | Al-Maġrib al-Adna (`tunis_area`) | `cold_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Gafsa (`gafsa`) | Djerid (`djerid_province`) | Al-Maġrib al-Adna (`tunis_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Nefta (`nefta`) | Djerid (`djerid_province`) | Al-Maġrib al-Adna (`tunis_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Sbikha (`sbikha`) | Kairouan (`kairouan_province`) | Al-Maġrib al-Adna (`tunis_area`) | `cold_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Laayoune (`laayoune`) | Oued Edhahab (`oued_edhahab_province`) | Western Sahara (`western_sahara_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Ksar Ibn Senane (`ksar_ibn_senane`) | Oran (`oran_province`) | Al-Maġrib al-Awsat (`algiers_area`) | `mediterranean` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
+| Mazouna (`mazouna`) | Ouarsenis (`ouarsenis_province`) | Al-Maġrib al-Awsat (`algiers_area`) | `mediterranean` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| Tolga (`tolga`) | Aures (`aures_province`) | Atlas High Plateau (`atlas_high_plateau`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| El Bayadh (`el_bayadh`) | Ksour (`ksour_province`) | Atlas High Plateau (`atlas_high_plateau`) | `cold_semi_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| Djanet (`djanet`) | Central Sahara (`central_sahara`) | Sahara Oases (`desert_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| Ghadames (`ghadames`) | Central Sahara (`central_sahara`) | Sahara Oases (`desert_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| Jawf (`al_jawf`) | East Fezzan (`east_fezzan_province`) | Sahara Oases (`desert_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| Maradah (`maradah`) | East Fezzan (`east_fezzan_province`) | Sahara Oases (`desert_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| Brak (`brak`) | Fezzan (`fezzan_province`) | Sahara Oases (`desert_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| Murzuk (`murzuk`) | Fezzan (`fezzan_province`) | Sahara Oases (`desert_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| Adrar (`adrar`) | Gourara (`gourara_province`) | Sahara Oases (`desert_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| El Guerrara (`el_guerrara`) | M'zab (`mzab_province`) | Sahara Oases (`desert_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| El Golèa (`el_golea`) | Ouargla (`ouargla_province`) | Sahara Oases (`desert_area`) | `arid` | `desert` | `wheat` | `fruit` | ? | `fruit` | `datepalm` |  |
+| Béchar (`bechar`) | Saoura (`saoura_province`) | Sahara Oases (`desert_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| Igli (`igli`) | Saoura (`saoura_province`) | Sahara Oases (`desert_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| Tabelbala (`tabelbala`) | Saoura (`saoura_province`) | Sahara Oases (`desert_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| Echemmaia (`echemmaia`) | Dukkālâ (`dukkala_province`) | Al-Maġrib al-Aqṣā (`morocco_area`) | `hot_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Volubilis (`volubilis`) | Fez (`fez_province`) | Al-Maġrib al-Aqṣā (`morocco_area`) | `mediterranean` | `farmland` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| `tednest` | Ḥāḥā (`haha_province`) | Al-Maġrib al-Aqṣā (`morocco_area`) | `hot_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Thagia (`thagia`) | Tamasna (`tamasna_province`) | Al-Maġrib al-Aqṣā (`morocco_area`) | `mediterranean` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| Tiznit (`tiznit`) | Sūs (`sus_province`) | $sus_province$ (`sus_area`) | `arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| Ajim (`ajim`) | Al-Ǧifāra (`djafara_province`) | Tripoli (`tripolitania_area`) | `arid` | `farmland` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| Zuwarah (`zuwarah`) | Al-Ǧifāra (`djafara_province`) | Tripoli (`tripolitania_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| `tawurgha` | Misratah (`misratah_province`) | Tripoli (`tripolitania_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| Khums (`al_khums`) | Tripolitania (`tripolitania_province`) | Tripoli (`tripolitania_area`) | `cold_semi_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `olives` |  |
+| N'Gaous (`ngaous`) | Constantine (`constantine_province`) | Al-Maġrib al-Adna (`tunis_area`) | `cold_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| Gafsa (`gafsa`) | Djerid (`djerid_province`) | Al-Maġrib al-Adna (`tunis_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| Nefta (`nefta`) | Djerid (`djerid_province`) | Al-Maġrib al-Adna (`tunis_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| Sbikha (`sbikha`) | Kairouan (`kairouan_province`) | Al-Maġrib al-Adna (`tunis_area`) | `cold_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `olives` |  |
+| Laayoune (`laayoune`) | Oued Edhahab (`oued_edhahab_province`) | Western Sahara (`western_sahara_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
 
 ### Manchuria (`manchuria_region`) ? 1 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Zhuānghé (`zhuanghe`) | Gaizhou (`gaizhou_province`) | `liaodong_area` | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Zhuānghé (`zhuanghe`) | Gaizhou (`gaizhou_province`) | `liaodong_area` | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
 
 ### Melanesia (`melanesia_region`) ? 41 locations
 
