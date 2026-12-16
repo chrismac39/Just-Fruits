@@ -709,136 +709,136 @@ listed areas; those cells show the exact scope ID.
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Sindangkasih (`sindangkasih`) | Cirebon (`cirebon_province`) | Java (`java_area`) | `tropical` | `forest` | `lumber` | `fruit` | ? | `fruit` |  |  |
-| Bawean (`bawean`) | Surabaya (`surabaya_province`) | Java (`java_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Babar (`babar`) | Barat Daya (`barat_daya_province`) | Lesser Sunda (`lesser_sunda_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Damar (`damar`) | Barat Daya (`barat_daya_province`) | Lesser Sunda (`lesser_sunda_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Sangliat Dol (`sangliat_dol`) | Barat Daya (`barat_daya_province`) | Lesser Sunda (`lesser_sunda_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Kupang (`kupang`) | Timor (`timor_province`) | Lesser Sunda (`lesser_sunda_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Tutuala (`tutuala`) | Timor (`timor_province`) | Lesser Sunda (`lesser_sunda_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Casiguran (`casiguran`) | Upper Cagayan (`upper_cagayan_province`) | Luzon (`luzon_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Cateel (`cateel`) | Agusan (`agusan_province`) | Mindanao (`mindanao_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Caraga (`caraga`) | Tagloc (`tagloc_province`) | Mindanao (`mindanao_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Sarangani (`sarangani`) | Tagloc (`tagloc_province`) | Mindanao (`mindanao_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Tagloc (`tagloc`) | Tagloc (`tagloc_province`) | Mindanao (`mindanao_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Panaon (`panaon`) | Zamboanga (`zamboanga_province`) | Mindanao (`mindanao_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Sanana (`sanana`) | Buru (`buru_province`) | Moluccas (`moluccas_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Lahad Datu (`lahad_datu`) | Kinabatangan (`kinabatangan_province`) | North Borneo (`north_borneo_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Padas (`padas`) | Brunei Bawah (`lower_brunei_province`) | North Borneo (`north_borneo_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Santubong (`santubong`) | Santubong (`santubong_province`) | North Borneo (`north_borneo_area`) | `tropical` | `jungle` | `mercury` | `fruit` | ? | `fruit` |  |  |
-| Bengkalis (`bengkalis`) | Riau Siak (`riau_siak_province`) | North Sumatra (`north_sumatra_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Kuripan (`kuripan`) | Kuripan (`kuripan_province`) | South Borneo (`south_borneo_area`) | `tropical` | `jungle` | `lumber` | `fruit` | ? | `fruit` |  |  |
-| Hulu Jelai (`hulu_jelai`) | Lamandau (`lamandau_province`) | South Borneo (`south_borneo_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Tungkal (`tungkal`) | Lower Jambi (`lower_jambi_province`) | South Sumatra (`south_sumatra_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Prabumulih (`prabumulih`) | Ogan (`ogan_province`) | South Sumatra (`south_sumatra_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Simeulue (`simeulue`) | Sumatran Islands (`sumatran_islands_province`) | South Sumatra (`south_sumatra_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Sipura (`sipura`) | Sumatran Islands (`sumatran_islands_province`) | South Sumatra (`south_sumatra_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Sindangkasih (`sindangkasih`) | Cirebon (`cirebon_province`) | Java (`java_area`) | `tropical` | `forest` | `lumber` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Bawean (`bawean`) | Surabaya (`surabaya_province`) | Java (`java_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Babar (`babar`) | Barat Daya (`barat_daya_province`) | Lesser Sunda (`lesser_sunda_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Damar (`damar`) | Barat Daya (`barat_daya_province`) | Lesser Sunda (`lesser_sunda_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Sangliat Dol (`sangliat_dol`) | Barat Daya (`barat_daya_province`) | Lesser Sunda (`lesser_sunda_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
+| Kupang (`kupang`) | Timor (`timor_province`) | Lesser Sunda (`lesser_sunda_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Tutuala (`tutuala`) | Timor (`timor_province`) | Lesser Sunda (`lesser_sunda_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
+| Casiguran (`casiguran`) | Upper Cagayan (`upper_cagayan_province`) | Luzon (`luzon_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
+| Cateel (`cateel`) | Agusan (`agusan_province`) | Mindanao (`mindanao_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `mango` |  |
+| Caraga (`caraga`) | Tagloc (`tagloc_province`) | Mindanao (`mindanao_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Sarangani (`sarangani`) | Tagloc (`tagloc_province`) | Mindanao (`mindanao_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `tamarind` |  |
+| Tagloc (`tagloc`) | Tagloc (`tagloc_province`) | Mindanao (`mindanao_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
+| Panaon (`panaon`) | Zamboanga (`zamboanga_province`) | Mindanao (`mindanao_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
+| Sanana (`sanana`) | Buru (`buru_province`) | Moluccas (`moluccas_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Lahad Datu (`lahad_datu`) | Kinabatangan (`kinabatangan_province`) | North Borneo (`north_borneo_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Padas (`padas`) | Brunei Bawah (`lower_brunei_province`) | North Borneo (`north_borneo_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
+| Santubong (`santubong`) | Santubong (`santubong_province`) | North Borneo (`north_borneo_area`) | `tropical` | `jungle` | `mercury` | `fruit` | ? | `fruit` | `tamarind` |  |
+| Bengkalis (`bengkalis`) | Riau Siak (`riau_siak_province`) | North Sumatra (`north_sumatra_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `tamarind` |  |
+| Kuripan (`kuripan`) | Kuripan (`kuripan_province`) | South Borneo (`south_borneo_area`) | `tropical` | `jungle` | `lumber` | `fruit` | ? | `fruit` | `mango` |  |
+| Hulu Jelai (`hulu_jelai`) | Lamandau (`lamandau_province`) | South Borneo (`south_borneo_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Tungkal (`tungkal`) | Lower Jambi (`lower_jambi_province`) | South Sumatra (`south_sumatra_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
+| Prabumulih (`prabumulih`) | Ogan (`ogan_province`) | South Sumatra (`south_sumatra_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Simeulue (`simeulue`) | Sumatran Islands (`sumatran_islands_province`) | South Sumatra (`south_sumatra_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Sipura (`sipura`) | Sumatran Islands (`sumatran_islands_province`) | South Sumatra (`south_sumatra_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
 
 ### Ireland (`ireland_region`) ? 5 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Athlone (`athlone`) | Roscommon (`roscommon_province`) | Connaught (`connaught_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Ardagh (`ardagh`) | Meath (`meath_province`) | Leinster (`leinster_area`) | `oceanic` | `grasslands` | `horses` | `fruit` | ? | `fruit` |  |  |
-| Longford (`longford`) | Meath (`meath_province`) | Leinster (`leinster_area`) | `oceanic` | `grasslands` | `horses` | `fruit` | ? | `fruit` |  |  |
-| Carrickfergus (`carrickfergus`) | Antrim (`antrim_province`) | Ulster (`ulster_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Armagh (`armagh`) | Oriel (`oriel_province`) | Ulster (`ulster_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Athlone (`athlone`) | Roscommon (`roscommon_province`) | Connaught (`connaught_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Ardagh (`ardagh`) | Meath (`meath_province`) | Leinster (`leinster_area`) | `oceanic` | `grasslands` | `horses` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Longford (`longford`) | Meath (`meath_province`) | Leinster (`leinster_area`) | `oceanic` | `grasslands` | `horses` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Carrickfergus (`carrickfergus`) | Antrim (`antrim_province`) | Ulster (`ulster_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Armagh (`armagh`) | Oriel (`oriel_province`) | Ulster (`ulster_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
 
 ### Italy (`italy_region`) ? 12 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ficarolo (`ficarolo`) | Ferrara (`ferrara_province`) | Emilia and Romagna (`emilia_area`) | `subtropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Fiorenzuola (`fiorenzuola`) | Piacenza (`piacenza_province`) | Emilia and Romagna (`emilia_area`) | `subtropical` | `grasslands` | `wine` | `fruit` | ? | `fruit` |  |  |
-| Modigliana (`modigliana`) | Romagna (`romagna_province`) | Emilia and Romagna (`emilia_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Sabina (`sabina`) | Campagna (`campagna_province`) | Lazio (`lazio_area`) | `mediterranean` | `farmland` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Orte (`orte`) | San Pietro in Tuscia (`patrimonio_province`) | Lazio (`lazio_area`) | `mediterranean` | `woods` | `marble` | `fruit` | ? | `fruit` |  |  |
-| Palazzolo (`palazzolo`) | Brescia (`brescia_province`) | Lombardy (`lombardy_area`) | `subtropical` | `farmland` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Varese (`varese`) | Milan (`milano_province`) | Lombardy (`lombardy_area`) | `oceanic` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Camerino (`camerino`) | Marche (`marche_province`) | Marche and Umbria (`marche_area`) | `oceanic` | `woods` | `wool` | `fruit` | ? | `fruit` |  |  |
-| Assisi (`assisi`) | Spoleto (`spoleto_province`) | Marche and Umbria (`marche_area`) | `subtropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Acqui (`acqui`) | Monferrato (`monferrato_province`) | Piedmont (`piemonte_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Saluzzo (`saluzzo`) | Saluzzo (`saluzzo_province`) | Piedmont (`piemonte_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Mistretta (`mistretta`) | Val di Demena (`demena_province`) | Sicily (`sicily_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Ficarolo (`ficarolo`) | Ferrara (`ferrara_province`) | Emilia and Romagna (`emilia_area`) | `subtropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Fiorenzuola (`fiorenzuola`) | Piacenza (`piacenza_province`) | Emilia and Romagna (`emilia_area`) | `subtropical` | `grasslands` | `wine` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Modigliana (`modigliana`) | Romagna (`romagna_province`) | Emilia and Romagna (`emilia_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Sabina (`sabina`) | Campagna (`campagna_province`) | Lazio (`lazio_area`) | `mediterranean` | `farmland` | `fruit` | `fruit` | ? | `fruit` | `olives` |  |
+| Orte (`orte`) | San Pietro in Tuscia (`patrimonio_province`) | Lazio (`lazio_area`) | `mediterranean` | `woods` | `marble` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Palazzolo (`palazzolo`) | Brescia (`brescia_province`) | Lombardy (`lombardy_area`) | `subtropical` | `farmland` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Varese (`varese`) | Milan (`milano_province`) | Lombardy (`lombardy_area`) | `oceanic` | `forest` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Camerino (`camerino`) | Marche (`marche_province`) | Marche and Umbria (`marche_area`) | `oceanic` | `woods` | `wool` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Assisi (`assisi`) | Spoleto (`spoleto_province`) | Marche and Umbria (`marche_area`) | `subtropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `olives` |  |
+| Acqui (`acqui`) | Monferrato (`monferrato_province`) | Piedmont (`piemonte_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Saluzzo (`saluzzo`) | Saluzzo (`saluzzo_province`) | Piedmont (`piemonte_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Mistretta (`mistretta`) | Val di Demena (`demena_province`) | Sicily (`sicily_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
 
 ### Japan (`japan_region`) ? 8 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `takaichi` | `yamato_province` | `kinai_area` | `subtropical` | `grasslands` | `rice` | `fruit` | ? | `fruit` |  |  |
-| `ochi` | `iyo_province` | `nankaidou_area` | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| `takaichi` | `yamato_province` | `kinai_area` | `subtropical` | `grasslands` | `rice` | `fruit` | ? | `fruit` | `grapes` |  |
+| `ochi` | `iyo_province` | `nankaidou_area` | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
 | `hiyama` | `ugo_province` | `ou_area` | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `yatsushiro_higo` | `higo_province` | `saikaidou_area` | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `tsudaka` | `bizen_province` | `sanyoudou_area` | `subtropical` | `grasslands` | `legumes` | `fruit` | ? | `fruit` |  |  |
-| `kuga` | `suou_province` | `sanyoudou_area` | `subtropical` | `woods` | `fish` | `fruit` | ? | `fruit` |  |  |
-| `tama` | `musashi_province` | `toukaidou_area` | `subtropical` | `grasslands` | `rice` | `fruit` | ? | `fruit` |  |  |
-| `kawachi` | `shimotsuke_province` | `tousandou_area` | `subtropical` | `forest` | `pepper` | `fruit` | ? | `fruit` |  |  |
+| `yatsushiro_higo` | `higo_province` | `saikaidou_area` | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
+| `tsudaka` | `bizen_province` | `sanyoudou_area` | `subtropical` | `grasslands` | `legumes` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| `kuga` | `suou_province` | `sanyoudou_area` | `subtropical` | `woods` | `fish` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| `tama` | `musashi_province` | `toukaidou_area` | `subtropical` | `grasslands` | `rice` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| `kawachi` | `shimotsuke_province` | `tousandou_area` | `subtropical` | `forest` | `pepper` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
 
 ### Khorasan (`khorasan_region`) ? 14 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Zadian (`zadian`) | Balkh (`balkh_province`) | Eastern Ḫorāsān (`eastern_khorasan_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Pushang (`pushang`) | Herāt (`herat_province`) | Eastern Ḫorāsān (`eastern_khorasan_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Sheberghān (`sheberghan`) | Maymana (`maymana_province`) | Eastern Ḫorāsān (`eastern_khorasan_area`) | `cold_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Barkdiz (`barkdiz`) | Merv (`merv_province`) | Eastern Ḫorāsān (`eastern_khorasan_area`) | `cold_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `urgench` | Khiva (`khiva_province`) | Khwarazm (`khwarazm_area`) | `cold_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Bukhara (`bukhara`) | Bukhara (`bukhara_province`) | Transoxiana (`transoxiana_area`) | `cold_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Firabr (`firabr`) | Bukhara (`bukhara_province`) | Transoxiana (`transoxiana_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Qūchān (`quchan`) | Bojnūrd (`bojnurd_province`) | Western Ḫorāsān (`western_khorasan_area`) | `cold_semi_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Bam (`bam_esfarayen`) | Esfarāyen (`esfarayen_province`) | Western Ḫorāsān (`western_khorasan_area`) | `cold_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Anew (`anew`) | Konjikala (`konjikala_province`) | Western Ḫorāsān (`western_khorasan_area`) | `cold_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Durun (`durun`) | Konjikala (`konjikala_province`) | Western Ḫorāsān (`western_khorasan_area`) | `cold_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Mašhad (`mashhad`) | Mašhad (`mashhad_province`) | Western Ḫorāsān (`western_khorasan_area`) | `cold_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Meyāmī (`meyami`) | Sabzevār (`sabzevar_province`) | Western Ḫorāsān (`western_khorasan_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Mashhad Rīzeh (`mashhad_rizeh`) | Torbat-e Jām (`torbat_e_jam_province`) | Western Ḫorāsān (`western_khorasan_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Zadian (`zadian`) | Balkh (`balkh_province`) | Eastern Ḫorāsān (`eastern_khorasan_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
+| Pushang (`pushang`) | Herāt (`herat_province`) | Eastern Ḫorāsān (`eastern_khorasan_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Sheberghān (`sheberghan`) | Maymana (`maymana_province`) | Eastern Ḫorāsān (`eastern_khorasan_area`) | `cold_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Barkdiz (`barkdiz`) | Merv (`merv_province`) | Eastern Ḫorāsān (`eastern_khorasan_area`) | `cold_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| `urgench` | Khiva (`khiva_province`) | Khwarazm (`khwarazm_area`) | `cold_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| Bukhara (`bukhara`) | Bukhara (`bukhara_province`) | Transoxiana (`transoxiana_area`) | `cold_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Firabr (`firabr`) | Bukhara (`bukhara_province`) | Transoxiana (`transoxiana_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| Qūchān (`quchan`) | Bojnūrd (`bojnurd_province`) | Western Ḫorāsān (`western_khorasan_area`) | `cold_semi_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Bam (`bam_esfarayen`) | Esfarāyen (`esfarayen_province`) | Western Ḫorāsān (`western_khorasan_area`) | `cold_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Anew (`anew`) | Konjikala (`konjikala_province`) | Western Ḫorāsān (`western_khorasan_area`) | `cold_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| Durun (`durun`) | Konjikala (`konjikala_province`) | Western Ḫorāsān (`western_khorasan_area`) | `cold_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Mašhad (`mashhad`) | Mašhad (`mashhad_province`) | Western Ḫorāsān (`western_khorasan_area`) | `cold_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Meyāmī (`meyami`) | Sabzevār (`sabzevar_province`) | Western Ḫorāsān (`western_khorasan_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Mashhad Rīzeh (`mashhad_rizeh`) | Torbat-e Jām (`torbat_e_jam_province`) | Western Ḫorāsān (`western_khorasan_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
 
 ### Kongo (`kongo_region`) ? 10 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Chibango (`chibango`) | Bena (`bena_province`) | East Kongo (`east_kongo_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Kilemba (`kilemba`) | Kilemba (`kilemba_province`) | East Lunda (`east_lunda_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Lubudi (`lubudi`) | Lualaba (`lualaba_province`) | East Lunda (`east_lunda_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Popocabaca (`popocabaca`) | Kwango (`kwango_province`) | Kongo (`kongo_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Bacuma (`bacuma`) | South Moxico (`south_moxico_province`) | Viye (`viye_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Cabinda (`cabinda_kongo`) | Kabinda (`kabinda_province`) | West Kongo (`west_kongo_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Luquemba (`luquemba`) | Malanji (`malanji_province`) | West Kongo (`west_kongo_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Mussul (`mussul`) | `mbamba_province` | West Kongo (`west_kongo_area`) | `arid` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Soyo (`soyo`) | Nzere (`nzere_province`) | West Kongo (`west_kongo_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Karia (`karia`) | Seles (`seles_province`) | West Kongo (`west_kongo_area`) | `tropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Chibango (`chibango`) | Bena (`bena_province`) | East Kongo (`east_kongo_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Kilemba (`kilemba`) | Kilemba (`kilemba_province`) | East Lunda (`east_lunda_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Lubudi (`lubudi`) | Lualaba (`lualaba_province`) | East Lunda (`east_lunda_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Popocabaca (`popocabaca`) | Kwango (`kwango_province`) | Kongo (`kongo_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Bacuma (`bacuma`) | South Moxico (`south_moxico_province`) | Viye (`viye_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Cabinda (`cabinda_kongo`) | Kabinda (`kabinda_province`) | West Kongo (`west_kongo_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
+| Luquemba (`luquemba`) | Malanji (`malanji_province`) | West Kongo (`west_kongo_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Mussul (`mussul`) | `mbamba_province` | West Kongo (`west_kongo_area`) | `arid` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `tamarind` |  |
+| Soyo (`soyo`) | Nzere (`nzere_province`) | West Kongo (`west_kongo_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `tamarind` |  |
+| Karia (`karia`) | Seles (`seles_province`) | West Kongo (`west_kongo_area`) | `tropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
 
 ### Korea (`korea_region`) ? 1 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Gongju (`gongju`) | Gongju (`gongju_province`) | Hoseo (`hoseo_area`) | `continental` | `woods` | `pepper` | `fruit` | ? | `fruit` |  |  |
+| Gongju (`gongju`) | Gongju (`gongju_province`) | Hoseo (`hoseo_area`) | `continental` | `woods` | `pepper` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
 
 ### La Plata (`la_plata_region`) ? 4 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Patos (`patos`) | Jacui (`jacui_province`) | Pampa (`pampa_area`) | `subtropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Patos (`patos`) | Jacui (`jacui_province`) | Pampa (`pampa_area`) | `subtropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `america_tropical_orchard` |  |
 | Yaros (`yaros`) | La Plata (`la_plata_province`) | Pampa (`pampa_area`) | `subtropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `pineapple` |  |
-| Chivilco (`chivilco`) | Rangkullmapu (`rangkullmapu_province`) | Pampa (`pampa_area`) | `subtropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Gaiman (`gaiman`) | Chadimapu (`chadimapu_province`) | Puelmapu (`puelmapu_area`) | `cold_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Chivilco (`chivilco`) | Rangkullmapu (`rangkullmapu_province`) | Pampa (`pampa_area`) | `subtropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `pineapple` |  |
+| Gaiman (`gaiman`) | Chadimapu (`chadimapu_province`) | Puelmapu (`puelmapu_area`) | `cold_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `pineapple` |  |
 
 ### Madagascar (`madagascar_region`) ? 12 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Andranosoa (`andranosoa`) | Antandroy (`antandroy_province`) | East Madagascar (`east_madagascar_area`) | `arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Manabondro (`manabondro`) | Antemoro (`antemoro_province`) | East Madagascar (`east_madagascar_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Antalaha (`antalaha`) | North Betsimisaraka (`north_betsimisaraka_province`) | East Madagascar (`east_madagascar_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Fenoarivo Atsinanana (`fenoarivo_east`) | North Betsimisaraka (`north_betsimisaraka_province`) | East Madagascar (`east_madagascar_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Manahoro (`manahoro`) | South Betsimisaraka (`south_betsimisaraka_province`) | East Madagascar (`east_madagascar_area`) | `subtropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Ihosy (`ihosy`) | Ibara (`ibara_province`) | Malagasy Highlands (`malagasy_highlands_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Kavitaha (`kavitaha`) | Merina (`merina_province`) | Malagasy Highlands (`malagasy_highlands_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Rodrigues (`rodrigues`) | Mascarene Islands (`mascarene_islands_province`) | Mascarene Islands (`mascarene_islands_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Antsohihy (`antsohihy`) | Iboina (`iboina_province`) | North Madagascar (`north_madagascar_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Beanka (`beanka`) | Mailaka (`mailaka_province`) | West Madagascar (`west_madagascar_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Soalara (`soalara`) | Maroserana (`maroserana_province`) | West Madagascar (`west_madagascar_area`) | `hot_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Mahabo (`mahabo`) | Menabe (`menabe_province`) | West Madagascar (`west_madagascar_area`) | `hot_semi_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Andranosoa (`andranosoa`) | Antandroy (`antandroy_province`) | East Madagascar (`east_madagascar_area`) | `arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Manabondro (`manabondro`) | Antemoro (`antemoro_province`) | East Madagascar (`east_madagascar_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Antalaha (`antalaha`) | North Betsimisaraka (`north_betsimisaraka_province`) | East Madagascar (`east_madagascar_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Fenoarivo Atsinanana (`fenoarivo_east`) | North Betsimisaraka (`north_betsimisaraka_province`) | East Madagascar (`east_madagascar_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `tamarind` |  |
+| Manahoro (`manahoro`) | South Betsimisaraka (`south_betsimisaraka_province`) | East Madagascar (`east_madagascar_area`) | `subtropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `mango` |  |
+| Ihosy (`ihosy`) | Ibara (`ibara_province`) | Malagasy Highlands (`malagasy_highlands_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Kavitaha (`kavitaha`) | Merina (`merina_province`) | Malagasy Highlands (`malagasy_highlands_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Rodrigues (`rodrigues`) | Mascarene Islands (`mascarene_islands_province`) | Mascarene Islands (`mascarene_islands_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Antsohihy (`antsohihy`) | Iboina (`iboina_province`) | North Madagascar (`north_madagascar_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `tamarind` |  |
+| Beanka (`beanka`) | Mailaka (`mailaka_province`) | West Madagascar (`west_madagascar_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
+| Soalara (`soalara`) | Maroserana (`maroserana_province`) | West Madagascar (`west_madagascar_area`) | `hot_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
+| Mahabo (`mahabo`) | Menabe (`menabe_province`) | West Madagascar (`west_madagascar_area`) | `hot_semi_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
 
 ### Maghreb (`maghreb_region`) ? 30 locations
 

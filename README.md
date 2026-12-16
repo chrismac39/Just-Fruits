@@ -5,6 +5,18 @@ It contains synthesis-specific artwork, design notes, and Workshop draft
 materials. The project is an early scaffold: new goods, location assignments,
 consolidation rules, and production changes have not yet been implemented.
 
+The design is expanding beyond RGO geography toward agricultural development,
+secondary crop cultivation, and deliberate specialization over the campaign.
+Regional orchard RGOs remain meaningful long-term systems; advances, buildings,
+and production methods may represent cultivation and labor choices without
+proliferating individual fruit commodities. These mechanics are proposals
+requiring EU5 validation and phased design, not implemented features.
+
+The mod will be released in two phases. **Phase 1** is a straightforward RGO
+placement release. **Phase 2** will implement the broader agricultural system,
+including its buildings and production methods. Phase 2 mechanics are not
+required for the Phase 1 release.
+
 The planned playset is more vanilla-friendly: vanilla EU5 remains the map
 baseline, with Historical RGOs - Global and Just Goods. Just Goods requires
 Community Mod Framework, so CMF is an indirect dependency. More Locations is

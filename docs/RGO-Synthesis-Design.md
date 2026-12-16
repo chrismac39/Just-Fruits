@@ -8,6 +8,30 @@ and production-chain questions. The Phase 1 RGO categories below are the
 intended design direction; definitions, map assignments, balancing, and
 implementation details still need to be researched and built.
 
+## Release phases
+
+The mod will be released in two phases:
+
+1. **Phase 1 — Simple RGO placement.** Establish the planned RGO categories
+   and their geographic placement. This release is deliberately limited to
+   the RGO-placement work; it does not depend on the agricultural buildings,
+   production methods, or crop-development mechanics proposed below.
+2. **Phase 2 — Agricultural systems.** Implement the broader agricultural
+   system, including buildings and production methods for development,
+   secondary cultivation, and specialization. The Phase 2 scope will require
+   its own technical validation, balancing, and in-game testing.
+
+The detailed agricultural-development proposal below is a foundation for
+Phase 2, not a Phase 1 release requirement. Phase 1's exact RGO roster,
+definitions, and assignments still require research and review.
+
+The agricultural-development proposal in
+[Agricultural development and diversification](#agricultural-development-and-diversification)
+updates this direction. Where it conflicts with earlier Phase 1 statements
+below, treat the newer proposal as the current design direction and the older
+statement as provisional until it is reconciled. Neither proposal authorizes
+implementation before the required EU5 scripting and balance research.
+
 The former Concordia `rgo-synthesis` profile targeted EU5 1.4.5 and reused
 RGO Harmony's compatibility payload unchanged. This standalone repository
 contains no Synthesis goods, location assignments, consolidation rules, or
@@ -47,6 +71,125 @@ Synthesis therefore groups related fruit crops into economically meaningful
 categories while separately representing distinctive fruit crops and Old
 World / New World agricultural origins.
 
+## Agricultural development and diversification
+
+The project is intended to grow beyond geographically accurate primary RGO
+placement into a limited system for agricultural development, crop
+diversification, specialization, and globalization across the 1337–1836
+campaign. Its core distinction from Fruits Expanded is **economic depth, not
+commodity quantity**.
+
+The primary RGO represents a location's dominant agricultural resource.
+Buildings, advances, and production methods represent how that resource is
+cultivated and which additional crops are produced. Regional orchard RGOs
+remain viable agricultural systems throughout the campaign, not temporary
+placeholders awaiting replacement by specialized crops.
+
+### Regional orchard scope
+
+The broad regional orchard categories remain central: African, Eurasian
+temperate, Eurasian stone-fruit, Mediterranean, citrus, Asian tropical,
+American tropical, and American temperate orchards. Each abstracts multiple
+related fruits, nuts, and food-tree products into an economically meaningful
+commodity. A standalone crop RGO remains appropriate only when its historical
+economic significance, cultivation requirements, or geographic diffusion
+cannot be adequately represented by a regional orchard, secondary cultivation,
+production method, or advance.
+
+Distinctive crops such as mangoes, bananas, pineapples, coconuts, dates, and
+grapes remain candidates for standalone RGOs where supported by historical
+and gameplay evidence. Tamarind's standalone status is under review: its
+cultivation may instead be represented through appropriate regional tropical
+orchards. This updates the earlier Phase 1 position that treated tamarind as a
+settled standalone crop.
+
+Avoid both species-level commodity proliferation and replacing it with
+excessive numbers of buildings or production methods. Prefer shared,
+reusable mechanics and data-driven eligibility.
+
+### Agricultural development and labor systems
+
+Advances should unlock buildings that express distinct land-use, cultivation,
+and labor systems. The proposal distinguishes indigenous development from
+colonial agricultural reorganization:
+
+- **Indigenous development:** a baseline native food-forest or foraging
+  system, followed by advanced native agroforestry accessible without
+  colonial contact or European agricultural institutions. The advanced tier
+  improves the existing RGO and represents established management,
+  propagation, and harvesting. Low marketable output must not be mistaken for
+  low subsistence productivity.
+- **Colonial development:** an initial low-productivity land regime can
+  develop into independent free-labor farms or plantations requiring enslaved
+  pops. Later tiers may offer large free-labor enterprises or cooperatives,
+  and larger slave plantations requiring a substantial enslaved workforce.
+
+These are proposed alternatives, not finalized EU5 definitions or balance
+values. Mutually exclusive land-use buildings must not stack unrestricted
+bonuses. Labor requirements must constrain production; do not grant enslaved
+labor an arbitrary intrinsic efficiency bonus. Free-labor and coerced-labor
+paths should both remain viable, and late-game abolition and restructuring
+should be possible. Colonial governments should not use the proposed
+indigenous advanced-development path. Verify that each restriction and
+workforce requirement is technically expressible before adopting it.
+
+### Secondary cultivation
+
+Rural agricultural buildings should, if vanilla mechanics support them,
+produce secondary fruit commodities without replacing the location's primary
+RGO. For example, an American tropical orchard location could also produce
+mangoes or bananas, subject to crop availability and suitability.
+
+Prefer a small number of generic agricultural buildings with selectable
+production methods over a separate building for each species. Secondary
+production should use existing Synthesis or vanilla goods, be materially
+below a fully developed primary RGO, require suitable climate and agricultural
+advances, consume labor and potentially agricultural inputs, and be limited
+to eligible rural locations with an effective production cap.
+
+### Crop globalization and primary-RGO conversion
+
+Players and AI may eventually convert an eligible primary orchard RGO to an
+introduced commercial crop, representing landscape reorganization rather
+than an automatic upgrade. Conversion should require climatic and geographic
+suitability, relevant advances or infrastructure, access to the crop through
+production, markets, trade, or an overlord's economic network, and meaningful
+investment and establishment time.
+
+Conversion replaces the primary RGO and should incur substantial initial
+productivity loss, infrastructure or development restart costs, and delay.
+It can enable greater later specialization and export profitability, but
+should carry risk when market conditions change. Safeguards should prevent
+repeated switching in response to short-term price changes. An optional
+progression is crop access → secondary cultivation → commercial
+establishment → primary-RGO conversion.
+
+Mixed orchards and specialized agriculture should have different economic
+profiles. Mixed systems represent diverse local food-tree production and
+reduced dependence on one commodity; specialization concentrates production
+and export potential while increasing price exposure and reorganizing or
+displacing prior land use. Where feasible, distinguish subsistence food
+contributions from marketable RGO output. Do not assume indigenous systems
+were universally less productive per worker than colonial plantations.
+
+### Technical validation and phased implementation
+
+Before implementation, inspect installed vanilla EU5 definitions and working
+examples for RGO-changing effects, rural building eligibility, raw-material
+output, independent building commodity production, production methods,
+advance gates, labor and enslaved-pop requirements, colony/overlord
+relationships, market or trade access, agricultural suitability,
+mutually-exclusive buildings, AI decisions, and location-level performance.
+Separate confirmed vanilla functionality from mechanics that would need
+custom scripting or workarounds. Validate employment, building behavior, and
+economic balance before expanding the framework to more orchard categories.
+
+This is a foundation for research and phased design, not an instruction to
+implement every proposed mechanic at once. Static validation alone cannot
+establish in-game behavior; identify runtime-sensitive changes for EU5
+testing. These proposed buildings, production methods, and development
+mechanics belong to Phase 2; Phase 1 remains the simple RGO-placement release.
+
 ## Phase 1 RGO design
 
 ### Changes from Fruits Expanded
@@ -69,13 +212,14 @@ World / New World agricultural origins.
 | Bananas                           | Bananas                                                                                                  | Keep banana as a distinct Old World tropical crop; model its spread to the Americas through the Columbian Exchange. |
 | Pineapples                        | Pineapples                                                                                               | Keep pre-contact New World cultivation distinct; model its spread to the Old World through the Columbian Exchange. |
 
-The tropical orchard categories do not absorb goods that are already
-historically distinctive in the design: mango, tamarind, and banana for the
-Old World; pineapple, cocoa, and chili for the New World. Africa orchards
-remain distinct from Asia tropical orchards. Persimmons and lychees remain
-within their respective broad orchard categories. Nuts are not a separate
-RGO; walnuts, chestnuts, and similar managed tree crops are abstracted within
-the appropriate orchard categories. This permits `eurasia_temperate_orchard`
+The earlier Phase 1 taxonomy kept mango, tamarind, and banana distinct for the
+Old World and pineapple, cocoa, and chili distinct for the New World. The
+updated proposal keeps distinctive crops as candidates where justified, but
+reopens tamarind's standalone status for review. Africa orchards remain
+distinct from Asia tropical orchards. Persimmons and lychees remain within
+their respective broad orchard categories. Nuts are not a separate RGO;
+walnuts, chestnuts, and similar managed tree crops are abstracted within the
+appropriate orchard categories. This permits `eurasia_temperate_orchard`
 assignments in locations whose vanilla `fruit` RGO is better understood as
 significant nut cultivation than as primarily fleshy-fruit production.
 
@@ -139,29 +283,20 @@ productivity as crop exchange and more intensive agricultural management
 develop. The exact starting outputs, improved outputs, progression mechanics,
 and balance values remain intentionally undecided.
 
-## Crop diffusion and RGO switching
+## Crop diffusion and specialization — Phase 2 direction
 
-Just Fruits should provide specific player-facing options for switching
-eligible locations to appropriate fruit RGOs. These choices should make crop
-adoption deliberate rather than allowing unrestricted conversion: eligibility,
-costs, timing, climate, ownership, market access, and required crop exposure
-must be designed against the final game mechanics.
-
-Scripted AI events should provide a parallel path for historically plausible
-global fruit diffusion. The system should especially support:
-
-- introduction of Old World temperate fruits and orchard systems to suitable
-  New World locations after sustained contact;
-- transfer of distinctive crops between the Old and New Worlds during the
-  Columbian Exchange; and
-- development of colonial plantation monocultures for crops such as pineapple
-  and mango where climate, colonial control, and market conditions support
-  them.
-
-Player options and AI events should use the same eligibility principles and
-should not overwrite historically important RGOs without meaningful
-conditions. Exact triggers, effects, pacing, and AI weighting must be verified
-against installed vanilla definitions before implementation.
+The earlier design proposed player-facing RGO-switching options and scripted
+AI events for historically plausible crop diffusion, including Old World
+orchards entering suitable New World locations, Columbian Exchange crop
+transfers, and colonial plantation crops such as pineapple or mango. This
+remains relevant as historical context for Phase 2, but the updated
+[agricultural-development proposal](#agricultural-development-and-diversification)
+supersedes it as the system design: crop access, secondary cultivation, and
+commercial establishment may precede primary-RGO conversion. Player and AI
+behavior should follow the same eligibility principles and avoid overwriting
+historically important RGOs without meaningful conditions. Exact triggers,
+effects, pacing, and AI weighting require validation against installed vanilla
+definitions before Phase 2 implementation.
 
 ### America tropical orchard placeholder policy
 
@@ -221,7 +356,8 @@ remain a distinct good, but it will be produced through a new winery building
 and production chain rather than extracted directly from locations. Wineries
 will consume grapes and employ workers to manufacture wine.
 
-This production-chain direction is decided. The winery's exact construction
+This production-chain direction is decided for Phase 2. It is not part of the
+simple Phase 1 RGO-placement release. The winery's exact construction
 requirements, ownership, employment, production methods, input and output
 values, throughput, and balance remain to be developed. Inspect the installed
 vanilla winery, orchard, building, and production-method definitions before
@@ -230,7 +366,7 @@ locations.
 
 ## Production methods: monastic fruit cultivation
 
-Just Fruits should include new production methods that let monasteries
+Phase 2 should include new production methods that let monasteries
 specialize in fruit cultivation and receive appropriate fruit-production
 bonuses. This represents the recurring historical role of monasteries in
 orchard cultivation without requiring every monastic site to receive a fruit
@@ -239,7 +375,8 @@ RGO.
 The exact production methods, eligible monastery buildings, outputs, and
 bonuses remain to be designed and balanced. Inspect the installed vanilla
 monastery, orchard, and production-method definitions before implementation,
-and keep the feature compatible with the final fruit-good taxonomy.
+and keep the feature compatible with the final fruit-good taxonomy. This
+feature is not part of the Phase 1 RGO-placement release.
 
 ## Implementation principles
 
