@@ -5,11 +5,54 @@ every location in [the fruit-location inventory](../decisions/fruit-location-rev
 It never changes an assignment in game files. Candidate suggestions are
 discovery leads, not historical conclusions.
 
-The inventory contains 769 effective `fruit` locations for its documented
-EU5 1.4.9, Historical RGOs - Global 1.4.0, and Just Goods 1.1.0 baseline.
-That baseline does not change the design document's stated target game version.
-Historical RGOs - Global is used to establish the current fruit-location set;
-it is not a source of candidate goods.
+The current working inventory contains 769 effective `fruit` locations for
+its documented EU5 1.4.9, Historical RGOs - Global 1.4.0, and Just Goods 1.1.0
+baseline. It remains the active review for project planning. A separate
+inventory has now been generated from the refreshed installed source stack
+below for comparison; the existing working review remains unchanged. This
+does not change the design document's stated target game version. Historical
+RGOs - Global establishes the fruit-location set; it is not a source of
+candidate goods.
+
+On 2026-12-17, the installed source stack was checked and found synchronized
+with Steam (`NeedsUpdate=0`, `NeedsDownload=0`). It consists of EU5 1.4.10,
+Historical RGOs - Global 1.4, Just Goods 1.1.0, and the English geography
+localization shipped with EU5 1.4.10. Steam's installed EU5 build ID is
+27086590. The Workshop items' installed manifests match their latest
+timestamps: 2026-11-25 for Historical RGOs - Global and 2026-11-29 for Just
+Goods. The local research configuration points to the installed EU5 and Just
+Goods goods definitions. Current source fingerprints are:
+
+| Input | Current version / fingerprint |
+| --- | --- |
+| EU5 map | 1.4.10; `in_game/map_data/location_templates.txt` SHA-256 `e2aa09feeb4416a0599b0b39b225c533e2e5b2dfb4f99ea778f7ea99a203af61`; `definitions.txt` SHA-256 `9a9df23e4415e9d450db7d015231708540d151285017bb5b8aca61cadf2ed265` |
+| EU5 raw goods | 1.4.10; `in_game/common/goods/` tree SHA-256 `010ec9bcac96189a0f24c85cbdd34740ed9ef32e51bd915c5d1d98d662359f88` (6 files) |
+| Historical RGOs - Global map | Workshop 3602513956, version 1.4 (metadata supports 1.4.0), updated 2026-11-25; `in_game/map_data/location_templates.txt` SHA-256 `381c327a92645c0ac8bc202b1c7aed64b0aa084c1ec03bd4691e2301586c7d9b` |
+| Historical RGOs - Global source | Installed Workshop manifest `9186995408435366040`; source-tree SHA-256 `63baa1aca8d199c6f007d62f846d3e91c99beeb943f24a6e053cd0cf56a649a8` (5 files) |
+| Just Goods source | Workshop 3785316314, version 1.1.0, updated 2026-11-29; installed Workshop manifest `128299940889447788`; source-tree SHA-256 `6a2d2282eccd50fd18968026ff368054997ace4d17df30de9a472e041323ca8f` (1,039 files) |
+| Just Goods raw goods | `in_game/common/goods/` tree SHA-256 `ea4c6b15529a5107a5800f2a6f26f137743b1850432ef434293ee508791ef43c` (8 files) |
+| EU5 English location names | `location_names/location_names_l_english.yml` SHA-256 `dfe51d8ddafde62910d80f2e1aebc11a311bc76ac94d76dc3150d1efd54af44e` |
+| EU5 English province names | `province_names_l_english.yml` SHA-256 `88a5fd7198599b16a47c62c25299fb4d758f2c5ec09c64e0a46e46c2dd9bd8d4` |
+| EU5 English area names | `area_l_english.yml` SHA-256 `0a968593fe99d946eb52551524bb205fd10eaba528877c92ee36466524895141` |
+| EU5 English region names | `region_names_l_english.yml` SHA-256 `a10b2f0d60e45203a3d5b945829052400cc82f9e9b039121fb45bd6d7fbdabc0` |
+
+Tree fingerprints use ordinally sorted slash-separated relative paths and
+SHA-256 over each UTF-8 path, a NUL byte, raw file bytes, and a NUL byte;
+nested `.git` directories are excluded.
+
+The new [EU5 1.4.10 inventory](../decisions/fruit-location-review-1.4.10.md)
+and [comparison report](../decisions/fruit-location-review-comparison-1.4.10.md)
+are generated from this installed source stack. The effective fruit set still
+contains 769 locations: no locations were added or removed. One shared
+location, Wathaurong, has a climate change from `cold_semi_arid` to `oceanic`.
+The Just Goods audit counts 1,197 startup setter statements targeting 1,197
+locations, versus the previous inventory's 1,198 statements targeting the
+same 1,197 IDs. One Just Goods setter assigns `gunflint` to `angelholm`, which
+is absent from both installed location maps and EU5 definitions; it does not
+affect the effective inventory. Startup assignments are split between
+`common/on_action/` and `common/scripted_effects/*_rgo_effects.txt`; both
+layers were followed. Review the comparison before making final RGO
+assignments.
 
 ## Local setup
 

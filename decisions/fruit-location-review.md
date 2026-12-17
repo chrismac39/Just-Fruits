@@ -8,10 +8,16 @@ layers are applied: **769 locations**. Use the blank **Proposed RGO** and
 **Review notes** columns to decide which locations should receive one of the
 new goods; no replacement decisions are made here.
 
-This inventory uses the current installed/pinned **EU5 1.4.9** baseline, as
-requested. It does not change the separate 1.4.5 design target recorded in
-[the design notes](../docs/RGO-Synthesis-Design.md); re-audit before treating
-these assignments as authoritative for 1.4.5.
+This is the project's current working review inventory for proposed location
+assignments. Its 769-location count and rows were computed from the exact
+source pins listed below. EU5, Historical RGOs - Global, Just Goods, and the
+English geography localization have since been refreshed to their latest
+installed versions, but this inventory has not yet been recalculated from
+those files. Current source fingerprints are recorded in the
+[RGO research workflow](../docs/rgo-research.md); verify any source-driven
+differences before using assignments in a playtest build. This does not
+change the separate 1.4.5 design target recorded in
+[the design notes](../docs/RGO-Synthesis-Design.md).
 
 ## Source layers and method
 
@@ -52,7 +58,7 @@ show the exact location ID instead. The province-name key is absent for 57
 distinct listed provinces, and the area-name key is absent for 40 distinct
 listed areas; those cells show the exact scope ID.
 
-## Pinned inputs
+## Inputs used to calculate this inventory
 
 | Input | Version / pin | Audited file(s) |
 | --- | --- | --- |
