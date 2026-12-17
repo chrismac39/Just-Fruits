@@ -973,55 +973,55 @@ listed areas; those cells show the exact scope ID.
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `pinggu` | `jizhou_province` | `beiping_area` | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `laoting` | `luanzhou_province` | `beiping_area` | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `luxian` | `tongzhou_beizhili_province` | `beiping_area` | `continental` | `grasslands` | `wheat` | `fruit` | ? | `fruit` |  |  |
-| `jimo` | `jiaozhou_province` | `haiyou_area` | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `neihuang` | `daming_province` | `hebei_area` | `cold_semi_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `xinxiang` | `weihui_province` | `hebei_area` | `cold_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `fugou` | `kaifeng_province` | `henan_area` | `subtropical` | `grasslands` | `livestock` | `fruit` | ? | `fruit` |  |  |
-| `yexian` | `yuzhou_province` | `henan_area` | `subtropical` | `grasslands` | `livestock` | `fruit` | ? | `fruit` |  |  |
-| `wudi` | `binzhou_province` | `shandong_area` | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `zhanhua` | `binzhou_province` | `shandong_area` | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `laoling` | `wuding_shandong_province` | `shandong_area` | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `yangxin` | `wuding_shandong_province` | `shandong_area` | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `baode` | `baode_province` | `shanxi_area` | `cold_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `linxian` | `shizhou_shanxi_province` | `shanxi_area` | `cold_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `pinglu` | `xiezhou_province` | `shanxi_area` | `cold_semi_arid` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `ruicheng` | `xiezhou_province` | `shanxi_area` | `cold_semi_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `shilou` | `xizhou_province` | `shanxi_area` | `cold_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `gaoping` | `zezhou_province` | `shanxi_area` | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `qingchi` | `qingchi` | `yannan_area` | `cold_semi_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `anping` | `shenzhou_province` | `yannan_area` | `cold_arid` | `grasslands` | `wheat` | `fruit` | ? | `fruit` |  |  |
-| `pingji` | `zhaozhou_province` | `yannan_area` | `cold_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| `pinggu` | `jizhou_province` | `beiping_area` | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| `laoting` | `luanzhou_province` | `beiping_area` | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| `luxian` | `tongzhou_beizhili_province` | `beiping_area` | `continental` | `grasslands` | `wheat` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| `jimo` | `jiaozhou_province` | `haiyou_area` | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| `neihuang` | `daming_province` | `hebei_area` | `cold_semi_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| `xinxiang` | `weihui_province` | `hebei_area` | `cold_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| `fugou` | `kaifeng_province` | `henan_area` | `subtropical` | `grasslands` | `livestock` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| `yexian` | `yuzhou_province` | `henan_area` | `subtropical` | `grasslands` | `livestock` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| `wudi` | `binzhou_province` | `shandong_area` | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| `zhanhua` | `binzhou_province` | `shandong_area` | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| `laoling` | `wuding_shandong_province` | `shandong_area` | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| `yangxin` | `wuding_shandong_province` | `shandong_area` | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| `baode` | `baode_province` | `shanxi_area` | `cold_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| `linxian` | `shizhou_shanxi_province` | `shanxi_area` | `cold_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| `pinglu` | `xiezhou_province` | `shanxi_area` | `cold_semi_arid` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| `ruicheng` | `xiezhou_province` | `shanxi_area` | `cold_semi_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| `shilou` | `xizhou_province` | `shanxi_area` | `cold_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| `gaoping` | `zezhou_province` | `shanxi_area` | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| `qingchi` | `qingchi` | `yannan_area` | `cold_semi_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| `anping` | `shenzhou_province` | `yannan_area` | `cold_arid` | `grasslands` | `wheat` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| `pingji` | `zhaozhou_province` | `yannan_area` | `cold_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
 
 ### Northern Germany (`north_german_region`) ? 14 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Stendal (`stendal`) | Altmark (`altmark_province`) | Brandenburg (`brandenburg_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Marburg (`marburg`) | Hesse Highlands (`hessen_bergland_province`) | Hesse (`hesse_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Melsungen (`melsungen`) | Hesse Highlands (`hessen_bergland_province`) | Hesse (`hesse_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Oppenheim (`oppenheim`) | Lower Main (`untermain_province`) | Hesse (`hesse_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Lauterbach (`lauterbach`) | Vogelsberg (`vogelsberg_province`) | Hesse (`hesse_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Amersfoort (`amersfoort`) | North Holland (`north_holland_province`) | Holland (`holland_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Gifhorn (`gifhorn`) | Braunschweig (`brunswick_province`) | Lower Saxony (`lower_saxony_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Stade (`stade`) | Elbe Marshes (`elbmarch_province`) | Lower Saxony (`lower_saxony_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Bückeburg (`buckeburg`) | Hanover (`hanover_province`) | Lower Saxony (`lower_saxony_area`) | `oceanic` | `grasslands` | `wool` | `fruit` | ? | `fruit` |  |  |
-| Ebstorf (`ebstorf`) | Lüneburg Heath (`luneburger_heide_province`) | Lower Saxony (`lower_saxony_area`) | `oceanic` | `grasslands` | `wool` | `fruit` | ? | `fruit` |  |  |
-| Mayen (`mayen`) | Eifel (`eifel_province`) | Rhineland (`rhineland_area`) | `oceanic` | `farmland` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Saarburg (`saarburg`) | Hunsrück (`hunsruck_province`) | Rhineland (`rhineland_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Liebenwerda (`liebenwerda`) | Elbtal (`elbtal_province`) | Upper Saxony (`upper_saxony_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Merseburg (`merseburg`) | Lower Saale (`saale_province`) | Upper Saxony (`upper_saxony_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Stendal (`stendal`) | Altmark (`altmark_province`) | Brandenburg (`brandenburg_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Marburg (`marburg`) | Hesse Highlands (`hessen_bergland_province`) | Hesse (`hesse_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Melsungen (`melsungen`) | Hesse Highlands (`hessen_bergland_province`) | Hesse (`hesse_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Oppenheim (`oppenheim`) | Lower Main (`untermain_province`) | Hesse (`hesse_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Lauterbach (`lauterbach`) | Vogelsberg (`vogelsberg_province`) | Hesse (`hesse_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Amersfoort (`amersfoort`) | North Holland (`north_holland_province`) | Holland (`holland_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Gifhorn (`gifhorn`) | Braunschweig (`brunswick_province`) | Lower Saxony (`lower_saxony_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Stade (`stade`) | Elbe Marshes (`elbmarch_province`) | Lower Saxony (`lower_saxony_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Bückeburg (`buckeburg`) | Hanover (`hanover_province`) | Lower Saxony (`lower_saxony_area`) | `oceanic` | `grasslands` | `wool` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Ebstorf (`ebstorf`) | Lüneburg Heath (`luneburger_heide_province`) | Lower Saxony (`lower_saxony_area`) | `oceanic` | `grasslands` | `wool` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Mayen (`mayen`) | Eifel (`eifel_province`) | Rhineland (`rhineland_area`) | `oceanic` | `farmland` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Saarburg (`saarburg`) | Hunsrück (`hunsruck_province`) | Rhineland (`rhineland_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Liebenwerda (`liebenwerda`) | Elbtal (`elbtal_province`) | Upper Saxony (`upper_saxony_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Merseburg (`merseburg`) | Lower Saale (`saale_province`) | Upper Saxony (`upper_saxony_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
 
 ### Nubia (`nubia_region`) ? 4 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| El Metemma (`el_metemma`) | Bayuda (`bayuda_province`) | Nubia (`nubia_proper_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Selima (`selima`) | Erg Selima (`erg_selima_province`) | Nubia (`nubia_proper_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `berber` | Makuria (`makuria_province`) | Nubia (`nubia_proper_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Dongola (`dongola`) | Makuria (`makuria_province`) | Nubia (`nubia_proper_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| El Metemma (`el_metemma`) | Bayuda (`bayuda_province`) | Nubia (`nubia_proper_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| Selima (`selima`) | Erg Selima (`erg_selima_province`) | Nubia (`nubia_proper_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| `berber` | Makuria (`makuria_province`) | Nubia (`nubia_proper_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| Dongola (`dongola`) | Makuria (`makuria_province`) | Nubia (`nubia_proper_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
 
 ### Persia (`persia_region`) ? 38 locations
 
