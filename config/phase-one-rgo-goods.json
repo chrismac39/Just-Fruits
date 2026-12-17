@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "goods": [
+    {
+      "id": "africa_orchard",
+      "name": "African Orchard",
+      "description": "Fruit and nut crops from African orchard and agroforestry systems.",
+      "rgb": [111, 121, 55]
+    },
+    {
+      "id": "america_temperate_orchard",
+      "name": "American Temperate Orchard",
+      "description": "Fruit and nut crops from Indigenous temperate orchards, forest gardens, and managed groves in the Americas.",
+      "rgb": [132, 91, 56]
+    },
+    {
+      "id": "america_tropical_orchard",
+      "name": "American Tropical Orchard",
+      "description": "Fruit crops from tropical orchard and agroforestry systems in the Americas.",
+      "rgb": [69, 139, 58]
+    },
+    {
+      "id": "asia_tropical_orchard",
+      "name": "Asian Tropical Orchard",
+      "description": "Fruit crops from tropical orchard and agroforestry systems in Asia.",
+      "rgb": [42, 153, 117]
+    },
+    {
+      "id": "banana",
+      "name": "Banana",
+      "description": "Bananas and closely related cultivated plantains.",
+      "rgb": [234, 198, 61]
+    },
+    {
+      "id": "citrus_orchard",
+      "name": "Citrus Orchard",
+      "description": "Citrus fruit from orchards and managed groves.",
+      "rgb": [239, 138, 42]
+    },
+    {
+      "id": "coconut",
+      "name": "Coconut",
+      "description": "Coconuts from tropical palm agriculture.",
+      "rgb": [122, 90, 55]
+    },
+    {
+      "id": "datepalm",
+      "name": "Date Palm",
+      "description": "Dates produced through date-palm agriculture.",
+      "rgb": [163, 103, 43]
+    },
+    {
+      "id": "eurasia_stonefruit_orchard",
+      "name": "Eurasian Stone-Fruit Orchard",
+      "description": "Stone fruit from Eurasian orchards, including plums, peaches, and cherries.",
+      "rgb": [173, 79, 99]
+    },
+    {
+      "id": "eurasia_temperate_orchard",
+      "name": "Eurasian Temperate Orchard",
+      "description": "Fruit and nut crops from Eurasian temperate orchards and managed tree groves.",
+      "rgb": [134, 88, 136]
+    },
+    {
+      "id": "grapes",
+      "name": "Grapes",
+      "description": "Grapes cultivated for direct consumption and processing.",
+      "rgb": [99, 57, 115]
+    },
+    {
+      "id": "mango",
+      "name": "Mango",
+      "description": "Mangoes cultivated or harvested in historically supported regions.",
+      "rgb": [239, 113, 37]
+    },
+    {
+      "id": "mediterranean_orchard",
+      "name": "Mediterranean Orchard",
+      "description": "Fruit and nut crops from Mediterranean orchards and managed groves.",
+      "rgb": [188, 87, 67]
+    },
+    {
+      "id": "pineapple",
+      "name": "Pineapple",
+      "description": "Pineapples cultivated in historically supported regions.",
+      "rgb": [215, 164, 40]
+    },
+    {
+      "id": "tamarind",
+      "name": "Tamarind",
+      "description": "Tamarind harvested or cultivated in historically supported regions.",
+      "rgb": [99, 86, 51]
+    }
+  ]
+}

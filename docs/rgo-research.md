@@ -63,15 +63,18 @@ ignored `.local/rgo-research.json` file:
 ```json
 {
   "gamePath": "C:\\path\\to\\Europa Universalis V\\game",
-  "justGoodsGoodsDirectory": "C:\\path\\to\\Just Goods\\game\\in_game\\common\\goods"
+  "justGoodsGoodsDirectory": "C:\\path\\to\\Just Goods\\game\\in_game\\common\\goods",
+  "historicalRgosGlobalLocationTemplates": "C:\\path\\to\\Historical RGOs - Global\\in_game\\map_data\\location_templates.txt"
 }
 ```
 
 The game path must be the `game` directory containing `in_game`; the Just Goods
-path must contain its raw-material definition `.txt` files. Alternatively, set
+path must contain its raw-material definition `.txt` files. The Global map
+path is also required by `npm run build:mod` and must point to the installed
+mod's `in_game/map_data/location_templates.txt`. Alternatively, set
 `EU5_GAME_PATH` and `JUST_GOODS_GOODS_PATH`, or pass `--game-path` and
-`--just-goods-goods-path`. Machine-specific paths and API cache data remain
-under ignored `.local/`.
+`--just-goods-goods-path` for the research workflow. Machine-specific paths
+and API cache data remain under ignored `.local/`.
 
 ## Three-stage workflow
 

@@ -11,6 +11,11 @@ import type {
 const fruitReviewHeading = "## Location inventory";
 const expectedFruitLocationCount = 769;
 
+export interface FruitReviewDecision {
+  locationId: string;
+  proposedRgo: string | null;
+}
+
 function splitMarkdownTableRow(line: string): string[] {
   const cells: string[] = [];
   let cell = "";
@@ -52,7 +57,9 @@ function uncodeCell(value: string): string {
   return value.replace(/^`([^`]*)`$/, "$1");
 }
 
-export function parseFruitReviewLocations(markdown: string): LocationInput[] {
+function parseFruitReviewRows(
+  markdown: string,
+): Array<{ location: LocationInput; proposedRgo: string | null }> {
   const headingIndex = markdown.indexOf(fruitReviewHeading);
   if (headingIndex < 0) {
     throw new Error(
@@ -60,7 +67,8 @@ export function parseFruitReviewLocations(markdown: string): LocationInput[] {
     );
   }
 
-  const rows: LocationInput[] = [];
+  const rows: Array<{ location: LocationInput; proposedRgo: string | null }> =
+    [];
   let currentRegion: { id: string; name: string } | undefined;
   const section = markdown.slice(headingIndex + fruitReviewHeading.length);
   const regionPattern = /^### (.+?) \(`([^`]+)`\)\s+(?:[–—-]|\?)\s+\d+ locations$/;
@@ -134,16 +142,26 @@ export function parseFruitReviewLocations(markdown: string): LocationInput[] {
       "Research the locally appropriate starting RGO; prioritize pre-1337 evidence and do not propose generic fruit.",
     ].join("; ");
 
+    const proposedRgo = uncodeCell(cells[9]);
+    if (proposedRgo && !/^[a-z0-9_]+$/.test(proposedRgo)) {
+      throw new Error(
+        `Fruit review row at line ${lineIndex + 1} has invalid proposed RGO "${proposedRgo}"`,
+      );
+    }
+
     rows.push({
-      id: location.id,
-      englishName: location.name,
-      context,
-      eu5Province: province.name,
-      eu5ProvinceId: province.id,
-      eu5Area: area.name,
-      eu5AreaId: area.id,
-      eu5Region: currentRegion.name,
-      eu5RegionId: currentRegion.id,
+      location: {
+        id: location.id,
+        englishName: location.name,
+        context,
+        eu5Province: province.name,
+        eu5ProvinceId: province.id,
+        eu5Area: area.name,
+        eu5AreaId: area.id,
+        eu5Region: currentRegion.name,
+        eu5RegionId: currentRegion.id,
+      },
+      proposedRgo: proposedRgo || null,
     });
   }
 
@@ -152,11 +170,24 @@ export function parseFruitReviewLocations(markdown: string): LocationInput[] {
       `Fruit review inventory contains ${rows.length} effective fruit rows; expected ${expectedFruitLocationCount}`,
     );
   }
-  if (new Set(rows.map((row) => row.id)).size !== rows.length) {
+  if (new Set(rows.map((row) => row.location.id)).size !== rows.length) {
     throw new Error("The fruit review table contains duplicate location IDs");
   }
 
   return rows;
+}
+
+export function parseFruitReviewLocations(markdown: string): LocationInput[] {
+  return parseFruitReviewRows(markdown).map((row) => row.location);
+}
+
+export function parseFruitReviewDecisions(
+  markdown: string,
+): FruitReviewDecision[] {
+  return parseFruitReviewRows(markdown).map(({ location, proposedRgo }) => ({
+    locationId: location.id,
+    proposedRgo,
+  }));
 }
 
 export async function readFruitReviewLocations(

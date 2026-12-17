@@ -91,6 +91,16 @@
       }
     },
     {
+      "id": "america_temperate_orchard",
+      "aliases": {
+        "en": ["pawpaw", "american persimmon", "native plum", "crabapple", "hickory"],
+        "fr": ["asiminier", "plaqueminier de Virginie", "prunier indigène"],
+        "de": ["Pawpaw", "amerikanische Persimone", "Wildpflaume"],
+        "es": ["pawpaw", "caqui americano", "ciruela nativa"],
+        "pt": ["pawpaw", "caqui-americano", "ameixa nativa"]
+      }
+    },
+    {
       "id": "asia_tropical_orchard",
       "aliases": {
         "en": ["jackfruit", "breadfruit", "durian", "rambutan", "mangosteen"],

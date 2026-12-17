@@ -1,0 +1,742 @@
+import assert from "node:assert/strict";
+import {
+  mkdir,
+  readFile,
+  readdir,
+  rm,
+  writeFile,
+} from "node:fs/promises";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { parseFruitReviewDecisions } from "./rgo-research/inventory.js";
+
+const rootDirectory = path.resolve(
+  path.dirname(fileURLToPath(import.meta.url)),
+  "..",
+);
+const localConfigPath = ".local/rgo-research.json";
+const outputDirectory = path.join(rootDirectory, "dist", "just_fruits");
+const utf8Bom = "\uFEFF";
+
+interface LocalConfig {
+  gamePath: string;
+  justGoodsGoodsDirectory: string;
+  historicalRgosGlobalLocationTemplates: string;
+}
+
+interface PhaseOneGood {
+  id: string;
+  name: string;
+  description: string;
+  rgb: [number, number, number];
+}
+
+interface PhaseOneDecisions {
+  sourceInventory: string;
+  approvedProposalCount: number;
+  assignmentCount: number;
+  tuberHandoffs: Array<{ locationId: string; good: string }>;
+  maianaAtoll: {
+    locationId: string;
+    justFruitsGood: string;
+    supersededTuberProposal: string;
+  };
+}
+
+interface BuildInput {
+  goods: PhaseOneGood[];
+  assignments: Array<{ locationId: string; good: string }>;
+  vanillaFruitBlock: string;
+  artworkFiles: Map<string, Buffer>;
+  metadata: string;
+}
+
+function isRgbTuple(value: unknown): value is [number, number, number] {
+  return (
+    Array.isArray(value) &&
+    value.length === 3 &&
+    value.every(
+      (component) =>
+        typeof component === "number" &&
+        Number.isInteger(component) &&
+        component >= 0 &&
+        component <= 255,
+    )
+  );
+}
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return Boolean(value) && typeof value === "object" && !Array.isArray(value);
+}
+
+function requireRecord(value: unknown, description: string): Record<string, unknown> {
+  if (!isRecord(value)) {
+    throw new Error(`${description} must be a JSON object`);
+  }
+  return value;
+}
+
+function requireString(
+  record: Record<string, unknown>,
+  key: string,
+  description: string,
+): string {
+  const value = record[key];
+  if (typeof value !== "string" || !value.trim()) {
+    throw new Error(`${description} ${key} must be a non-empty string`);
+  }
+  return value;
+}
+
+async function readJson(filePath: string): Promise<unknown> {
+  return JSON.parse(await readFile(filePath, "utf8")) as unknown;
+}
+
+async function readLocalConfig(): Promise<LocalConfig> {
+  const parsed = requireRecord(
+    await readJson(path.join(rootDirectory, localConfigPath)),
+    localConfigPath,
+  );
+  return {
+    gamePath: requireString(parsed, "gamePath", localConfigPath),
+    justGoodsGoodsDirectory: requireString(
+      parsed,
+      "justGoodsGoodsDirectory",
+      localConfigPath,
+    ),
+    historicalRgosGlobalLocationTemplates: requireString(
+      parsed,
+      "historicalRgosGlobalLocationTemplates",
+      localConfigPath,
+    ),
+  };
+}
+
+function parseTopLevelIds(contents: string): Set<string> {
+  const ids = new Set<string>();
+  const normalized = contents.replace(/^\uFEFF/, "");
+  for (const match of normalized.matchAll(/^([A-Za-z0-9_]+)\s*=\s*\{/gm)) {
+    ids.add(match[1]);
+  }
+  return ids;
+}
+
+async function readTopLevelIdsFromDirectory(
+  directory: string,
+): Promise<Set<string>> {
+  const entries = await readdir(directory, { withFileTypes: true });
+  const files = entries
+    .filter((entry) => entry.isFile() && path.extname(entry.name) === ".txt")
+    .map((entry) => path.join(directory, entry.name));
+  const idSets = await Promise.all(
+    files.map(async (filePath) =>
+      parseTopLevelIds(await readFile(filePath, "utf8")),
+    ),
+  );
+  return new Set(idSets.flatMap((ids) => [...ids]));
+}
+
+async function readGameReadyArtwork(): Promise<Map<string, Buffer>> {
+  const graphicsRoot = path.join(rootDirectory, "main_menu", "gfx");
+  const assets = new Map<string, Buffer>();
+  async function visit(directory: string): Promise<void> {
+    const entries = await readdir(directory, { withFileTypes: true });
+    for (const entry of entries) {
+      const filePath = path.join(directory, entry.name);
+      if (entry.isDirectory()) {
+        await visit(filePath);
+      } else if (entry.isFile() && path.extname(entry.name) === ".dds") {
+        const relativePath = path
+          .relative(rootDirectory, filePath)
+          .split(path.sep)
+          .join("/");
+        assets.set(relativePath, await readFile(filePath));
+      }
+    }
+  }
+  await visit(graphicsRoot);
+  return assets;
+}
+
+function extractTopLevelBlock(contents: string, id: string): string {
+  const match = new RegExp(`^${id}[ \\t]*=[ \\t]*\\{`, "m").exec(contents);
+  if (!match || match.index === undefined) {
+    throw new Error(`Could not find the vanilla ${id} good definition`);
+  }
+  const openingBrace = contents.indexOf("{", match.index);
+  let depth = 0;
+  let inString = false;
+  let escaped = false;
+  let inComment = false;
+
+  for (let index = openingBrace; index < contents.length; index += 1) {
+    const character = contents[index];
+    if (inComment) {
+      if (character === "\n") {
+        inComment = false;
+      }
+      continue;
+    }
+    if (inString) {
+      if (escaped) {
+        escaped = false;
+      } else if (character === "\\") {
+        escaped = true;
+      } else if (character === '"') {
+        inString = false;
+      }
+      continue;
+    }
+    if (character === "#") {
+      inComment = true;
+    } else if (character === '"') {
+      inString = true;
+    } else if (character === "{") {
+      depth += 1;
+    } else if (character === "}") {
+      depth -= 1;
+      if (depth === 0) {
+        return contents.slice(match.index, index + 1);
+      }
+    }
+  }
+  throw new Error(`The vanilla ${id} good definition has unbalanced braces`);
+}
+
+function transformVanillaFruitBlock(
+  vanillaFruitBlock: string,
+  good: PhaseOneGood,
+): string {
+  let colorReplacements = 0;
+  const transformed = vanillaFruitBlock
+    .replace(/^fruit(?=[ \t]*=)/m, good.id)
+    .replace(
+      /^([ \t]*color[ \t]*=[ \t]*)goods_fruit([ \t]*)$/gm,
+      (_line, prefix: string, suffix: string) => {
+        colorReplacements += 1;
+        return `${prefix}goods_${good.id}${suffix}`;
+      },
+    );
+  if (!transformed.startsWith(`${good.id} = {`) || colorReplacements !== 1) {
+    throw new Error(
+      `Could not safely specialize the vanilla fruit definition for ${good.id}`,
+    );
+  }
+  return transformed;
+}
+
+function parseGoodsConfig(value: unknown): PhaseOneGood[] {
+  const record = requireRecord(value, "config/phase-one-rgo-goods.json");
+  if (record.version !== 1 || !Array.isArray(record.goods)) {
+    throw new Error("Phase 1 goods config has an unsupported format");
+  }
+  return record.goods.map((value, index): PhaseOneGood => {
+    const good = requireRecord(value, `Phase 1 good ${index + 1}`);
+    const id = requireString(good, "id", `Phase 1 good ${index + 1}`);
+    const name = requireString(good, "name", `Phase 1 good ${id}`);
+    const description = requireString(
+      good,
+      "description",
+      `Phase 1 good ${id}`,
+    );
+    if (
+      !/^[a-z0-9_]+$/.test(id) ||
+      !isRgbTuple(good.rgb)
+    ) {
+      throw new Error(`Phase 1 good ${id} has an invalid ID or RGB color`);
+    }
+    return {
+      id,
+      name,
+      description,
+      rgb: good.rgb,
+    };
+  });
+}
+
+function parseDecisionConfig(value: unknown): PhaseOneDecisions {
+  const record = requireRecord(value, "config/phase-one-rgo-decisions.json");
+  if (
+    record.version !== 1 ||
+    typeof record.approvedProposalCount !== "number" ||
+    typeof record.assignmentCount !== "number" ||
+    !Array.isArray(record.tuberHandoffs)
+  ) {
+    throw new Error("Phase 1 decision config has an unsupported format");
+  }
+  const handoffs = record.tuberHandoffs.map((value, index) => {
+    const handoff = requireRecord(value, `Tuber handoff ${index + 1}`);
+    return {
+      locationId: requireString(handoff, "locationId", "Tuber handoff"),
+      good: requireString(handoff, "good", "Tuber handoff"),
+    };
+  });
+  const maiana = requireRecord(record.maianaAtoll, "Maiana Atoll decision");
+  return {
+    sourceInventory: requireString(
+      record,
+      "sourceInventory",
+      "Phase 1 decision config",
+    ),
+    approvedProposalCount: record.approvedProposalCount,
+    assignmentCount: record.assignmentCount,
+    tuberHandoffs: handoffs,
+    maianaAtoll: {
+      locationId: requireString(maiana, "locationId", "Maiana Atoll decision"),
+      justFruitsGood: requireString(
+        maiana,
+        "justFruitsGood",
+        "Maiana Atoll decision",
+      ),
+      supersededTuberProposal: requireString(
+        maiana,
+        "supersededTuberProposal",
+        "Maiana Atoll decision",
+      ),
+    },
+  };
+}
+
+function assertSameIds(
+  expected: Iterable<string>,
+  actual: Iterable<string>,
+  description: string,
+): void {
+  const expectedSet = new Set(expected);
+  const actualSet = new Set(actual);
+  const missing = [...expectedSet].filter((id) => !actualSet.has(id));
+  const unexpected = [...actualSet].filter((id) => !expectedSet.has(id));
+  if (missing.length || unexpected.length) {
+    throw new Error(
+      `${description} differs; missing: ${missing.join(", ") || "none"}; unexpected: ${unexpected.join(", ") || "none"}`,
+    );
+  }
+}
+
+async function loadBuildInput(): Promise<BuildInput> {
+  const localConfig = await readLocalConfig();
+  const gamePath = path.resolve(rootDirectory, localConfig.gamePath);
+  const justGoodsGoodsDirectory = path.resolve(
+    rootDirectory,
+    localConfig.justGoodsGoodsDirectory,
+  );
+  const globalLocationTemplatesPath = path.resolve(
+    rootDirectory,
+    localConfig.historicalRgosGlobalLocationTemplates,
+  );
+  const decisions = parseDecisionConfig(
+    await readJson(
+      path.join(rootDirectory, "config", "phase-one-rgo-decisions.json"),
+    ),
+  );
+  const goods = parseGoodsConfig(
+    await readJson(
+      path.join(rootDirectory, "config", "phase-one-rgo-goods.json"),
+    ),
+  );
+  if (new Set(goods.map((good) => good.id)).size !== goods.length) {
+    throw new Error("Phase 1 goods config contains duplicate IDs");
+  }
+
+  const researchConfig = requireRecord(
+    await readJson(
+      path.join(rootDirectory, "config", "rgo-research-crops.json"),
+    ),
+    "config/rgo-research-crops.json",
+  );
+  if (!Array.isArray(researchConfig.plannedRgos)) {
+    throw new Error("RGO research config has no plannedRgos array");
+  }
+  const plannedRgoIds = researchConfig.plannedRgos.map((entry, index) => {
+    const plannedRgo = requireRecord(entry, `Planned RGO ${index + 1}`);
+    return requireString(plannedRgo, "id", `Planned RGO ${index + 1}`);
+  });
+  assertSameIds(
+    goods.map((good) => good.id),
+    plannedRgoIds,
+    "Phase 1 goods and research catalog",
+  );
+
+  const inventory = await readFile(
+    path.join(rootDirectory, decisions.sourceInventory),
+    "utf8",
+  );
+  const reviewDecisions = parseFruitReviewDecisions(inventory);
+  const handoffIds = decisions.tuberHandoffs.map(
+    (handoff) => handoff.locationId,
+  );
+  if (new Set(handoffIds).size !== handoffIds.length) {
+    throw new Error("Phase 1 decision config contains duplicate tuber handoffs");
+  }
+  const actualHandoffIds = reviewDecisions
+    .filter(
+      (row) => row.proposedRgo === null || row.proposedRgo === "taro",
+    )
+    .map((row) => row.locationId);
+  assertSameIds(
+    handoffIds,
+    actualHandoffIds,
+    "Approved tuber handoffs and unimplemented proposals",
+  );
+  const approvedProposalCount = reviewDecisions.filter(
+    (row) => row.proposedRgo !== null,
+  ).length;
+  if (approvedProposalCount !== decisions.approvedProposalCount) {
+    throw new Error(
+      `Approved proposal count is ${approvedProposalCount}; expected ${decisions.approvedProposalCount}`,
+    );
+  }
+
+  const assignments = reviewDecisions.flatMap((row) => {
+    if (handoffIds.includes(row.locationId)) {
+      return [];
+    }
+    if (!row.proposedRgo) {
+      throw new Error(`No approved RGO exists for ${row.locationId}`);
+    }
+    return [{ locationId: row.locationId, good: row.proposedRgo }];
+  });
+  if (assignments.length !== decisions.assignmentCount) {
+    throw new Error(
+      `Approved assignment count is ${assignments.length}; expected ${decisions.assignmentCount}`,
+    );
+  }
+
+  const maianaDecision = reviewDecisions.find(
+    (row) => row.locationId === decisions.maianaAtoll.locationId,
+  );
+  if (maianaDecision?.proposedRgo !== decisions.maianaAtoll.justFruitsGood) {
+    throw new Error("Maiana Atoll must retain the approved coconut assignment");
+  }
+  if (
+    decisions.maianaAtoll.justFruitsGood !== "coconut" ||
+    decisions.maianaAtoll.supersededTuberProposal !== "taro"
+  ) {
+    throw new Error(
+      "Maiana Atoll's approved coconut-over-taro integration decision changed",
+    );
+  }
+
+  const vanillaLocationIds = parseTopLevelIds(
+    await readFile(
+      path.join(gamePath, "in_game", "map_data", "location_templates.txt"),
+      "utf8",
+    ),
+  );
+  const globalLocationIds = parseTopLevelIds(
+    await readFile(globalLocationTemplatesPath, "utf8"),
+  );
+  assertSameIds(
+    vanillaLocationIds,
+    globalLocationIds,
+    "Vanilla and Historical RGOs - Global location templates",
+  );
+  for (const assignment of assignments) {
+    if (
+      !vanillaLocationIds.has(assignment.locationId) ||
+      !globalLocationIds.has(assignment.locationId)
+    ) {
+      throw new Error(
+        `Approved location ${assignment.locationId} is absent from the installed map stack`,
+      );
+    }
+  }
+
+  const vanillaGoodIds = await readTopLevelIdsFromDirectory(
+    path.join(gamePath, "in_game", "common", "goods"),
+  );
+  const justGoodsGoodIds =
+    await readTopLevelIdsFromDirectory(justGoodsGoodsDirectory);
+  const knownGoodIds = new Set([...vanillaGoodIds, ...justGoodsGoodIds]);
+  for (const good of goods) {
+    if (knownGoodIds.has(good.id)) {
+      throw new Error(
+        `New Phase 1 good ${good.id} collides with an installed good`,
+      );
+    }
+  }
+  for (const assignment of assignments) {
+    if (
+      !knownGoodIds.has(assignment.good) &&
+      !goods.some((good) => good.id === assignment.good)
+    ) {
+      throw new Error(
+        `Approved RGO ${assignment.good} for ${assignment.locationId} has no installed or Phase 1 definition`,
+      );
+    }
+  }
+  for (const good of goods) {
+    if (!assignments.some((assignment) => assignment.good === good.id)) {
+      throw new Error(`Planned good ${good.id} has no approved assignments`);
+    }
+  }
+
+  const vanillaFood = await readFile(
+    path.join(gamePath, "in_game", "common", "goods", "03_food.txt"),
+    "utf8",
+  );
+  const vanillaFruitBlock = extractTopLevelBlock(
+    vanillaFood.replace(/^\uFEFF/, "").replace(/\r\n/g, "\n"),
+    "fruit",
+  );
+  const artworkFiles = await readGameReadyArtwork();
+  for (const good of goods) {
+    const iconPath = `main_menu/gfx/interface/icons/trade_goods/icon_goods_${good.id}.dds`;
+    const illustrationPath = `main_menu/gfx/interface/icons/trade_goods/illustrations/icon_goods_${good.id}.dds`;
+    if (!artworkFiles.has(iconPath) || !artworkFiles.has(illustrationPath)) {
+      throw new Error(
+        `Phase 1 good ${good.id} is missing its custom icon or illustration DDS`,
+      );
+    }
+  }
+  const metadata = await readFile(
+    path.join(rootDirectory, ".metadata", "metadata.json"),
+    "utf8",
+  );
+  const parsedMetadata = requireRecord(
+    JSON.parse(metadata) as unknown,
+    ".metadata/metadata.json",
+  );
+  if (
+    parsedMetadata.id !== "just_fruits" ||
+    parsedMetadata.game_id !== "eu5" ||
+    parsedMetadata.supported_game_version !== "1.4.*"
+  ) {
+    throw new Error("Mod metadata does not target EU5 1.4.* as expected");
+  }
+
+  return { goods, assignments, vanillaFruitBlock, artworkFiles, metadata };
+}
+
+function renderGoods(goods: PhaseOneGood[], vanillaFruitBlock: string): string {
+  return `${goods
+    .map((good) => transformVanillaFruitBlock(vanillaFruitBlock, good))
+    .join("\n\n")}\n`;
+}
+
+function renderColors(goods: PhaseOneGood[]): string {
+  return `colors = {\n${goods
+    .map(
+      (good) =>
+        `\tgoods_${good.id} = rgb { ${good.rgb.join(" ")} }`,
+    )
+    .join("\n")}\n}\n`;
+}
+
+function renderLocalization(goods: PhaseOneGood[]): string {
+  return `l_english:\n${goods
+    .flatMap((good) => [
+      ` ${good.id}: "${good.name}"`,
+      ` ${good.id}_desc: "${good.description}"`,
+    ])
+    .join("\n")}\n`;
+}
+
+function renderScriptedEffects(
+  assignments: BuildInput["assignments"],
+): string {
+  const assignedGoods = [...new Set(assignments.map((assignment) => assignment.good))].sort();
+  return `${assignedGoods
+    .map((good) => {
+      const locationLines = assignments
+        .filter((assignment) => assignment.good === good)
+        .map(
+          (assignment) =>
+            `\tlocation:${assignment.locationId} = {\n\t\tchange_raw_material = goods:${good}\n\t}`,
+        );
+      if (locationLines.length === 0) {
+        throw new Error(`Assigned good ${good} has no location assignments`);
+      }
+      return `just_fruits_assign_${good} = {\n${locationLines.join("\n")}\n}`;
+    })
+    .join("\n\n")}\n`;
+}
+
+function renderOnActions(assignments: BuildInput["assignments"]): string {
+  const effectCalls = [...new Set(assignments.map((assignment) => assignment.good))]
+    .sort()
+    .map((good) => `\t\tjust_fruits_assign_${good} = yes`)
+    .join("\n");
+  return [
+    "on_game_start = {",
+    "\ton_actions = {",
+    "\t\tjust_fruits_apply_starting_rgos",
+    "\t}",
+    "}",
+    "",
+    "just_fruits_apply_starting_rgos = {",
+    "\teffect = {",
+    effectCalls,
+    "\t}",
+    "}",
+    "",
+  ].join("\n");
+}
+
+function generatedTextFiles(input: BuildInput): Map<string, string> {
+  return new Map([
+    [
+      "in_game/common/goods/just_fruits_goods.txt",
+      renderGoods(input.goods, input.vanillaFruitBlock),
+    ],
+    [
+      "in_game/common/on_action/just_fruits_on_actions.txt",
+      renderOnActions(input.assignments),
+    ],
+    [
+      "in_game/common/scripted_effects/just_fruits_rgo_effects.txt",
+      renderScriptedEffects(input.assignments),
+    ],
+    [
+      "in_game/localization/english/just_fruits_l_english.yml",
+      renderLocalization(input.goods),
+    ],
+    [
+      "main_menu/common/named_colors/just_fruits_colors.txt",
+      renderColors(input.goods),
+    ],
+  ]);
+}
+
+async function listFiles(directory: string): Promise<string[]> {
+  const entries = await readdir(directory, { withFileTypes: true });
+  const nested = await Promise.all(
+    entries.map(async (entry) => {
+      const relativePath = entry.name;
+      const absolutePath = path.join(directory, entry.name);
+      if (entry.isDirectory()) {
+        return (await listFiles(absolutePath)).map((file) =>
+          path.join(relativePath, file),
+        );
+      }
+      if (entry.isFile()) {
+        return [relativePath];
+      }
+      throw new Error(`Unexpected non-file in generated output: ${absolutePath}`);
+    }),
+  );
+  return nested.flat();
+}
+
+function validateGameFileEncoding(relativePath: string, contents: string): void {
+  if (!contents.startsWith(utf8Bom)) {
+    throw new Error(`${relativePath} is missing the required UTF-8 BOM`);
+  }
+  if (contents.includes("\r")) {
+    throw new Error(`${relativePath} must use LF line endings`);
+  }
+  if (relativePath.endsWith(".yml")) {
+    if (/^\t|^  /m.test(contents.slice(utf8Bom.length))) {
+      throw new Error(`${relativePath} must use one-space YAML indentation`);
+    }
+  } else if (!contents.includes("\t")) {
+    throw new Error(`${relativePath} must use tab-indented game syntax`);
+  }
+}
+
+async function validateOutput(input: BuildInput): Promise<void> {
+  const expectedFiles = new Map<string, Buffer>();
+  expectedFiles.set(
+    ".metadata/metadata.json",
+    Buffer.from(input.metadata, "utf8"),
+  );
+  for (const [relativePath, contents] of generatedTextFiles(input)) {
+    const outputContents = `${utf8Bom}${contents}`;
+    validateGameFileEncoding(relativePath, outputContents);
+    expectedFiles.set(relativePath, Buffer.from(outputContents, "utf8"));
+  }
+  for (const [relativePath, contents] of input.artworkFiles) {
+    expectedFiles.set(relativePath, contents);
+  }
+
+  const outputFiles = await listFiles(outputDirectory);
+  assertSameIds(
+    expectedFiles.keys(),
+    outputFiles.map((file) => file.split(path.sep).join("/")),
+    "Assembled mod output files",
+  );
+  for (const [relativePath, expected] of expectedFiles) {
+    const actual = await readFile(
+      path.join(outputDirectory, ...relativePath.split("/")),
+    );
+    assert.deepEqual(actual, expected, `Generated file differs: ${relativePath}`);
+  }
+
+  const effects = await readFile(
+    path.join(
+      outputDirectory,
+      "in_game",
+      "common",
+      "scripted_effects",
+      "just_fruits_rgo_effects.txt",
+    ),
+    "utf8",
+  );
+  const assignmentMatches = [
+    ...effects.matchAll(
+      /^\tlocation:([a-z0-9_]+) = \{\n\t\tchange_raw_material = goods:([a-z0-9_]+)\n\t\}/gm,
+    ),
+  ];
+  assert.equal(assignmentMatches.length, input.assignments.length);
+  assert.deepEqual(
+    assignmentMatches
+      .map((match) => `${match[1]}=${match[2]}`)
+      .sort(),
+    input.assignments
+      .map((assignment) => `${assignment.locationId}=${assignment.good}`)
+      .sort(),
+  );
+  assert.equal(
+    new Set(assignmentMatches.map((match) => match[1])).size,
+    input.assignments.length,
+    "Generated RGO assignments contain duplicate locations",
+  );
+}
+
+async function buildOutput(input: BuildInput): Promise<void> {
+  await rm(outputDirectory, { recursive: true, force: true });
+  await mkdir(outputDirectory, { recursive: true });
+  for (const [relativePath, contents] of generatedTextFiles(input)) {
+    const filePath = path.join(
+      outputDirectory,
+      ...relativePath.split("/"),
+    );
+    await mkdir(path.dirname(filePath), { recursive: true });
+    await writeFile(filePath, `${utf8Bom}${contents}`, "utf8");
+  }
+  for (const [relativePath, contents] of input.artworkFiles) {
+    const filePath = path.join(
+      outputDirectory,
+      ...relativePath.split("/"),
+    );
+    await mkdir(path.dirname(filePath), { recursive: true });
+    await writeFile(filePath, contents);
+  }
+  const metadataPath = path.join(outputDirectory, ".metadata", "metadata.json");
+  await mkdir(path.dirname(metadataPath), { recursive: true });
+  await writeFile(metadataPath, input.metadata, "utf8");
+  await validateOutput(input);
+}
+
+async function main(): Promise<void> {
+  const args = process.argv.slice(2);
+  const validateOnly = args.length === 1 && args[0] === "--check";
+  if (args.length > 0 && !validateOnly) {
+    throw new Error("Usage: npm run build:mod [-- --check]");
+  }
+  const input = await loadBuildInput();
+  if (validateOnly) {
+    await validateOutput(input);
+    console.log("Validated dist/just_fruits against the approved inventory and installed sources.");
+    return;
+  }
+  await buildOutput(input);
+  console.log(
+    `Built and validated dist/just_fruits with ${input.assignments.length} starting RGO assignments and ${input.artworkFiles.size} DDS artwork files.`,
+  );
+}
+
+main().catch((error: unknown) => {
+  console.error(error);
+  process.exitCode = 1;
+});

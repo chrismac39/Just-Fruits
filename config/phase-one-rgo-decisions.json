@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "sourceInventory": "decisions/fruit-location-review-1.4.10.md",
+  "approvedProposalCount": 760,
+  "assignmentCount": 759,
+  "tuberHandoffs": [
+    {
+      "locationId": "biobio",
+      "good": "cassava"
+    },
+    {
+      "locationId": "sachchaa_mukku",
+      "good": "cassava"
+    },
+    {
+      "locationId": "lages",
+      "good": "cassava"
+    },
+    {
+      "locationId": "parnagua",
+      "good": "cassava"
+    },
+    {
+      "locationId": "biak",
+      "good": "taro"
+    },
+    {
+      "locationId": "ghari",
+      "good": "taro"
+    },
+    {
+      "locationId": "uvea_atoll",
+      "good": "taro"
+    },
+    {
+      "locationId": "savaii",
+      "good": "taro"
+    },
+    {
+      "locationId": "vauvau",
+      "good": "taro"
+    },
+    {
+      "locationId": "fifinda",
+      "good": "taro"
+    }
+  ],
+  "maianaAtoll": {
+    "locationId": "maiana_atoll",
+    "justFruitsGood": "coconut",
+    "supersededTuberProposal": "taro"
+  }
+}

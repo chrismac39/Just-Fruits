@@ -3,10 +3,10 @@
 ## Status and scope
 
 This document records the Phase 1 design currently described in the RGO
-Synthesis Workshop draft, together with the previously identified compatibility
-and production-chain questions. The Phase 1 RGO categories below are the
-intended design direction; definitions, map assignments, balancing, and
-implementation details still need to be researched and built.
+Synthesis Workshop draft, together with implementation status and the
+remaining compatibility and production-chain questions. The approved Phase 1
+goods and location assignments are implemented in the standalone playtest
+overlay; runtime behavior and economic balance still require in-game testing.
 
 ## Release phases
 
@@ -22,21 +22,21 @@ The mod will be released in two phases:
    its own technical validation, balancing, and in-game testing.
 
 The detailed agricultural-development proposal below is a foundation for
-Phase 2, not a Phase 1 release requirement. Phase 1's exact RGO roster,
-definitions, and assignments still require research and review.
+Phase 2, not a Phase 1 release requirement. Phase 1's approved roster and
+assignments are recorded in the [release decisions](../decisions/phase-one-release.md).
 
 The agricultural-development proposal in
 [Agricultural development and diversification](#agricultural-development-and-diversification)
-updates this direction. Where it conflicts with earlier Phase 1 statements
-below, treat the newer proposal as the current design direction and the older
-statement as provisional until it is reconciled. Neither proposal authorizes
-implementation before the required EU5 scripting and balance research.
+remains Phase 2 design work. It does not expand the current release beyond
+validated Phase 1 raw goods and starting RGO placement.
 
 The former Concordia `rgo-synthesis` profile targeted EU5 1.4.5 and reused
 RGO Harmony's compatibility payload unchanged. This standalone repository
-contains no Synthesis goods, location assignments, consolidation rules, or
-production changes yet. RGO Synthesis is intended to replace Fruits Expanded
-integration in the playset; Fruits Expanded is not a dependency.
+now defines 15 custom raw goods and 759 reviewed game-start RGO assignments;
+it does not import that compatibility payload. Buildings, production methods,
+consolidation rules, and production changes remain out of scope. Just Fruits
+is intended to replace Fruits Expanded integration in the playset; Fruits
+Expanded is not a dependency.
 
 ## Objective and design rationale
 
@@ -342,15 +342,16 @@ and load order are:
 1. Community Mod Framework (required by Just Goods)
 2. Historical RGOs - Global
 3. Just Goods
-4. RGO - Synthesis
+4. Just Fruits (Phase 1 overlay)
 
 Just Goods 1.1 and EU5 1.4.5 are the current design targets. Just Goods
 requires Community Mod Framework, making CMF a transitive dependency of
-Synthesis. The exact precedence and compatibility treatment among vanilla,
-Historical RGOs - Global, and Just Goods must be established through a fresh
-source audit; no map assignments are implemented yet. Synthesis is intended
-to take Fruits Expanded's place, and Fruits Expanded should not be required
-or included in this playset.
+Just Fruits. The current build was checked against installed EU5 1.4.10,
+Historical RGOs - Global 1.4, and Just Goods 1.1.0 sources. Just Fruits uses
+startup overrides rather than replacing location templates and should load
+after Just Goods. Fresh-campaign behavior still needs a local EU5 playtest.
+Just Fruits takes Fruits Expanded's place, and Fruits Expanded should not be
+required or included in this playset.
 
 ## Production-chain decision: grapes and wine
 

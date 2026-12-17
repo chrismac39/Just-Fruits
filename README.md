@@ -2,8 +2,11 @@
 
 Just Fruits is the project repository for the EU5 **RGO - Synthesis** mod.
 It contains synthesis-specific artwork, design notes, and Workshop draft
-materials. The project is an early scaffold: new goods, location assignments,
-consolidation rules, and production changes have not yet been implemented.
+materials. Phase 1 is implemented as a standalone RGO-placement overlay: it
+defines the approved fruit and orchard goods and applies 759 reviewed location
+assignments at game start. Phase 2's buildings, production methods, wineries,
+and economic balancing remain proposals and are not required for this
+playtest build.
 
 The design is expanding beyond RGO geography toward agricultural development,
 secondary crop cultivation, and deliberate specialization over the campaign.
@@ -27,10 +30,27 @@ The Workshop description and thumbnail are under `workshop/`. See
 [the design notes](docs/RGO-Synthesis-Design.md) and
 [asset workflow](docs/assets.md) before changing these materials.
 
-The repository includes a two-stage RGO research workflow for the 769-location
-fruit inventory. It creates place-resolution candidates and historical
-evidence reports for human review; it does not change game assignments. See
-[the research workflow](docs/rgo-research.md) for setup and usage.
+Build and validate the final assembled mod with:
+
+```sh
+npm run build:mod
+npm run validate:mod
+```
+
+The build requires the installed-source paths in the ignored
+`.local/rgo-research.json` configuration and writes to `dist/just_fruits`.
+Copy that folder to the EU5 local mod directory, enable it after Historical
+RGOs - Global and Just Goods (including Just Goods' dependencies), and start a
+fresh campaign. The ten locations handed off to Just Tubers remain unchanged
+in a Just-Fruits-only playset. If Just Tubers is also active, load Just Fruits
+after it so the approved coconut assignment at Maiana Atoll wins. See the
+[Phase 1 release decisions](decisions/phase-one-release.md).
+
+The repository also includes a two-stage RGO research workflow for the
+769-location fruit inventory. It creates place-resolution candidates and
+historical evidence reports for human review; it does not change game
+assignments. See [the research workflow](docs/rgo-research.md) for setup and
+usage.
 
 Cassava, taro, and sweet potato are tracked separately in the sibling
 Just Tubers project; they are not part of this fruit mod's roster.

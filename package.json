@@ -7,6 +7,8 @@
   "scripts": {
     "rgo:research": "tsx scripts/rgo-research/cli.ts",
     "rgo:research:index": "tsx scripts/rgo-research/build-admin-scale-index.ts",
+    "build:mod": "tsx scripts/build-mod.ts",
+    "validate:mod": "tsx scripts/build-mod.ts --check",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts"
   },

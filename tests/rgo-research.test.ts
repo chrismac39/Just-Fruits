@@ -11,6 +11,7 @@ import {
 } from "../scripts/rgo-research/crops.js";
 import { addGrokipediaEvidence } from "../scripts/rgo-research/grokipedia.js";
 import {
+  parseFruitReviewDecisions,
   parseFruitReviewLocations,
   parseLocationInput,
   parseResolutionReviewCsv,
@@ -104,6 +105,59 @@ test("Just Fruits inventory parser reads all 769 unique fruit locations", async 
   assert.equal(new Set(locations.map((location) => location.id)).size, 769);
   assert.ok(locations.every((location) => location.englishName.length > 0));
   assert.ok(locations[0].context.includes("EU5 start date: 1337"));
+});
+
+test("refreshed review decisions cover 759 Just Fruits assignments", async () => {
+  const markdown = await readFile(
+    path.join(
+      rootDirectory,
+      "decisions",
+      "fruit-location-review-1.4.10.md",
+    ),
+    "utf8",
+  );
+  const decisions = parseFruitReviewDecisions(markdown);
+  const proposals = decisions.filter((decision) => decision.proposedRgo);
+  const handoffs = decisions.filter(
+    (decision) =>
+      decision.proposedRgo === null || decision.proposedRgo === "taro",
+  );
+  assert.equal(decisions.length, 769);
+  assert.equal(proposals.length, 760);
+  assert.equal(handoffs.length, 10);
+  assert.equal(
+    proposals.length -
+      handoffs.filter((decision) => decision.proposedRgo !== null).length,
+    759,
+  );
+  assert.deepEqual(
+    handoffs
+      .filter((decision) => decision.proposedRgo === null)
+      .map((decision) => decision.locationId)
+      .sort(),
+    [
+      "biak",
+      "biobio",
+      "ghari",
+      "lages",
+      "parnagua",
+      "sachchaa_mukku",
+      "savaii",
+      "uvea_atoll",
+      "vauvau",
+    ],
+  );
+  assert.deepEqual(
+    handoffs
+      .filter((decision) => decision.proposedRgo === "taro")
+      .map((decision) => decision.locationId),
+    ["fifinda"],
+  );
+  assert.equal(
+    decisions.find((decision) => decision.locationId === "maiana_atoll")
+      ?.proposedRgo,
+    "coconut",
+  );
 });
 
 test("JSON location input rejects duplicate IDs and missing context", () => {
