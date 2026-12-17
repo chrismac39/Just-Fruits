@@ -115,10 +115,26 @@ colonial agricultural reorganization:
 
 - **Indigenous development:** a baseline native food-forest or foraging
   system, followed by advanced native agroforestry accessible without
-  colonial contact or European agricultural institutions. The advanced tier
+  colonial contact or European agricultural institutions. The second tier
   improves the existing RGO and represents established management,
-  propagation, and harvesting. Low marketable output must not be mistaken for
-  low subsistence productivity.
+  propagation, and harvesting. A proposed third tier for advanced Indigenous
+  societies, such as the Aztec, Maya, and Inca, represents intensive,
+  diversified farming systems without treating them as monocultures or
+  requiring colonial institutions. Low marketable output must not be mistaken
+  for low subsistence productivity.
+- **Aztec-specific Tier 4 — Chinampas:** a unique Chinampas advance would
+  unlock a distinctive, high-output food-production building representing
+  Aztec chinampa agriculture. This is a proposed exceptional tier, not a
+  general orchard upgrade; its advance and building eligibility, placement,
+  food output, and implementation need technical and historical review.
+
+  When a location passes into a colonial nation's control, its advanced
+  Indigenous agricultural tiers and associated techniques—including any
+  Chinampas-specific tier or building—should be lost or disabled rather than
+  transferred intact. This is intended to represent disruption from conquest,
+  cultural clash, and colonial upheaval. The precise conditions and effects
+  remain to be designed and technically validated.
+
 - **Colonial development:** an initial low-productivity land regime can
   develop into independent free-labor farms or plantations requiring enslaved
   pops. Later tiers may offer large free-labor enterprises or cooperatives,
@@ -130,7 +146,7 @@ bonuses. Labor requirements must constrain production; do not grant enslaved
 labor an arbitrary intrinsic efficiency bonus. Free-labor and coerced-labor
 paths should both remain viable, and late-game abolition and restructuring
 should be possible. Colonial governments should not use the proposed
-indigenous advanced-development path. Verify that each restriction and
+indigenous advanced-development tiers. Verify that each restriction and
 workforce requirement is technically expressible before adopting it.
 
 ### Secondary cultivation
@@ -316,14 +332,6 @@ monoculture or other specialized cash crop. The initial placeholder does not
 authorize an automatic conversion; later specialization must still satisfy
 the switching system's contact, timing, ownership, climate, market, and cost
 conditions.
-
-### Date-palm compatibility
-
-An earlier compatibility direction was to use the existing generic `fruit`
-identifier for date palms where practical, retaining that identifier for
-compatibility rather than introducing a new date-palm key. Confirm this
-against the Phase 1 goods definitions and compatibility requirements before
-implementation.
 
 ## Playset and compatibility baseline
 

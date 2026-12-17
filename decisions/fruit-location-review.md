@@ -885,89 +885,89 @@ listed areas; those cells show the exact scope ID.
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Kamoro (`kamoro`) | Asmat (`asmat_province`) | Anim Ha (`anim_ha_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Kaweinag (`kaweinag`) | Asmat (`asmat_province`) | Anim Ha (`anim_ha_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Yaqay (`yaqay`) | Asmat (`asmat_province`) | Anim Ha (`anim_ha_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Kanum (`kanum`) | Marind (`marind_province`) | Anim Ha (`anim_ha_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Kaulong (`kaulong`) | Lamogai (`lamogai_province`) | Bismarck (`bismarck_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Mussau (`mussau`) | Manus (`manus_province`) | Bismarck (`bismarck_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Patpatar (`patpatar`) | Patpatar (`patpatar_province`) | Bismarck (`bismarck_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Siar (`siar`) | Patpatar (`patpatar_province`) | Bismarck (`bismarck_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Carteret Atoll (`carteret_atoll`) | Bougainville (`bougainville_province`) | Bougainville (`bougainville_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Kabara Atoll (`kabara_atoll`) | Vanua Levu (`vanua_levu_province`) | Fiji (`fiji_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Taveuni (`taveuni`) | Vanua Levu (`vanua_levu_province`) | Fiji (`fiji_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Beqa Lagoon (`beqa_lagoon`) | Viti Levu (`viti_levu_province`) | Fiji (`fiji_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Kandavu (`kandavu`) | Viti Levu (`viti_levu_province`) | Fiji (`fiji_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Cemuhi (`cemuhi`) | Kanaky (`kanaky_province`) | Kanaky (`kanaky_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Nengone (`nengone`) | Tavuavua (`tavuavua_province`) | Kanaky (`kanaky_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Ouvea Atoll (`ouvea_atoll`) | Tavuavua (`tavuavua_province`) | Kanaky (`kanaky_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Gogodala (`gogodala`) | Gogodala (`gogodala_province`) | Kerema (`kerema_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Binandere (`binandere`) | Baruga (`baruga_province`) | Milne (`milne_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Nidula (`nidula`) | Daga (`daga_province`) | Milne (`milne_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Suau (`suau`) | Daga (`daga_province`) | Milne (`milne_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Muyua (`muyua`) | Kilivila (`kilivila_province`) | Milne (`milne_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Koiali (`koiali`) | Manubara (`manubara_province`) | Milne (`milne_area`) | `tropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Angoram (`angoram`) | Banaro (`banaro_province`) | Momase (`momase_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Rawa (`rawa_papua`) | Kate (`kate_province`) | Momase (`momase_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Umboi (`umboi`) | Kate (`kate_province`) | Momase (`momase_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Biak (`biak`) | Biak (`biak_province`) | Papua (`papua_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Awyi (`awyi`) | Maia (`maia_province`) | Papua (`papua_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Nisa (`nisa`) | Waropen (`waropen_province`) | Papua (`papua_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Ghari (`ghari`) | Isatabu (`isatabu_province`) | Tinputz (`tinputz_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Makira (`makira`) | Makira (`makira_province`) | Tinputz (`tinputz_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Saa (`saa`) | Malaita (`malaita_province`) | Tinputz (`tinputz_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Roviana (`roviana`) | Roviana (`roviana_province`) | Tinputz (`tinputz_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Vangunu (`vangunu`) | Roviana (`roviana_province`) | Tinputz (`tinputz_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Bannoni (`bannoni`) | Tinputz (`tinputz_province`) | Tinputz (`tinputz_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Ambae (`ambae`) | Ambae (`ambae_province`) | Vanuatu (`vanuatu_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Ambrym (`ambrym`) | Ambae (`ambae_province`) | Vanuatu (`vanuatu_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Gaua (`gaua`) | Mwotlap (`mwotlap_province`) | Vanuatu (`vanuatu_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Akei (`akei`) | Valpei (`valpei_province`) | Vanuatu (`vanuatu_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Baham (`baham`) | Bomberai (`bomberai_province`) | Wanin (`wanin_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Abun (`abun`) | Doberai (`doberai_province`) | Wanin (`wanin_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Moskona (`moskona`) | Wamesa (`wamesa_province`) | Wanin (`wanin_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Kamoro (`kamoro`) | Asmat (`asmat_province`) | Anim Ha (`anim_ha_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Kaweinag (`kaweinag`) | Asmat (`asmat_province`) | Anim Ha (`anim_ha_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Yaqay (`yaqay`) | Asmat (`asmat_province`) | Anim Ha (`anim_ha_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `mango` |  |
+| Kanum (`kanum`) | Marind (`marind_province`) | Anim Ha (`anim_ha_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
+| Kaulong (`kaulong`) | Lamogai (`lamogai_province`) | Bismarck (`bismarck_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
+| Mussau (`mussau`) | Manus (`manus_province`) | Bismarck (`bismarck_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Patpatar (`patpatar`) | Patpatar (`patpatar_province`) | Bismarck (`bismarck_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `mango` |  |
+| Siar (`siar`) | Patpatar (`patpatar_province`) | Bismarck (`bismarck_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Carteret Atoll (`carteret_atoll`) | Bougainville (`bougainville_province`) | Bougainville (`bougainville_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Kabara Atoll (`kabara_atoll`) | Vanua Levu (`vanua_levu_province`) | Fiji (`fiji_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Taveuni (`taveuni`) | Vanua Levu (`vanua_levu_province`) | Fiji (`fiji_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
+| Beqa Lagoon (`beqa_lagoon`) | Viti Levu (`viti_levu_province`) | Fiji (`fiji_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Kandavu (`kandavu`) | Viti Levu (`viti_levu_province`) | Fiji (`fiji_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Cemuhi (`cemuhi`) | Kanaky (`kanaky_province`) | Kanaky (`kanaky_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Nengone (`nengone`) | Tavuavua (`tavuavua_province`) | Kanaky (`kanaky_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Ouvea Atoll (`ouvea_atoll`) | Tavuavua (`tavuavua_province`) | Kanaky (`kanaky_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Gogodala (`gogodala`) | Gogodala (`gogodala_province`) | Kerema (`kerema_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Binandere (`binandere`) | Baruga (`baruga_province`) | Milne (`milne_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Nidula (`nidula`) | Daga (`daga_province`) | Milne (`milne_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Suau (`suau`) | Daga (`daga_province`) | Milne (`milne_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
+| Muyua (`muyua`) | Kilivila (`kilivila_province`) | Milne (`milne_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Koiali (`koiali`) | Manubara (`manubara_province`) | Milne (`milne_area`) | `tropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `mango` |  |
+| Angoram (`angoram`) | Banaro (`banaro_province`) | Momase (`momase_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Rawa (`rawa_papua`) | Kate (`kate_province`) | Momase (`momase_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Umboi (`umboi`) | Kate (`kate_province`) | Momase (`momase_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Biak (`biak`) | Biak (`biak_province`) | Papua (`papua_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  | Taro proposal recorded in Just Tubers' review. |
+| Awyi (`awyi`) | Maia (`maia_province`) | Papua (`papua_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
+| Nisa (`nisa`) | Waropen (`waropen_province`) | Papua (`papua_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Ghari (`ghari`) | Isatabu (`isatabu_province`) | Tinputz (`tinputz_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  | Taro proposal recorded in Just Tubers' review. |
+| Makira (`makira`) | Makira (`makira_province`) | Tinputz (`tinputz_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Saa (`saa`) | Malaita (`malaita_province`) | Tinputz (`tinputz_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Roviana (`roviana`) | Roviana (`roviana_province`) | Tinputz (`tinputz_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Vangunu (`vangunu`) | Roviana (`roviana_province`) | Tinputz (`tinputz_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Bannoni (`bannoni`) | Tinputz (`tinputz_province`) | Tinputz (`tinputz_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
+| Ambae (`ambae`) | Ambae (`ambae_province`) | Vanuatu (`vanuatu_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Ambrym (`ambrym`) | Ambae (`ambae_province`) | Vanuatu (`vanuatu_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
+| Gaua (`gaua`) | Mwotlap (`mwotlap_province`) | Vanuatu (`vanuatu_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Akei (`akei`) | Valpei (`valpei_province`) | Vanuatu (`vanuatu_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Baham (`baham`) | Bomberai (`bomberai_province`) | Wanin (`wanin_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Abun (`abun`) | Doberai (`doberai_province`) | Wanin (`wanin_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Moskona (`moskona`) | Wamesa (`wamesa_province`) | Wanin (`wanin_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
 
 ### Mesoamerica (`mesoamerica_region`) ? 7 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Tatahuitalpan (`tatahuitalpan`) | Otolum (`otolum_province`) | Chilapan (`chilapan_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Tututepec (`tututepec`) | Tututepec (`tututepec_province`) | Huāxyacac (`huaxyacac_area`) | `hot_semi_arid` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Cihuatlan (`cihuatlan`) | Cihuatlan (`cihuatlan_province`) | Mexihko (`mexihko_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Tlapacoya (`tlapacoya`) | Tlapacoya (`tlapacoya_province`) | Mexihko (`mexihko_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Cutzamala (`cutzamala`) | Tepecoacuilco (`tepecoacuilco_province`) | Michoacan (`michoacan_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Calkiní (`calkini`) | Pu'uk (`puuk_province`) | Pu'uk (`puuk_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Puctlan (`puctlan`) | Cuetlaxtlan (`cuetlaxtlan_province`) | Tochtepec (`tochtepec_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Tatahuitalpan (`tatahuitalpan`) | Otolum (`otolum_province`) | Chilapan (`chilapan_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `america_tropical_orchard` |  |
+| Tututepec (`tututepec`) | Tututepec (`tututepec_province`) | Huāxyacac (`huaxyacac_area`) | `hot_semi_arid` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_tropical_orchard` |  |
+| Cihuatlan (`cihuatlan`) | Cihuatlan (`cihuatlan_province`) | Mexihko (`mexihko_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_tropical_orchard` |  |
+| Tlapacoya (`tlapacoya`) | Tlapacoya (`tlapacoya_province`) | Mexihko (`mexihko_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_tropical_orchard` |  |
+| Cutzamala (`cutzamala`) | Tepecoacuilco (`tepecoacuilco_province`) | Michoacan (`michoacan_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `pineapple` |  |
+| Calkiní (`calkini`) | Pu'uk (`puuk_province`) | Pu'uk (`puuk_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `pineapple` |  |
+| Puctlan (`puctlan`) | Cuetlaxtlan (`cuetlaxtlan_province`) | Tochtepec (`tochtepec_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `pineapple` |  |
 
 ### Micronesia (`micronesia_region`) ? 11 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Chuuk (`chuuk`) | Chuuk (`chuuk_province`) | Chuuk (`chuuk_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Satawan Atoll (`satawan_atoll`) | Chuuk (`chuuk_province`) | Chuuk (`chuuk_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Pulusuk Atoll (`pulusuk_atoll`) | Pattiw (`pattiw_province`) | Chuuk (`chuuk_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Guahan (`guahan`) | Guahan (`guahan_province`) | Marianas (`marianas_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Ailinglaplap Atoll (`ailinglaplap_atoll`) | Ralik (`ralik_province`) | Ralik (`ralik_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Bikini Atoll (`bikini_atoll`) | Ralik (`ralik_province`) | Ralik (`ralik_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Arno Atoll (`arno_atoll`) | Ratak (`ratak_province`) | Ratak (`ratak_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Taka Atoll (`taka_atoll`) | Ratak (`ratak_province`) | Ratak (`ratak_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Wotje Atoll (`wotje_atoll`) | Ratak (`ratak_province`) | Ratak (`ratak_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Maiana Atoll (`maiana_atoll`) | Tungaru (`tungaru_province`) | Tungaru (`tungaru_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Tabiteuea Atoll (`tabiteuea_atoll`) | Tungaru (`tungaru_province`) | Tungaru (`tungaru_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Chuuk (`chuuk`) | Chuuk (`chuuk_province`) | Chuuk (`chuuk_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Satawan Atoll (`satawan_atoll`) | Chuuk (`chuuk_province`) | Chuuk (`chuuk_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Pulusuk Atoll (`pulusuk_atoll`) | Pattiw (`pattiw_province`) | Chuuk (`chuuk_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Guahan (`guahan`) | Guahan (`guahan_province`) | Marianas (`marianas_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Ailinglaplap Atoll (`ailinglaplap_atoll`) | Ralik (`ralik_province`) | Ralik (`ralik_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Bikini Atoll (`bikini_atoll`) | Ralik (`ralik_province`) | Ralik (`ralik_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Arno Atoll (`arno_atoll`) | Ratak (`ratak_province`) | Ratak (`ratak_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Taka Atoll (`taka_atoll`) | Ratak (`ratak_province`) | Ratak (`ratak_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Wotje Atoll (`wotje_atoll`) | Ratak (`ratak_province`) | Ratak (`ratak_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Maiana Atoll (`maiana_atoll`) | Tungaru (`tungaru_province`) | Tungaru (`tungaru_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Tabiteuea Atoll (`tabiteuea_atoll`) | Tungaru (`tungaru_province`) | Tungaru (`tungaru_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
 
 ### Mongolia (`mongolia_region`) ? 1 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Manzushir (`manzushir`) | Tuul (`tuul_province`) | Upper Selenga (`upper_selenga_area`) | `cold_arid` | `grasslands` | `wild_game` | `fruit` | ? | `fruit` |  |  |
+| Manzushir (`manzushir`) | Tuul (`tuul_province`) | Upper Selenga (`upper_selenga_area`) | `cold_arid` | `grasslands` | `wild_game` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
 
 ### New Zealand (`new_zealand_region`) ? 3 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Whangārei (`whangarei`) | Northland (`northland_province`) | `north_island_area` | `oceanic` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Patea (`patea`) | Waikato (`waikato_province`) | `north_island_area` | `oceanic` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Kaiapoi (`kaiapoi`) | Waitaha (`waitaha_province`) | `south_island_area` | `oceanic` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Whangārei (`whangarei`) | Northland (`northland_province`) | `north_island_area` | `oceanic` | `forest` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Patea (`patea`) | Waikato (`waikato_province`) | `north_island_area` | `oceanic` | `forest` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Kaiapoi (`kaiapoi`) | Waitaha (`waitaha_province`) | `south_island_area` | `oceanic` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
 
 ### North China (`north_china_region`) ? 21 locations
 
