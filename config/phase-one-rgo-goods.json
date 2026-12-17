@@ -5,91 +5,190 @@
       "id": "africa_orchard",
       "name": "African Orchard",
       "description": "Fruit and nut crops from African orchard and agroforestry systems.",
-      "rgb": [111, 121, 55]
+      "customTags": ["african_origin_goods", "old_world_goods"],
+      "defaultMarketPrice": 1,
+      "rgb": [111, 121, 55],
+      "demand": {
+        "marketAvailability": true,
+        "ageModifiers": null
+      }
     },
     {
       "id": "america_temperate_orchard",
       "name": "American Temperate Orchard",
       "description": "Fruit and nut crops from Indigenous temperate orchards, forest gardens, and managed groves in the Americas.",
-      "rgb": [132, 91, 56]
+      "customTags": ["american_origin_goods", "new_world_goods"],
+      "defaultMarketPrice": 1,
+      "transportCost": 2,
+      "rgb": [132, 91, 56],
+      "demand": {
+        "marketAvailability": true,
+        "ageModifiers": null
+      }
     },
     {
       "id": "america_tropical_orchard",
       "name": "American Tropical Orchard",
       "description": "Fruit crops from tropical orchard and agroforestry systems in the Americas.",
-      "rgb": [69, 139, 58]
+      "customTags": ["american_origin_goods", "new_world_goods"],
+      "defaultMarketPrice": 3,
+      "transportCost": 2,
+      "rgb": [69, 139, 58],
+      "demand": {
+        "marketAvailability": true,
+        "ageModifiers": [-0.75, -0.75, -0.25, 0.5, 1, 1.5]
+      }
     },
     {
       "id": "asia_tropical_orchard",
       "name": "Asian Tropical Orchard",
       "description": "Fruit crops from tropical orchard and agroforestry systems in Asia.",
-      "rgb": [42, 153, 117]
+      "customTags": ["asian_origin_goods", "old_world_goods"],
+      "defaultMarketPrice": 3,
+      "transportCost": 2,
+      "rgb": [42, 153, 117],
+      "demand": {
+        "marketAvailability": true,
+        "ageModifiers": [-0.75, -0.75, -0.25, 0.5, 1, 1.5]
+      }
     },
     {
       "id": "banana",
       "name": "Banana",
       "description": "Bananas and closely related cultivated plantains.",
-      "rgb": [234, 198, 61]
+      "customTags": ["african_origin_goods", "asian_origin_goods", "old_world_goods"],
+      "defaultMarketPrice": 3,
+      "transportCost": 2,
+      "rgb": [234, 198, 61],
+      "demand": {
+        "marketAvailability": true,
+        "ageModifiers": [-0.75, -0.75, -0.25, 0.5, 1, 1.5]
+      }
     },
     {
       "id": "citrus_orchard",
       "name": "Citrus Orchard",
       "description": "Citrus fruit from orchards and managed groves.",
-      "rgb": [239, 138, 42]
+      "customTags": ["asian_origin_goods", "old_world_goods"],
+      "defaultMarketPrice": 4,
+      "transportCost": 2,
+      "rgb": [239, 138, 42],
+      "demand": {
+        "marketAvailability": true,
+        "ageModifiers": [0.5, 1, 1.5, 2, 2, 2]
+      }
     },
     {
       "id": "coconut",
       "name": "Coconut",
       "description": "Coconuts from tropical palm agriculture.",
-      "rgb": [122, 90, 55]
+      "customTags": ["asian_origin_goods", "old_world_goods"],
+      "defaultMarketPrice": 2,
+      "rgb": [122, 90, 55],
+      "demand": {
+        "marketAvailability": true,
+        "ageModifiers": null
+      }
     },
     {
       "id": "datepalm",
       "name": "Date Palm",
       "description": "Dates produced through date-palm agriculture.",
-      "rgb": [163, 103, 43]
+      "customTags": ["african_origin_goods", "asian_origin_goods", "old_world_goods"],
+      "defaultMarketPrice": 3,
+      "transportCost": 2,
+      "rgb": [163, 103, 43],
+      "demand": {
+        "marketAvailability": true,
+        "ageModifiers": [-0.75, -0.75, -0.25, 0.5, 1, 1.5]
+      }
     },
     {
       "id": "eurasia_stonefruit_orchard",
       "name": "Eurasian Stone-Fruit Orchard",
       "description": "Stone fruit from Eurasian orchards, including plums, peaches, and cherries.",
-      "rgb": [173, 79, 99]
+      "customTags": ["eurasian_origin_goods", "old_world_goods"],
+      "defaultMarketPrice": 1,
+      "transportCost": 2,
+      "rgb": [173, 79, 99],
+      "demand": {
+        "marketAvailability": true,
+        "ageModifiers": [-0.75, -0.75, -0.25, 0.5, 1, 1.5]
+      }
     },
     {
       "id": "eurasia_temperate_orchard",
       "name": "Eurasian Temperate Orchard",
       "description": "Fruit and nut crops from Eurasian temperate orchards and managed tree groves.",
-      "rgb": [134, 88, 136]
+      "customTags": ["eurasian_origin_goods", "old_world_goods"],
+      "defaultMarketPrice": 1,
+      "transportCost": 2,
+      "rgb": [196, 61, 61],
+      "demand": {
+        "marketAvailability": true,
+        "ageModifiers": [-0.75, -0.75, -0.25, 0.5, 1, 1.5]
+      }
     },
     {
       "id": "grapes",
       "name": "Grapes",
       "description": "Grapes cultivated for direct consumption and processing.",
-      "rgb": [99, 57, 115]
+      "customTags": ["eurasian_origin_goods", "old_world_goods"],
+      "defaultMarketPrice": 2,
+      "rgb": [99, 57, 115],
+      "demand": {
+        "marketAvailability": true,
+        "ageModifiers": null
+      }
     },
     {
       "id": "mango",
       "name": "Mango",
       "description": "Mangoes cultivated or harvested in historically supported regions.",
-      "rgb": [239, 113, 37]
+      "customTags": ["asian_origin_goods", "old_world_goods"],
+      "defaultMarketPrice": 4,
+      "transportCost": 2,
+      "rgb": [239, 113, 37],
+      "demand": {
+        "marketAvailability": true,
+        "ageModifiers": [0.5, 1, 1.5, 2, 2, 2]
+      }
     },
     {
       "id": "mediterranean_orchard",
       "name": "Mediterranean Orchard",
       "description": "Fruit and nut crops from Mediterranean orchards and managed groves.",
-      "rgb": [188, 87, 67]
+      "customTags": ["african_origin_goods", "eurasian_origin_goods", "old_world_goods"],
+      "defaultMarketPrice": 3,
+      "rgb": [188, 87, 67],
+      "demand": {
+        "marketAvailability": true,
+        "ageModifiers": [-0.75, -0.75, -0.25, 0.5, 1, 1.5]
+      }
     },
     {
       "id": "pineapple",
       "name": "Pineapple",
       "description": "Pineapples cultivated in historically supported regions.",
-      "rgb": [215, 164, 40]
+      "customTags": ["american_origin_goods", "new_world_goods"],
+      "defaultMarketPrice": 4,
+      "rgb": [215, 164, 40],
+      "demand": {
+        "marketAvailability": true,
+        "ageModifiers": [0.5, 1, 1.5, 2, 2, 2]
+      }
     },
     {
       "id": "tamarind",
       "name": "Tamarind",
       "description": "Tamarind harvested or cultivated in historically supported regions.",
-      "rgb": [99, 86, 51]
+      "customTags": ["african_origin_goods", "asian_origin_goods", "old_world_goods"],
+      "defaultMarketPrice": 3,
+      "rgb": [99, 86, 51],
+      "demand": {
+        "marketAvailability": true,
+        "ageModifiers": [-0.75, -0.75, -0.25, 0.5, 1, 1.5]
+      }
     }
   ]
 }

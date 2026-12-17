@@ -28,8 +28,33 @@ interface PhaseOneGood {
   id: string;
   name: string;
   description: string;
+  defaultMarketPrice?: number;
+  transportCost?: number;
   rgb: [number, number, number];
+  customTags: string[];
+  marketAvailability: true;
+  ageModifiers: AgeDemandCurve | null;
 }
+
+interface CheeseBaseline {
+  food: number;
+  defaultMarketPrice: number;
+  transportCost: number;
+  demandAdd: Record<string, number>;
+  wealthImpactThreshold: Record<string, number>;
+  popDemandWeight: number;
+}
+
+type AgeDemandCurve = [number, number, number, number, number, number];
+
+const ageIds = [
+  "age_1_traditions",
+  "age_2_renaissance",
+  "age_3_discovery",
+  "age_4_reformation",
+  "age_5_absolutism",
+  "age_6_revolutions",
+] as const;
 
 interface PhaseOneDecisions {
   sourceInventory: string;
@@ -45,6 +70,7 @@ interface PhaseOneDecisions {
 
 interface BuildInput {
   goods: PhaseOneGood[];
+  cheeseBaseline: CheeseBaseline;
   assignments: Array<{ locationId: string; good: string }>;
   vanillaFruitBlock: string;
   artworkFiles: Map<string, Buffer>;
@@ -61,6 +87,17 @@ function isRgbTuple(value: unknown): value is [number, number, number] {
         Number.isInteger(component) &&
         component >= 0 &&
         component <= 255,
+    )
+  );
+}
+
+function isAgeDemandCurve(value: unknown): value is AgeDemandCurve {
+  return (
+    Array.isArray(value) &&
+    value.length === ageIds.length &&
+    value.every(
+      (modifier) =>
+        typeof modifier === "number" && Number.isFinite(modifier),
     )
   );
 }
@@ -159,9 +196,11 @@ async function readGameReadyArtwork(): Promise<Map<string, Buffer>> {
 }
 
 function extractTopLevelBlock(contents: string, id: string): string {
-  const match = new RegExp(`^${id}[ \\t]*=[ \\t]*\\{`, "m").exec(contents);
+  const match = new RegExp(`^[ \\t]*${id}[ \\t]*=[ \\t]*\\{`, "m").exec(
+    contents,
+  );
   if (!match || match.index === undefined) {
-    throw new Error(`Could not find the vanilla ${id} good definition`);
+    throw new Error(`Could not find the ${id} definition`);
   }
   const openingBrace = contents.indexOf("{", match.index);
   let depth = 0;
@@ -200,15 +239,139 @@ function extractTopLevelBlock(contents: string, id: string): string {
       }
     }
   }
-  throw new Error(`The vanilla ${id} good definition has unbalanced braces`);
+  throw new Error(`The ${id} definition has unbalanced braces`);
+}
+
+function parseNumericAssignments(
+  contents: string,
+  description: string,
+): Record<string, number> {
+  const assignments: Record<string, number> = {};
+  for (const match of contents.matchAll(
+    /^[ \t]*([A-Za-z0-9_]+)[ \t]*=[ \t]*(-?(?:\d+(?:\.\d*)?|\.\d+))[ \t]*$/gm,
+  )) {
+    const key = match[1];
+    if (key in assignments) {
+      throw new Error(`${description} contains duplicate ${key} values`);
+    }
+    assignments[key] = Number(match[2]);
+  }
+  if (Object.keys(assignments).length === 0) {
+    throw new Error(`${description} contains no numeric assignments`);
+  }
+  return assignments;
+}
+
+function requireNumericAssignment(
+  contents: string,
+  key: string,
+  description: string,
+): number {
+  const values = parseNumericAssignments(contents, description);
+  const value = values[key];
+  if (value === undefined) {
+    throw new Error(`${description} is missing ${key}`);
+  }
+  return value;
+}
+
+export function parseCheeseBaseline(
+  cheeseGoodBlock: string,
+  cheesePopDemandBlock: string,
+): CheeseBaseline {
+  const demandAddBlock = extractTopLevelBlock(cheeseGoodBlock, "demand_add");
+  const wealthThresholdBlock = extractTopLevelBlock(
+    cheeseGoodBlock,
+    "wealth_impact_threshold",
+  );
+  const popDemand = parseNumericAssignments(
+    cheesePopDemandBlock,
+    "Just Goods Cheese pop_demand",
+  );
+  const popDemandWeight = popDemand.cheese;
+  if (popDemandWeight === undefined) {
+    throw new Error("Just Goods Cheese pop_demand is missing cheese");
+  }
+  return {
+    food: requireNumericAssignment(cheeseGoodBlock, "food", "Just Goods Cheese"),
+    defaultMarketPrice: requireNumericAssignment(
+      cheeseGoodBlock,
+      "default_market_price",
+      "Just Goods Cheese",
+    ),
+    transportCost: requireNumericAssignment(
+      cheeseGoodBlock,
+      "transport_cost",
+      "Just Goods Cheese",
+    ),
+    demandAdd: parseNumericAssignments(
+      demandAddBlock,
+      "Just Goods Cheese demand_add",
+    ),
+    wealthImpactThreshold: parseNumericAssignments(
+      wealthThresholdBlock,
+      "Just Goods Cheese wealth_impact_threshold",
+    ),
+    popDemandWeight,
+  };
+}
+
+function replaceTopLevelScalar(
+  contents: string,
+  key: string,
+  value: number,
+): string {
+  const pattern = new RegExp(
+    `^([ \\t]*)${key}[ \\t]*=[ \\t]*[^\\r\\n]+$`,
+    "gm",
+  );
+  const matches = [...contents.matchAll(pattern)];
+  if (matches.length !== 1) {
+    throw new Error(
+      `Expected one top-level ${key} value in the vanilla fruit definition`,
+    );
+  }
+  return contents.replace(pattern, (_line, indentation: string) =>
+    `${indentation}${key} = ${value}`,
+  );
+}
+
+function replaceTopLevelBlock(
+  contents: string,
+  key: string,
+  replacement: string,
+): string {
+  const pattern = new RegExp(`^[ \\t]*${key}[ \\t]*=[ \\t]*\\{`, "m");
+  const match = pattern.exec(contents);
+  if (!match || match.index === undefined) {
+    throw new Error(
+      `Expected a top-level ${key} block in the vanilla fruit definition`,
+    );
+  }
+  const block = extractTopLevelBlock(contents, key);
+  return (
+    contents.slice(0, match.index) +
+    replacement +
+    contents.slice(match.index + block.length)
+  );
 }
 
 function transformVanillaFruitBlock(
   vanillaFruitBlock: string,
   good: PhaseOneGood,
+  baseline: CheeseBaseline,
 ): string {
+  if (
+    /^[ \t]*no_demand_if_no_market_availability[ \t]*=/m.test(
+      vanillaFruitBlock,
+    )
+  ) {
+    throw new Error(
+      "The vanilla fruit definition unexpectedly has a market-availability gate",
+    );
+  }
   let colorReplacements = 0;
-  const transformed = vanillaFruitBlock
+  let transformed = vanillaFruitBlock
     .replace(/^fruit(?=[ \t]*=)/m, good.id)
     .replace(
       /^([ \t]*color[ \t]*=[ \t]*)goods_fruit([ \t]*)$/gm,
@@ -222,10 +385,42 @@ function transformVanillaFruitBlock(
       `Could not safely specialize the vanilla fruit definition for ${good.id}`,
     );
   }
-  return transformed;
+  const defaultMarketPrice =
+    good.defaultMarketPrice ?? baseline.defaultMarketPrice;
+  transformed = replaceTopLevelScalar(transformed, "food", baseline.food);
+  transformed = replaceTopLevelScalar(
+    transformed,
+    "default_market_price",
+    defaultMarketPrice,
+  );
+  transformed = replaceTopLevelScalar(
+    transformed,
+    "transport_cost",
+    good.transportCost ?? baseline.transportCost,
+  );
+  const demandAdd = `\tdemand_add = {\n${Object.entries(baseline.demandAdd)
+    .map(([popType, value]) => `\t\t${popType} = ${value}`)
+    .join("\n")}\n\t}`;
+  transformed = replaceTopLevelBlock(transformed, "demand_add", demandAdd);
+  transformed = replaceTopLevelBlock(transformed, "demand_multiply", "");
+
+  const wealthThreshold = `wealth_impact_threshold = {\n${Object.entries(
+    baseline.wealthImpactThreshold,
+  )
+    .map(([popType, value]) => `\t\t${popType} = ${value}`)
+    .join("\n")}\n\t}`;
+  const additions = [
+    ...(defaultMarketPrice >= 3 ? [wealthThreshold] : []),
+    "no_demand_if_no_market_availability = yes",
+    `custom_tags = { ${good.customTags.join(" ")} }`,
+  ].join("\n\t");
+  if (!transformed.endsWith("\n}")) {
+    throw new Error(`The ${good.id} definition has no final closing brace`);
+  }
+  return `${transformed.slice(0, -2)}\n\t${additions}\n}`;
 }
 
-function parseGoodsConfig(value: unknown): PhaseOneGood[] {
+export function parseGoodsConfig(value: unknown): PhaseOneGood[] {
   const record = requireRecord(value, "config/phase-one-rgo-goods.json");
   if (record.version !== 1 || !Array.isArray(record.goods)) {
     throw new Error("Phase 1 goods config has an unsupported format");
@@ -245,11 +440,62 @@ function parseGoodsConfig(value: unknown): PhaseOneGood[] {
     ) {
       throw new Error(`Phase 1 good ${id} has an invalid ID or RGB color`);
     }
+    if (
+      !Array.isArray(good.customTags) ||
+      good.customTags.length === 0 ||
+      !good.customTags.every(
+        (tag) => typeof tag === "string" && /^[a-z0-9_]+$/.test(tag),
+      ) ||
+      new Set(good.customTags).size !== good.customTags.length
+    ) {
+      throw new Error(
+        `Phase 1 good ${id} must have unique, valid custom origin tags`,
+      );
+    }
+    const demand = requireRecord(good.demand, `Phase 1 good ${id} demand`);
+    if (demand.marketAvailability !== true) {
+      throw new Error(
+        `Phase 1 good ${id} must require market availability for pop demand`,
+      );
+    }
+    const ageModifiers = demand.ageModifiers;
+    if (ageModifiers !== null && !isAgeDemandCurve(ageModifiers)) {
+      throw new Error(
+        `Phase 1 good ${id} ageModifiers must be null or contain six finite values`,
+      );
+    }
+    const defaultMarketPrice = good.defaultMarketPrice;
+    if (
+      defaultMarketPrice !== undefined &&
+      (typeof defaultMarketPrice !== "number" ||
+        !Number.isFinite(defaultMarketPrice) ||
+        defaultMarketPrice <= 0)
+    ) {
+      throw new Error(
+        `Phase 1 good ${id} defaultMarketPrice must be a positive finite number`,
+      );
+    }
+    const transportCost = good.transportCost;
+    if (
+      transportCost !== undefined &&
+      (typeof transportCost !== "number" ||
+        !Number.isFinite(transportCost) ||
+        transportCost <= 0)
+    ) {
+      throw new Error(
+        `Phase 1 good ${id} transportCost must be a positive finite number`,
+      );
+    }
     return {
       id,
       name,
       description,
+      defaultMarketPrice,
+      transportCost,
       rgb: good.rgb,
+      customTags: good.customTags,
+      marketAvailability: demand.marketAvailability,
+      ageModifiers,
     };
   });
 }
@@ -479,6 +725,28 @@ async function loadBuildInput(): Promise<BuildInput> {
     vanillaFood.replace(/^\uFEFF/, "").replace(/\r\n/g, "\n"),
     "fruit",
   );
+  const cheeseGoodFile = await readFile(
+    path.join(justGoodsGoodsDirectory, "just_cheese_produced_goods.txt"),
+    "utf8",
+  );
+  const cheesePopDemandFile = await readFile(
+    path.join(
+      path.dirname(justGoodsGoodsDirectory),
+      "goods_demand",
+      "just_cheese_pop_demands.txt",
+    ),
+    "utf8",
+  );
+  const cheeseBaseline = parseCheeseBaseline(
+    extractTopLevelBlock(
+      cheeseGoodFile.replace(/^\uFEFF/, "").replace(/\r\n/g, "\n"),
+      "cheese",
+    ),
+    extractTopLevelBlock(
+      cheesePopDemandFile.replace(/^\uFEFF/, "").replace(/\r\n/g, "\n"),
+      "TRY_INJECT:pop_demand",
+    ),
+  );
   const artworkFiles = await readGameReadyArtwork();
   for (const good of goods) {
     const iconPath = `main_menu/gfx/interface/icons/trade_goods/icon_goods_${good.id}.dds`;
@@ -505,13 +773,51 @@ async function loadBuildInput(): Promise<BuildInput> {
     throw new Error("Mod metadata does not target EU5 1.4.* as expected");
   }
 
-  return { goods, assignments, vanillaFruitBlock, artworkFiles, metadata };
+  return {
+    goods,
+    cheeseBaseline,
+    assignments,
+    vanillaFruitBlock,
+    artworkFiles,
+    metadata,
+  };
 }
 
-function renderGoods(goods: PhaseOneGood[], vanillaFruitBlock: string): string {
+export function renderGoods(
+  goods: PhaseOneGood[],
+  vanillaFruitBlock: string,
+  baseline: CheeseBaseline,
+): string {
   return `${goods
-    .map((good) => transformVanillaFruitBlock(vanillaFruitBlock, good))
+    .map((good) =>
+      transformVanillaFruitBlock(vanillaFruitBlock, good, baseline),
+    )
     .join("\n\n")}\n`;
+}
+
+export function renderPopDemand(
+  goods: PhaseOneGood[],
+  baseline: CheeseBaseline,
+): string {
+  const demandLines = goods
+    .map((good) => `\t${good.id} = ${baseline.popDemandWeight}`)
+    .join("\n");
+  return `TRY_INJECT:pop_demand = {\n${demandLines}\n}\n`;
+}
+
+export function renderAgeDemand(goods: PhaseOneGood[]): string {
+  const ageDemandGoods = goods.filter((good) => good.ageModifiers !== null);
+  const ageBlocks = ageIds.map((ageId, ageIndex) => {
+    const demandLines = ageDemandGoods.map((good) => {
+      const modifiers = good.ageModifiers;
+      if (modifiers === null) {
+        throw new Error(`Missing age modifiers for ${good.id}`);
+      }
+      return `\t\tglobal_${good.id}_pop_demand = ${modifiers[ageIndex]}`;
+    });
+    return `TRY_INJECT:${ageId} = {\n\tgoods_demand = {\n${demandLines.join("\n")}\n\t}\n}`;
+  });
+  return `${ageBlocks.join("\n\n")}\n`;
 }
 
 function renderColors(goods: PhaseOneGood[]): string {
@@ -577,7 +883,19 @@ function generatedTextFiles(input: BuildInput): Map<string, string> {
   return new Map([
     [
       "in_game/common/goods/just_fruits_goods.txt",
-      renderGoods(input.goods, input.vanillaFruitBlock),
+      renderGoods(
+        input.goods,
+        input.vanillaFruitBlock,
+        input.cheeseBaseline,
+      ),
+    ],
+    [
+      "in_game/common/goods_demand/just_fruits_pop_demands.txt",
+      renderPopDemand(input.goods, input.cheeseBaseline),
+    ],
+    [
+      "in_game/common/age/just_fruits_goods_demand.txt",
+      renderAgeDemand(input.goods),
     ],
     [
       "in_game/common/on_action/just_fruits_on_actions.txt",
@@ -736,7 +1054,12 @@ async function main(): Promise<void> {
   );
 }
 
-main().catch((error: unknown) => {
-  console.error(error);
-  process.exitCode = 1;
-});
+if (
+  process.argv[1] &&
+  path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)
+) {
+  main().catch((error: unknown) => {
+    console.error(error);
+    process.exitCode = 1;
+  });
+}

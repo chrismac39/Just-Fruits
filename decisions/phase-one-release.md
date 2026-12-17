@@ -34,11 +34,53 @@ The overlay introduces these 15 goods:
 Each good uses its custom icon and larger illustration. The build also
 packages every game-ready DDS asset under `main_menu/gfx`, including the
 custom modifier artwork; PNG source images remain in the repository for
-editing. Its initial economic values copy the installed vanilla EU5 1.4.10
-`fruit` definition: farming,
-raw-material category, food 4, market price 1, transport cost 2, and the same
-demand and climate-demand modifiers. These are provisional playtest values,
-not a balance decision.
+editing. The economic baseline adapts the installed Just Goods Cheese
+definition while retaining the fruit goods' farming method, raw-material
+category, and per-good colors:
+
+- Food 4 for all 15 goods. Transport cost is 2 for American and Asian
+  Tropical Orchards, both Temperate Orchards, Eurasian Stone-Fruit Orchard,
+  Banana, Citrus Orchard, Date Palm, and Mango (matching vanilla Fruit).
+  African Orchard, Coconut, Grapes, Mediterranean Orchard, Pineapple, and
+  Tamarind have transport cost 1. All goods have explicit crop-specific
+  default market prices: 1 for African Orchard, American
+  Temperate Orchard, Eurasian Temperate Orchard, and Eurasian Stone-Fruit
+  Orchard; 2 for Coconut and Grapes; 3 for American and Asian Tropical
+  Orchards, Banana, Date Palm, Mediterranean Orchard, and Tamarind; and 4 for
+  Citrus Orchard, Mango, and Pineapple (matching vanilla Cocoa's base price).
+- Cheese's pop-group `demand_add` values: peasants 0.001, soldiers 0.002,
+  laborers 0.0015, burghers 0.025, clergy 0.045, and nobles 0.045.
+- Wealth-impact threshold `all = 0.75` applies to goods with a base price of
+  3 or higher. Goods priced below 3 have no `wealth_impact_threshold` block.
+- Each fruit is added to the special `pop_demand` list with weight 1.
+
+The vanilla fruit climate-demand modifiers remain. All 15 goods also require
+market availability before generating pop demand. The Cheese category
+(`produced`) is intentionally not copied because these goods must remain
+RGO-eligible raw materials.
+
+Origin tags use four historical-origin groups: `american_origin_goods`,
+`african_origin_goods`, `asian_origin_goods`, and `eurasian_origin_goods`.
+Multi-region crop groups carry multiple regional tags. Applicable
+`old_world_goods` or `new_world_goods` tags are retained for compatibility
+with existing game and mod triggers.
+
+Approved age-demand modifiers are added through `TRY_INJECT` patches to the
+six vanilla age definitions:
+
+- American Tropical Orchard, Asian Tropical Orchard, Banana, Date Palm,
+  Eurasian Stone-Fruit Orchard, Eurasian Temperate Orchard, Mediterranean
+  Orchard, and Tamarind use the vanilla tobacco curve:
+  `-0.75, -0.75, -0.25, +0.5, +1.0, +1.5`.
+- Citrus Orchard, Mango, and Pineapple use the same high cash-crop curve:
+  `+0.5, +1.0, +1.5, +2.0, +2.0, +2.0`.
+- African Orchard, American Temperate Orchard, Coconut, and Grapes have no
+  age modifier.
+
+Age modifiers are global for each good, as in vanilla tobacco. They also
+affect source-region demand whenever the good is available there; the market
+gate prevents demand only in markets without access. These are approved
+playtest assumptions, not a balance decision.
 
 ## Playtest setup
 
