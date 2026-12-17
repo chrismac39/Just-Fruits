@@ -1027,231 +1027,231 @@ listed areas; those cells show the exact scope ID.
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Mardānāqom (`mardanaqom`) | Ardabīl (`ardabil_province`) | Āzarbāijān (`azerbaijan_area`) | `mediterranean` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Qarah Ẕīā od Dīn (`qarahziaoddin`) | Ḫōy (`khoy_province`) | Āzarbāijān (`azerbaijan_area`) | `cold_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Mahābād (`mahabad`) | Orūmīyeh (`urmia_province`) | Āzarbāijān (`azerbaijan_area`) | `continental` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Mūrt (`murt`) | Bannajbur (`bannajbur_province`) | Baluchistan (`baluchistan_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Paroom (`paroom`) | Bannajbur (`bannajbur_province`) | Baluchistan (`baluchistan_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Hinglaj (`hinglaj`) | Bela (`bela_province`) | Baluchistan (`baluchistan_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Wāshuk (`washuk`) | Kharan (`kharan_province`) | Baluchistan (`baluchistan_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Bint (`bent`) | Al Tiz (`tiz_province`) | Baluchistan (`baluchistan_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Eqlīd (`eqlid`) | Abarkūh (`abarkuh_province`) | Fârs (`fars_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Marvast (`marvast`) | Abarkūh (`abarkuh_province`) | Fârs (`fars_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Gamrūn (`gamrun`) | Gamrūn (`gamrun_province`) | Fârs (`fars_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Beyzā (`beyza`) | Istakhr (`istakhr_province`) | Fârs (`fars_area`) | `cold_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Jahrūm (`jahrom`) | Jahrūm (`jahrom_province`) | Fârs (`fars_area`) | `cold_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Širâz (`shiraz`) | Širâz (`shiraz_province`) | Fârs (`fars_area`) | `cold_semi_arid` | `farmland` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Ahel (`ahel`) | Sīraf (`siraf_province`) | Fârs (`fars_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Karaj Abi Dulaf (`karaj_abi_dulaf`) | Hamedān (`hamadan_province`) | Erāq-e Ajam (`iraq_ajam_area`) | `hot_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Qorveh-e Darjazīn (`qorveh_darjazin`) | Hamedān (`hamadan_province`) | Erāq-e Ajam (`iraq_ajam_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Abhar (`abhar`) | Qazvīn (`qazvin_province`) | Erāq-e Ajam (`iraq_ajam_area`) | `cold_semi_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Savājbolāgh (`savojbolagh`) | Qazvīn (`qazvin_province`) | Erāq-e Ajam (`iraq_ajam_area`) | `mediterranean` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Rāmsheh (`ramsheh`) | Qumisha (`qumisha_province`) | Erāq-e Ajam (`iraq_ajam_area`) | `cold_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Narmāshīr (`narmashir`) | Bam (`bam_province`) | Kermân  (`kerman_area`) | `hot_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Shāhābād (`shahabad_kerman`) | Kahnūj (`kahnuj_province`) | Kermân  (`kerman_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Kermân (`kerman`) | Kermân (`kerman_province`) | Kermân  (`kerman_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Manūjān (`manujan`) | Mīnāb (`minab_province`) | Kermân  (`kerman_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Bāghīn (`baghin`) | Rafsanjān (`rafsanjan_province`) | Kermân  (`kerman_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Masjed-e Soleymān (`masjed_soleyman`) | Dezfūl (`dezful_province`) | Xūzestān and Luristān (`khuzestan_area`) | `mediterranean` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Quban (`quban`) | Rāmhormoz (`ramhormoz_province`) | Xūzestān and Luristān (`khuzestan_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Nahāvand (`nahavand`) | Nahāvand (`nahavand_province`) | Kordestān (`kordestan_area`) | `hot_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Astarābād (`astarabad`) | Gorgān (`gorgan_province`) | Mâzandarân (`mazandaran_area`) | `cold_arid` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Mazhan (`mazhan`) | Bīrjand (`birjand_province`) | Kuhistān (`quhestan_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Ābīz (`abiz`) | Qaen (`qaen_province`) | Kuhistān (`quhestan_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Bost (`bost`) | Bost (`bost_province`) | Sistān (`sistan_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Lāsh-e Juwayn (`lash_joveyn`) | Farah (`farah_province`) | Sistān (`sistan_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Ġaznī (`ghazni`) | Ġaznī (`ghazni_province`) | Sistān (`sistan_area`) | `cold_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Kābul (`kabul`) | Kābul (`kabul_province`) | Sistān (`sistan_area`) | `cold_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Kandahār (`kandahar`) | Kandahār (`kandahar_province`) | Sistān (`sistan_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Shūsef (`shusef`) | Zābol (`zabol_province`) | Sistān (`sistan_area`) | `cold_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Zābol (`zabol`) | Zābol (`zabol_province`) | Sistān (`sistan_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Mardānāqom (`mardanaqom`) | Ardabīl (`ardabil_province`) | Āzarbāijān (`azerbaijan_area`) | `mediterranean` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Qarah Ẕīā od Dīn (`qarahziaoddin`) | Ḫōy (`khoy_province`) | Āzarbāijān (`azerbaijan_area`) | `cold_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Mahābād (`mahabad`) | Orūmīyeh (`urmia_province`) | Āzarbāijān (`azerbaijan_area`) | `continental` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Mūrt (`murt`) | Bannajbur (`bannajbur_province`) | Baluchistan (`baluchistan_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| Paroom (`paroom`) | Bannajbur (`bannajbur_province`) | Baluchistan (`baluchistan_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Hinglaj (`hinglaj`) | Bela (`bela_province`) | Baluchistan (`baluchistan_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| Wāshuk (`washuk`) | Kharan (`kharan_province`) | Baluchistan (`baluchistan_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| Bint (`bent`) | Al Tiz (`tiz_province`) | Baluchistan (`baluchistan_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| Eqlīd (`eqlid`) | Abarkūh (`abarkuh_province`) | Fârs (`fars_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| Marvast (`marvast`) | Abarkūh (`abarkuh_province`) | Fârs (`fars_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| Gamrūn (`gamrun`) | Gamrūn (`gamrun_province`) | Fârs (`fars_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Beyzā (`beyza`) | Istakhr (`istakhr_province`) | Fârs (`fars_area`) | `cold_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| Jahrūm (`jahrom`) | Jahrūm (`jahrom_province`) | Fârs (`fars_area`) | `cold_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
+| Širâz (`shiraz`) | Širâz (`shiraz_province`) | Fârs (`fars_area`) | `cold_semi_arid` | `farmland` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Ahel (`ahel`) | Sīraf (`siraf_province`) | Fârs (`fars_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Karaj Abi Dulaf (`karaj_abi_dulaf`) | Hamedān (`hamadan_province`) | Erāq-e Ajam (`iraq_ajam_area`) | `hot_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Qorveh-e Darjazīn (`qorveh_darjazin`) | Hamedān (`hamadan_province`) | Erāq-e Ajam (`iraq_ajam_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Abhar (`abhar`) | Qazvīn (`qazvin_province`) | Erāq-e Ajam (`iraq_ajam_area`) | `cold_semi_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Savājbolāgh (`savojbolagh`) | Qazvīn (`qazvin_province`) | Erāq-e Ajam (`iraq_ajam_area`) | `mediterranean` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Rāmsheh (`ramsheh`) | Qumisha (`qumisha_province`) | Erāq-e Ajam (`iraq_ajam_area`) | `cold_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
+| Narmāshīr (`narmashir`) | Bam (`bam_province`) | Kermân  (`kerman_area`) | `hot_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
+| Shāhābād (`shahabad_kerman`) | Kahnūj (`kahnuj_province`) | Kermân  (`kerman_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| Kermân (`kerman`) | Kermân (`kerman_province`) | Kermân  (`kerman_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
+| Manūjān (`manujan`) | Mīnāb (`minab_province`) | Kermân  (`kerman_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
+| Bāghīn (`baghin`) | Rafsanjān (`rafsanjan_province`) | Kermân  (`kerman_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| Masjed-e Soleymān (`masjed_soleyman`) | Dezfūl (`dezful_province`) | Xūzestān and Luristān (`khuzestan_area`) | `mediterranean` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
+| Quban (`quban`) | Rāmhormoz (`ramhormoz_province`) | Xūzestān and Luristān (`khuzestan_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `datepalm` |  |
+| Nahāvand (`nahavand`) | Nahāvand (`nahavand_province`) | Kordestān (`kordestan_area`) | `hot_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Astarābād (`astarabad`) | Gorgān (`gorgan_province`) | Mâzandarân (`mazandaran_area`) | `cold_arid` | `forest` | `fruit` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
+| Mazhan (`mazhan`) | Bīrjand (`birjand_province`) | Kuhistān (`quhestan_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Ābīz (`abiz`) | Qaen (`qaen_province`) | Kuhistān (`quhestan_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Bost (`bost`) | Bost (`bost_province`) | Sistān (`sistan_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Lāsh-e Juwayn (`lash_joveyn`) | Farah (`farah_province`) | Sistān (`sistan_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Ġaznī (`ghazni`) | Ġaznī (`ghazni_province`) | Sistān (`sistan_area`) | `cold_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Kābul (`kabul`) | Kābul (`kabul_province`) | Sistān (`sistan_area`) | `cold_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Kandahār (`kandahar`) | Kandahār (`kandahar_province`) | Sistān (`sistan_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
+| Shūsef (`shusef`) | Zābol (`zabol_province`) | Sistān (`sistan_area`) | `cold_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Zābol (`zabol`) | Zābol (`zabol_province`) | Sistān (`sistan_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `mediterranean_orchard` |  |
 
 ### Polynesia (`polynesia_region`) ? 17 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Uvea Atoll (`uvea_atoll`) | Futuna (`futuna_province`) | Futuna (`futuna_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Kohala (`kohala`) | Hawai'i (`hawaii_province`) | Hawaii (`hawaii_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Kaua'i (`kaua_i`) | Maui (`maui_province`) | Hawaii (`hawaii_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Aratika Atoll (`aratika_atoll`) | Fakarava (`fakarava_province`) | Palliser (`palliser_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Toau Atoll (`toau_atoll`) | Fakarava (`fakarava_province`) | Palliser (`palliser_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Tikehau Atoll (`tikehau_atoll`) | Rangiroa (`rangiroa_province`) | Palliser (`palliser_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Motutunga Atoll (`motutunga_atoll`) | Nganaa-Nui (`nganaa_nui_province`) | Raeffsky (`raeffsky_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Nganaa-Nui Atoll (`nganaa_nui_atoll`) | Nganaa-Nui (`nganaa_nui_province`) | Raeffsky (`raeffsky_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Raroia Atoll (`raroia_atoll`) | Raeffsky (`raeffsky_province`) | Raeffsky (`raeffsky_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Taenga Atoll (`taenga_atoll`) | Raeffsky (`raeffsky_province`) | Raeffsky (`raeffsky_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Kohala (`kohala`) | Hawai'i (`hawaii_province`) | Hawaii (`hawaii_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Kaua'i (`kaua_i`) | Maui (`maui_province`) | Hawaii (`hawaii_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| Aratika Atoll (`aratika_atoll`) | Fakarava (`fakarava_province`) | Palliser (`palliser_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Toau Atoll (`toau_atoll`) | Fakarava (`fakarava_province`) | Palliser (`palliser_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Tikehau Atoll (`tikehau_atoll`) | Rangiroa (`rangiroa_province`) | Palliser (`palliser_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Motutunga Atoll (`motutunga_atoll`) | Nganaa-Nui (`nganaa_nui_province`) | Raeffsky (`raeffsky_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Nganaa-Nui Atoll (`nganaa_nui_atoll`) | Nganaa-Nui (`nganaa_nui_province`) | Raeffsky (`raeffsky_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Raroia Atoll (`raroia_atoll`) | Raeffsky (`raeffsky_province`) | Raeffsky (`raeffsky_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Taenga Atoll (`taenga_atoll`) | Raeffsky (`raeffsky_province`) | Raeffsky (`raeffsky_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
 | Savaii (`savaii`) | Samoa (`samoa_province`) | Samoa (`samoa_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Nukunonu Atoll (`nukunonu_atoll`) | Tokelau (`tokelau_province`) | Tokelau (`tokelau_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Haapai (`haapai`) | Haapai (`haapai_province`) | Tonga (`tonga_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Nukunonu Atoll (`nukunonu_atoll`) | Tokelau (`tokelau_province`) | Tokelau (`tokelau_area`) | `tropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Haapai (`haapai`) | Haapai (`haapai_province`) | Tonga (`tonga_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
 | Vauvau (`vauvau`) | Vauvau (`vauvau_province`) | Tonga (`tonga_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Manua'e Atoll (`manuae_atoll`) | Raro Matai Ma (`raro_matai_ma_province`) | Totaiete Ma (`totaiete_ma_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Manihi Atoll (`manihi_atoll`) | King George (`king_george_province`) | Tuamotu (`tuamotu_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Acteon (`acteon`) | Tuamotu (`tuamotu_province`) | Tuamotu (`tuamotu_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Manua'e Atoll (`manuae_atoll`) | Raro Matai Ma (`raro_matai_ma_province`) | Totaiete Ma (`totaiete_ma_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Manihi Atoll (`manihi_atoll`) | King George (`king_george_province`) | Tuamotu (`tuamotu_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Acteon (`acteon`) | Tuamotu (`tuamotu_province`) | Tuamotu (`tuamotu_area`) | `tropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
 
 ### Pontic Steppe (`steppes_region`) ? 5 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ikryanoye (`ikryanoye`) | Zamyany (`zamyany_province`) | Astrakhan (`astrakhan_area`) | `cold_arid` | `grasslands` | `fish` | `fruit` | ? | `fruit` |  |  |
-| Vosporo (`vosporo`) | Cafa (`cafa_province`) | Crimea (`crimea_area`) | `cold_semi_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Lusta (`lusta`) | Gothia (`gothia_province`) | Crimea (`crimea_area`) | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Ryn (`ryn`) | Ryn (`ryn_province`) | Lower Yaik (`lower_yik_area`) | `cold_arid` | `sparse` | `camels` | `fruit` | ? | `fruit` |  |  |
-| Argamakli Sarai (`argamakli_sarai`) | Boh (`boh_province`) | Yedisan (`yedisan_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Ikryanoye (`ikryanoye`) | Zamyany (`zamyany_province`) | Astrakhan (`astrakhan_area`) | `cold_arid` | `grasslands` | `fish` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Vosporo (`vosporo`) | Cafa (`cafa_province`) | Crimea (`crimea_area`) | `cold_semi_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Lusta (`lusta`) | Gothia (`gothia_province`) | Crimea (`crimea_area`) | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Ryn (`ryn`) | Ryn (`ryn_province`) | Lower Yaik (`lower_yik_area`) | `cold_arid` | `sparse` | `camels` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Argamakli Sarai (`argamakli_sarai`) | Boh (`boh_province`) | Yedisan (`yedisan_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `livestock` |  |
 
 ### Russia (`russian_region`) ? 5 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Skopin (`skopin`) | Pronsk (`pronsk_province`) | Ryazan (`ryazan_area`) | `continental` | `woods` | `livestock` | `fruit` | ? | `fruit` |  |  |
-| Shilovo (`shilovo`) | Ryazan (`ryazan_province`) | Ryazan (`ryazan_area`) | `continental` | `woods` | `livestock` | `fruit` | ? | `fruit` |  |  |
-| Khvorostyanka (`khvorostyanka`) | Samara (`samara_province`) | Samara (`samara_area`) | `continental` | `grasslands` | `livestock` | `fruit` | ? | `fruit` |  |  |
-| Izyaslavl (`izyaslavl`) | Roslavl (`roslavl_province`) | Smolensk (`smolensk_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Izdeshkovo (`izdeshkovo`) | Vyazma (`vyazma_province`) | Smolensk (`smolensk_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Skopin (`skopin`) | Pronsk (`pronsk_province`) | Ryazan (`ryazan_area`) | `continental` | `woods` | `livestock` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Shilovo (`shilovo`) | Ryazan (`ryazan_province`) | Ryazan (`ryazan_area`) | `continental` | `woods` | `livestock` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Khvorostyanka (`khvorostyanka`) | Samara (`samara_province`) | Samara (`samara_area`) | `continental` | `grasslands` | `livestock` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Izyaslavl (`izyaslavl`) | Roslavl (`roslavl_province`) | Smolensk (`smolensk_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Izdeshkovo (`izdeshkovo`) | Vyazma (`vyazma_province`) | Smolensk (`smolensk_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
 
 ### Ruthenia (`ruthenia_region`) ? 9 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Kalinkavichy (`kalinkavichy`) | Mazyr (`mazyr_province`) | Black Ruthenia (`black_ruthenia_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Włodawa (`wlodawa`) | Bresta (`bresta_province`) | Polesia (`polesia_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Davyd-Haradok (`davyd_haradok`) | Turov (`turov_province`) | Polesia (`polesia_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Przemyśl (`przemysl`) | Nadsania (`przemysl_province`) | Red Ruthenia (`red_ruthenia_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `zdvizhen` | Kyiv (`kyiv_province`) | Right Bank Ukraine (`right_bank_ukraine_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `ropsk` | Starodub Siverskyi (`starodub_siverskyi_province`) | Severia (`severia_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Krasnystaw (`krasnystaw`) | Western Volhynia (`chelm_province`) | Volhynia (`volhynia_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Peremyl (`peremyl`) | Lutsk (`lutsk_province`) | Volhynia (`volhynia_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Usvyaty (`usvyaty`) | Vitebsk (`vitebsk_province`) | White Ruthenia (`white_ruthenia_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Kalinkavichy (`kalinkavichy`) | Mazyr (`mazyr_province`) | Black Ruthenia (`black_ruthenia_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Włodawa (`wlodawa`) | Bresta (`bresta_province`) | Polesia (`polesia_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Davyd-Haradok (`davyd_haradok`) | Turov (`turov_province`) | Polesia (`polesia_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Przemyśl (`przemysl`) | Nadsania (`przemysl_province`) | Red Ruthenia (`red_ruthenia_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| `zdvizhen` | Kyiv (`kyiv_province`) | Right Bank Ukraine (`right_bank_ukraine_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| `ropsk` | Starodub Siverskyi (`starodub_siverskyi_province`) | Severia (`severia_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Krasnystaw (`krasnystaw`) | Western Volhynia (`chelm_province`) | Volhynia (`volhynia_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Peremyl (`peremyl`) | Lutsk (`lutsk_province`) | Volhynia (`volhynia_area`) | `continental` | `forest` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Usvyaty (`usvyaty`) | Vitebsk (`vitebsk_province`) | White Ruthenia (`white_ruthenia_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
 
 ### Sahel (`sahel_region`) ? 4 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Yo (`yo`) | Bornu (`bornu_province`) | Bornu (`bornu_area`) | `arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Dia (`dia`) | Macina (`macina_province`) | Timbuktu (`timbuktu_area`) | `hot_semi_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Korientzé (`korientze`) | Safaré (`safare_province`) | Timbuktu (`timbuktu_area`) | `hot_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Sanzana (`sanzana`) | Gwiriko (`gwiriko_province`) | West Mossi (`west_mossi_area`) | `tropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Yo (`yo`) | Bornu (`bornu_province`) | Bornu (`bornu_area`) | `arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Dia (`dia`) | Macina (`macina_province`) | Timbuktu (`timbuktu_area`) | `hot_semi_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Korientzé (`korientze`) | Safaré (`safare_province`) | Timbuktu (`timbuktu_area`) | `hot_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `tamarind` |  |
+| Sanzana (`sanzana`) | Gwiriko (`gwiriko_province`) | West Mossi (`west_mossi_area`) | `tropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
 
 ### Scandinavia (`scandinavian_region`) ? 3 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Grindsted (`grindsted`) | Østjylland (`eastern_jutland_province`) | Danmark (`denmark_area`) | `continental` | `grasslands` | `sand` | `fruit` | ? | `fruit` |  |  |
-| Sevede (`sevede`) | Östra Småland (`ostra_smaland_province`) | Götaland (`gotaland_area`) | `continental` | `woods` | `lumber` | `fruit` | ? | `fruit` |  |  |
-| Ullensvang (`ullensvang`) | Bergenhus (`bergenhus_province`) | Syd-Norge (`syd_norge_area`) | `subpolar` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Grindsted (`grindsted`) | Østjylland (`eastern_jutland_province`) | Danmark (`denmark_area`) | `continental` | `grasslands` | `sand` | `fruit` | ? | `fruit` | `millet` |  |
+| Sevede (`sevede`) | Östra Småland (`ostra_smaland_province`) | Götaland (`gotaland_area`) | `continental` | `woods` | `lumber` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Ullensvang (`ullensvang`) | Bergenhus (`bergenhus_province`) | Syd-Norge (`syd_norge_area`) | `subpolar` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
 
 ### Somalia (`somalia_region`) ? 5 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dire Dawa (`dire_dawa`) | Adal (`adal_province`) | Inner Somalia (`inner_somalia_area`) | `hot_semi_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Haylan (`haylan`) | Ciid (`ciid_province`) | Northern Somalia (`northern_somalia_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Mareeg (`mareeg`) | Ajan (`ajan_province`) | Southern Somalia (`southern_somalia_area`) | `hot_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Jilib (`jilib`) | Jubaland (`jubaland_province`) | Southern Somalia (`southern_somalia_area`) | `hot_semi_arid` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Galkayo (`galkayo`) | Mudugh (`mudugh_province`) | Southern Somalia (`southern_somalia_area`) | `arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Dire Dawa (`dire_dawa`) | Adal (`adal_province`) | Inner Somalia (`inner_somalia_area`) | `hot_semi_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `livestock` |  |
+| Haylan (`haylan`) | Ciid (`ciid_province`) | Northern Somalia (`northern_somalia_area`) | `arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `wheat` |  |
+| Mareeg (`mareeg`) | Ajan (`ajan_province`) | Southern Somalia (`southern_somalia_area`) | `hot_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
+| Jilib (`jilib`) | Jubaland (`jubaland_province`) | Southern Somalia (`southern_somalia_area`) | `hot_semi_arid` | `woods` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
+| Galkayo (`galkayo`) | Mudugh (`mudugh_province`) | Southern Somalia (`southern_somalia_area`) | `arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
 
 ### South China (`south_china_region`) ? 10 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `duanxi` | `deqing_province` | `guangdong_area` | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `zhengcheng` | `panyu_province` | `guangdong_area` | `subtropical` | `forest` | `rice` | `fruit` | ? | `fruit` |  |  |
-| `yangshuo` | `luorong_province` | `guangxi_area` | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `dingnan_anshun` | `anshun_province` | `guizhou_area` | `subtropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `longli` | `guizhou_province` | `guizhou_area` | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `lehui` | `qiongzhou_province` | `haibei_hainan_area` | `tropical` | `jungle` | `rice` | `fruit` | ? | `fruit` |  |  |
-| `baise` | `tianzhou_province` | `liangjiang_area` | `subtropical` | `jungle` | `lumber` | `fruit` | ? | `fruit` |  |  |
-| Yot Ou (`yot_ou`) | `cheli_province` | `yunnan_area` | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `shizong` | `guanxi_province` | `yunnan_area` | `continental` | `woods` | `legumes` | `fruit` | ? | `fruit` |  |  |
-| `xisha` | `linan_province` | `yunnan_area` | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| `duanxi` | `deqing_province` | `guangdong_area` | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
+| `zhengcheng` | `panyu_province` | `guangdong_area` | `subtropical` | `forest` | `rice` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| `yangshuo` | `luorong_province` | `guangxi_area` | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| `dingnan_anshun` | `anshun_province` | `guizhou_area` | `subtropical` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| `longli` | `guizhou_province` | `guizhou_area` | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| `lehui` | `qiongzhou_province` | `haibei_hainan_area` | `tropical` | `jungle` | `rice` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| `baise` | `tianzhou_province` | `liangjiang_area` | `subtropical` | `jungle` | `lumber` | `fruit` | ? | `fruit` | `mango` |  |
+| Yot Ou (`yot_ou`) | `cheli_province` | `yunnan_area` | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `asia_tropical_orchard` |  |
+| `shizong` | `guanxi_province` | `yunnan_area` | `continental` | `woods` | `legumes` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| `xisha` | `linan_province` | `yunnan_area` | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
 
 ### Southern Africa (`southern_africa_region`) ? 10 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Agulhas (`agulhas`) | Chainouqua (`chainouqua_province`) | Goringhaikona (`goringhaikona_area`) | `cold_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Chariguriqua (`chariguriqua`) | Cochoqua (`cochoqua_province`) | Goringhaikona (`goringhaikona_area`) | `cold_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Cochoqua (`cochoqua`) | Cochoqua (`cochoqua_province`) | Goringhaikona (`goringhaikona_area`) | `mediterranean` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Damasonqua (`damasonqua`) | Gonaqua (`gonaqua_province`) | Goringhaikona (`goringhaikona_area`) | `cold_arid` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Goringhaikona (`goringhaikona`) | Goringhaikona (`goringhaikona_province`) | Goringhaikona (`goringhaikona_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Paarl (`paarl`) | Goringhaikona (`goringhaikona_province`) | Goringhaikona (`goringhaikona_area`) | `mediterranean` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Gydo (`gydo`) | Ubiqua (`ubiqua_province`) | Goringhaikona (`goringhaikona_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Kaditshwene (`kaditshwene`) | Em Dinaneni (`em_dinaneni_province`) | Tzaneen (`tzaneen_area`) | `arid` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Umhlanga (`umhlanga`) | Umhlanga (`umhlanga_province`) | Umgungundlovu (`umgungundlovu_area`) | `oceanic` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Umngazi (`umngazi`) | Umngazi (`umngazi_province`) | Umgungundlovu (`umgungundlovu_area`) | `oceanic` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Agulhas (`agulhas`) | Chainouqua (`chainouqua_province`) | Goringhaikona (`goringhaikona_area`) | `cold_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Chariguriqua (`chariguriqua`) | Cochoqua (`cochoqua_province`) | Goringhaikona (`goringhaikona_area`) | `cold_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Cochoqua (`cochoqua`) | Cochoqua (`cochoqua_province`) | Goringhaikona (`goringhaikona_area`) | `mediterranean` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Damasonqua (`damasonqua`) | Gonaqua (`gonaqua_province`) | Goringhaikona (`goringhaikona_area`) | `cold_arid` | `woods` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Goringhaikona (`goringhaikona`) | Goringhaikona (`goringhaikona_province`) | Goringhaikona (`goringhaikona_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Paarl (`paarl`) | Goringhaikona (`goringhaikona_province`) | Goringhaikona (`goringhaikona_area`) | `mediterranean` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Gydo (`gydo`) | Ubiqua (`ubiqua_province`) | Goringhaikona (`goringhaikona_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Kaditshwene (`kaditshwene`) | Em Dinaneni (`em_dinaneni_province`) | Tzaneen (`tzaneen_area`) | `arid` | `woods` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Umhlanga (`umhlanga`) | Umhlanga (`umhlanga_province`) | Umgungundlovu (`umgungundlovu_area`) | `oceanic` | `forest` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
+| Umngazi (`umngazi`) | Umngazi (`umngazi_province`) | Umgungundlovu (`umgungundlovu_area`) | `oceanic` | `forest` | `fruit` | `fruit` | ? | `fruit` | `africa_orchard` |  |
 
 ### Southern Germany (`south_german_region`) ? 18 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ferrette (`ferrette`) | Upper Alsace (`upper_alsace_province`) | Alsace (`alsace_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Mulhouse (`mulhouse`) | Upper Alsace (`upper_alsace_province`) | Alsace (`alsace_area`) | `oceanic` | `farmland` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Amstetten (`amstetten`) | Ober dem Wienerwald (`ober_dem_wienerwald_province`) | Lower Austria (`austria_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Mistelbach (`mistelbach`) | Unter dem Manhartsberg (`unter_dem_manhartsberg_province`) | Lower Austria (`austria_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Passau (`passau`) | Bavarian Forest (`bayerischer_wald_province`) | Bavaria (`bavaria_area`) | `continental` | `woods` | `fur` | `fruit` | ? | `fruit` |  |  |
-| Griesbach (`griesbach`) | Gäuboden (`gauboden_province`) | Bavaria (`bavaria_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Erding (`erding`) | Münchener Schotterebene (`munchner_schotterebene_province`) | Bavaria (`bavaria_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Wolhusen (`wolhusen`) | Aargau (`aargau_province`) | Switzerland (`central_switzerland_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Schesslitz (`schesslitz`) | Franconian Schweiz (`frankische_schweiz_province`) | Franconia (`franconia_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Karlstadt (`karlstadt`) | Main Franconia (`main_franconia_province`) | Franconia (`franconia_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Kitzingen (`kitzingen`) | Main Franconia (`main_franconia_province`) | Franconia (`franconia_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Backnang (`backnang`) | Tauber Franconia (`tauberfranken_province`) | Franconia (`franconia_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Ptuj (`ptuj`) | Lower Styria (`lower_styria_province`) | Styria (`styria_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Horb (`horb`) | Neckar Basin (`neckar_province`) | Swabia (`swabia_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Ravensburg (`ravensburg`) | Western Upper Swabia (`western_upper_swabia_province`) | Swabia (`swabia_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Heilbronn (`heilbronn`) | Kraichgau (`kraichgau_province`) | Upper Rhine (`upper_rhine_area`) | `oceanic` | `farmland` | `wine` | `fruit` | ? | `fruit` |  |  |
-| Germersheim (`germersheim`) | Palatinate (`palatinate_province`) | Upper Rhine (`upper_rhine_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Offenburg (`offenburg`) | Upper Rhine Graben (`rhine_valley_province`) | Upper Rhine (`upper_rhine_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Ferrette (`ferrette`) | Upper Alsace (`upper_alsace_province`) | Alsace (`alsace_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Mulhouse (`mulhouse`) | Upper Alsace (`upper_alsace_province`) | Alsace (`alsace_area`) | `oceanic` | `farmland` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Amstetten (`amstetten`) | Ober dem Wienerwald (`ober_dem_wienerwald_province`) | Lower Austria (`austria_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Mistelbach (`mistelbach`) | Unter dem Manhartsberg (`unter_dem_manhartsberg_province`) | Lower Austria (`austria_area`) | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Passau (`passau`) | Bavarian Forest (`bayerischer_wald_province`) | Bavaria (`bavaria_area`) | `continental` | `woods` | `fur` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Griesbach (`griesbach`) | Gäuboden (`gauboden_province`) | Bavaria (`bavaria_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Erding (`erding`) | Münchener Schotterebene (`munchner_schotterebene_province`) | Bavaria (`bavaria_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Wolhusen (`wolhusen`) | Aargau (`aargau_province`) | Switzerland (`central_switzerland_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Schesslitz (`schesslitz`) | Franconian Schweiz (`frankische_schweiz_province`) | Franconia (`franconia_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Karlstadt (`karlstadt`) | Main Franconia (`main_franconia_province`) | Franconia (`franconia_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Kitzingen (`kitzingen`) | Main Franconia (`main_franconia_province`) | Franconia (`franconia_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| Backnang (`backnang`) | Tauber Franconia (`tauberfranken_province`) | Franconia (`franconia_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Ptuj (`ptuj`) | Lower Styria (`lower_styria_province`) | Styria (`styria_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Horb (`horb`) | Neckar Basin (`neckar_province`) | Swabia (`swabia_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Ravensburg (`ravensburg`) | Western Upper Swabia (`western_upper_swabia_province`) | Swabia (`swabia_area`) | `continental` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Heilbronn (`heilbronn`) | Kraichgau (`kraichgau_province`) | Upper Rhine (`upper_rhine_area`) | `oceanic` | `farmland` | `wine` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Germersheim (`germersheim`) | Palatinate (`palatinate_province`) | Upper Rhine (`upper_rhine_area`) | `oceanic` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Offenburg (`offenburg`) | Upper Rhine Graben (`rhine_valley_province`) | Upper Rhine (`upper_rhine_area`) | `oceanic` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
 
 ### Swahili Coast (`swahili_coast_region`) ? 6 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Moma (`moma`) | Liganha (`liganha_province`) | Mozambique (`mozambique_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Nacala (`nacala`) | Lower Lurio (`lower_lurio_province`) | Ruvuma-Lurio (`ruvuma_lurio_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Ibo (`ibo`) | Messalo (`messalo_province`) | Ruvuma-Lurio (`ruvuma_lurio_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Somana (`somana`) | Messalo (`messalo_province`) | Ruvuma-Lurio (`ruvuma_lurio_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Mzizima (`dar_es_salaam`) | Zanzibar (`zanzibar_province`) | Wami (`wami_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Zanzibar (`zanzibar`) | Zanzibar (`zanzibar_province`) | Wami (`wami_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Moma (`moma`) | Liganha (`liganha_province`) | Mozambique (`mozambique_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `mango` |  |
+| Nacala (`nacala`) | Lower Lurio (`lower_lurio_province`) | Ruvuma-Lurio (`ruvuma_lurio_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
+| Ibo (`ibo`) | Messalo (`messalo_province`) | Ruvuma-Lurio (`ruvuma_lurio_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
+| Somana (`somana`) | Messalo (`messalo_province`) | Ruvuma-Lurio (`ruvuma_lurio_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `tamarind` |  |
+| Mzizima (`dar_es_salaam`) | Zanzibar (`zanzibar_province`) | Wami (`wami_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `mango` |  |
+| Zanzibar (`zanzibar`) | Zanzibar (`zanzibar_province`) | Wami (`wami_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
 
 ### West China (`west_china_region`) ? 2 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `anyue` | `suining_province` | `chuanxi_area` | `subtropical` | `farmland` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `qingjian` | `suide_province` | `hexi_area` | `cold_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| `anyue` | `suining_province` | `chuanxi_area` | `subtropical` | `farmland` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| `qingjian` | `suide_province` | `hexi_area` | `cold_semi_arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
 
 ### West Coast (`west_coast_region`) ? 5 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| River Nomlaki (`river_nomlaki`) | Nomlaki (`nomlaki_province`) | Upper California (`california_area`) | `mediterranean` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Suisin (`suisin`) | Nomlaki (`nomlaki_province`) | Upper California (`california_area`) | `oceanic` | `grasslands` | `clay` | `fruit` | ? | `fruit` |  |  |
-| Chawchila (`chawchila`) | Northern Valley Yokuts (`northern_yokut_province`) | Upper California (`california_area`) | `cold_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Ukomno Om (`ukomno_om`) | Pomo (`pomo_province`) | Upper California (`california_area`) | `oceanic` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Umatilla (`umatilla`) | Sahaptin (`sahaptin_province`) | Cascadia (`cascadia_area`) | `cold_semi_arid` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| River Nomlaki (`river_nomlaki`) | Nomlaki (`nomlaki_province`) | Upper California (`california_area`) | `mediterranean` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Suisin (`suisin`) | Nomlaki (`nomlaki_province`) | Upper California (`california_area`) | `oceanic` | `grasslands` | `clay` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Chawchila (`chawchila`) | Northern Valley Yokuts (`northern_yokut_province`) | Upper California (`california_area`) | `cold_arid` | `grasslands` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Ukomno Om (`ukomno_om`) | Pomo (`pomo_province`) | Upper California (`california_area`) | `oceanic` | `forest` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
+| Umatilla (`umatilla`) | Sahaptin (`sahaptin_province`) | Cascadia (`cascadia_area`) | `cold_semi_arid` | `woods` | `fruit` | `fruit` | ? | `fruit` | `america_temperate_orchard` |  |
 
 ### Western India (`western_india_region`) ? 4 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Kurki (`kurki`) | Marwar (`marwar`) | Rajputana (`rajputana_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Muhammad Tur (`muhammad_tur`) | Lower Sindh (`lower_sindh_province`) | Sindh (`sindh_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Naserpur (`naserpur`) | Lower Sindh (`lower_sindh_province`) | Sindh (`sindh_area`) | `arid` | `farmland` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Sukkur (`sukkur`) | Upper Sindh (`upper_sindh_province`) | Sindh (`sindh_area`) | `arid` | `farmland` | `cotton` | `fruit` | ? | `fruit` |  |  |
+| Kurki (`kurki`) | Marwar (`marwar`) | Rajputana (`rajputana_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `mango` |  |
+| Muhammad Tur (`muhammad_tur`) | Lower Sindh (`lower_sindh_province`) | Sindh (`sindh_area`) | `arid` | `sparse` | `fruit` | `fruit` | ? | `fruit` | `mango` |  |
+| Naserpur (`naserpur`) | Lower Sindh (`lower_sindh_province`) | Sindh (`sindh_area`) | `arid` | `farmland` | `fruit` | `fruit` | ? | `fruit` | `mango` |  |
+| Sukkur (`sukkur`) | Upper Sindh (`upper_sindh_province`) | Sindh (`sindh_area`) | `arid` | `farmland` | `cotton` | `fruit` | ? | `fruit` | `datepalm` |  |
 
 ### Xinjiang (`xinjiang_region`) ? 4 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `hami` | `hami_province` | Dzungaria (`dzungaria_area`) | `cold_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Turpan (`turpan`) | Turpan (`turpan_province`) | Dzungaria (`dzungaria_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Maralbexi (`maralbexi`) | Kashgar (`kashgar_province`) | Tarim (`tarim_area`) | `cold_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| `dashahai` | Lop Nur (`lop_nur_province`) | Tarim (`tarim_area`) | `cold_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| `hami` | `hami_province` | Dzungaria (`dzungaria_area`) | `cold_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
+| Turpan (`turpan`) | Turpan (`turpan_province`) | Dzungaria (`dzungaria_area`) | `cold_semi_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
+| Maralbexi (`maralbexi`) | Kashgar (`kashgar_province`) | Tarim (`tarim_area`) | `cold_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `grapes` |  |
+| `dashahai` | Lop Nur (`lop_nur_province`) | Tarim (`tarim_area`) | `cold_arid` | `desert` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
 
 ### Zimbabwe (`zimbabwe_region`) ? 3 locations
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Chibuene (`chibuene`) | Inhambane (`inhambane_province`) | Limpopo (`limpopo_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Chikwanda (`chikwanda`) | Pungwe (`pungwe_province`) | Save (`save_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` |  |  |
-| Chiluane (`chiluane`) | Pungwe (`pungwe_province`) | Save (`save_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| Chibuene (`chibuene`) | Inhambane (`inhambane_province`) | Limpopo (`limpopo_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `coconut` |  |
+| Chikwanda (`chikwanda`) | Pungwe (`pungwe_province`) | Save (`save_area`) | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
+| Chiluane (`chiluane`) | Pungwe (`pungwe_province`) | Save (`save_area`) | `tropical` | `jungle` | `fruit` | `fruit` | ? | `fruit` | `banana` |  |
