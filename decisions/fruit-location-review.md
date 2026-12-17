@@ -767,7 +767,7 @@ listed areas; those cells show the exact scope ID.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | `takaichi` | `yamato_province` | `kinai_area` | `subtropical` | `grasslands` | `rice` | `fruit` | ? | `fruit` | `grapes` |  |
 | `ochi` | `iyo_province` | `nankaidou_area` | `subtropical` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
-| `hiyama` | `ugo_province` | `ou_area` | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` |  |  |
+| `hiyama` | `ugo_province` | `ou_area` | `continental` | `woods` | `fruit` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
 | `yatsushiro_higo` | `higo_province` | `saikaidou_area` | `subtropical` | `forest` | `fruit` | `fruit` | ? | `fruit` | `citrus_orchard` |  |
 | `tsudaka` | `bizen_province` | `sanyoudou_area` | `subtropical` | `grasslands` | `legumes` | `fruit` | ? | `fruit` | `eurasia_temperate_orchard` |  |
 | `kuga` | `suou_province` | `sanyoudou_area` | `subtropical` | `woods` | `fish` | `fruit` | ? | `fruit` | `eurasia_stonefruit_orchard` |  |
