@@ -20,19 +20,19 @@ marks Just Fruits rows where the threshold is intentionally omitted.
 | Vanilla Beeswax | 2.5 | 2 | Not specified | Not specified |
 | Just Goods Cheese | 4 | 2.5 | 1 | 0.75 |
 | Just Goods Cinnamon | Not specified | 5 | 0.5 | 1.1 |
-| African Orchard | 4 | 1 | 1 | None |
-| American Temperate Orchard | 4 | 1 | 2 | None |
-| American Tropical Orchard | 4 | 3 | 2 | 0.75 |
-| Asian Tropical Orchard | 4 | 3 | 2 | 0.75 |
+| Afrotropic | 4 | 1 | 1 | None |
+| Nearctic | 4 | 1 | 2 | None |
+| Neotropic | 4 | 3 | 2 | 0.75 |
+| Paleotropic | 4 | 3 | 2 | 0.75 |
 | Banana | 4 | 3 | 2 | 0.75 |
-| Citrus Orchard | 4 | 4 | 2 | 0.75 |
+| Citrus | 4 | 4 | 2 | 0.75 |
 | Coconut | 4 | 2 | 1 | None |
-| Date Palm | 4 | 3 | 2 | 0.75 |
-| Eurasian Stone-Fruit Orchard | 4 | 1 | 2 | None |
-| Eurasian Temperate Orchard | 4 | 1 | 2 | None |
+| Dates | 4 | 3 | 2 | 0.75 |
+| Drupes | 4 | 1 | 2 | None |
+| Palearctic | 4 | 1 | 2 | None |
 | Grapes | 4 | 2 | 1 | None |
 | Mango | 4 | 4 | 2 | 0.75 |
-| Mediterranean Orchard | 4 | 3 | 1 | 0.75 |
+| Xeric | 4 | 3 | 1 | 0.75 |
 | Pineapple | 4 | 4 | 1 | 0.75 |
 | Tamarind | 4 | 3 | 1 | 0.75 |
 
@@ -43,18 +43,16 @@ marks Just Fruits rows where the threshold is intentionally omitted.
   crop-specific base price; none remains at Cheese's base price of 2.5.
 - The nine goods priced at 3 or higher have wealth-impact threshold 0.75.
   The six goods priced below 3 omit the wealth-impact threshold entirely.
-- American and Asian Tropical Orchards, both Temperate Orchards, Eurasian
-  Stone-Fruit Orchard, Banana, Citrus Orchard, Date Palm, and Mango use
-  transport cost 2, matching vanilla Fruit.
-- African Orchard, Coconut, Grapes, Mediterranean Orchard, Pineapple, and
+- Neotropic, Paleotropic, Nearctic, Palearctic, Drupes, Banana, Citrus, Dates,
+  and Mango use transport cost 2, matching vanilla Fruit.
+- Afrotropic, Coconut, Grapes, Xeric, Pineapple, and
   Tamarind use transport cost 1.
-- African Orchard, American Temperate Orchard, Eurasian Temperate Orchard,
-  and Eurasian Stone-Fruit Orchard use a base price of 1, matching vanilla
-  Fruit.
+- Afrotropic, Nearctic, Palearctic, and Drupes use a base price of 1, matching
+  vanilla Fruit.
 - Coconut and Grapes use a base price of 2.
-- American and Asian Tropical Orchards, Banana, Date Palm, Mediterranean
-  Orchard, and Tamarind use a base price of 3.
-- Citrus Orchard, Mango, and Pineapple use a base price of 4 to match vanilla
+- Neotropic, Paleotropic, Banana, Dates, Xeric, and Tamarind use a base price
+  of 3.
+- Citrus, Mango, and Pineapple use a base price of 4 to match vanilla
   Cocoa. These three, like the other fruits, have food value 4; all use
   wealth-impact threshold 0.75.
 - Vanilla Wheat has food value 8 and base price 1; its definition does not

@@ -250,8 +250,6 @@ test("goods config rejects incomplete or malformed age curves", () => {
         goods: [
           {
             id: "sample",
-            name: "Sample",
-            description: "Sample good",
             customTags: ["american_origin_goods", "new_world_goods"],
             rgb: [1, 2, 3],
             demand: {

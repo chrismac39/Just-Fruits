@@ -26,8 +26,6 @@ interface LocalConfig {
 
 interface PhaseOneGood {
   id: string;
-  name: string;
-  description: string;
   defaultMarketPrice?: number;
   transportCost?: number;
   rgb: [number, number, number];
@@ -70,6 +68,7 @@ interface PhaseOneDecisions {
 
 interface BuildInput {
   goods: PhaseOneGood[];
+  localizationFiles: Map<string, string>;
   cheeseBaseline: CheeseBaseline;
   assignments: Array<{ locationId: string; good: string }>;
   vanillaFruitBlock: string;
@@ -147,6 +146,30 @@ async function readLocalConfig(): Promise<LocalConfig> {
       localConfigPath,
     ),
   };
+}
+
+async function discoverSupportedLanguages(gamePath: string): Promise<string[]> {
+  const localizationRoot = path.join(
+    gamePath,
+    "main_menu",
+    "localization",
+  );
+  const languages: string[] = [];
+  for (const entry of await readdir(localizationRoot, { withFileTypes: true })) {
+    if (!entry.isDirectory()) {
+      continue;
+    }
+    const files = await readdir(path.join(localizationRoot, entry.name));
+    if (files.includes(`goods_l_${entry.name}.yml`)) {
+      languages.push(entry.name);
+    }
+  }
+  if (!languages.includes("english")) {
+    throw new Error(
+      `Vanilla goods localizations under ${localizationRoot} are missing goods_l_english.yml`,
+    );
+  }
+  return languages.sort();
 }
 
 function parseTopLevelIds(contents: string): Set<string> {
@@ -428,12 +451,6 @@ export function parseGoodsConfig(value: unknown): PhaseOneGood[] {
   return record.goods.map((value, index): PhaseOneGood => {
     const good = requireRecord(value, `Phase 1 good ${index + 1}`);
     const id = requireString(good, "id", `Phase 1 good ${index + 1}`);
-    const name = requireString(good, "name", `Phase 1 good ${id}`);
-    const description = requireString(
-      good,
-      "description",
-      `Phase 1 good ${id}`,
-    );
     if (
       !/^[a-z0-9_]+$/.test(id) ||
       !isRgbTuple(good.rgb)
@@ -488,8 +505,6 @@ export function parseGoodsConfig(value: unknown): PhaseOneGood[] {
     }
     return {
       id,
-      name,
-      description,
       defaultMarketPrice,
       transportCost,
       rgb: good.rgb,
@@ -562,6 +577,7 @@ function assertSameIds(
 async function loadBuildInput(): Promise<BuildInput> {
   const localConfig = await readLocalConfig();
   const gamePath = path.resolve(rootDirectory, localConfig.gamePath);
+  const localizationLanguages = await discoverSupportedLanguages(gamePath);
   const justGoodsGoodsDirectory = path.resolve(
     rootDirectory,
     localConfig.justGoodsGoodsDirectory,
@@ -583,6 +599,10 @@ async function loadBuildInput(): Promise<BuildInput> {
   if (new Set(goods.map((good) => good.id)).size !== goods.length) {
     throw new Error("Phase 1 goods config contains duplicate IDs");
   }
+  const localizationFiles = await loadLocalizationFiles(
+    localizationLanguages,
+    goods,
+  );
 
   const researchConfig = requireRecord(
     await readJson(
@@ -775,6 +795,7 @@ async function loadBuildInput(): Promise<BuildInput> {
 
   return {
     goods,
+    localizationFiles,
     cheeseBaseline,
     assignments,
     vanillaFruitBlock,
@@ -827,15 +848,6 @@ function renderColors(goods: PhaseOneGood[]): string {
         `\tgoods_${good.id} = rgb { ${good.rgb.join(" ")} }`,
     )
     .join("\n")}\n}\n`;
-}
-
-function renderLocalization(goods: PhaseOneGood[]): string {
-  return `l_english:\n${goods
-    .flatMap((good) => [
-      ` ${good.id}: "${good.name}"`,
-      ` ${good.id}_desc: "${good.description}"`,
-    ])
-    .join("\n")}\n`;
 }
 
 function renderScriptedEffects(
@@ -905,15 +917,79 @@ function generatedTextFiles(input: BuildInput): Map<string, string> {
       "in_game/common/scripted_effects/just_fruits_rgo_effects.txt",
       renderScriptedEffects(input.assignments),
     ],
-    [
-      "in_game/localization/english/just_fruits_l_english.yml",
-      renderLocalization(input.goods),
-    ],
+    ...input.localizationFiles,
     [
       "main_menu/common/named_colors/just_fruits_colors.txt",
       renderColors(input.goods),
     ],
   ]);
+}
+
+async function loadLocalizationFiles(
+  languages: string[],
+  goods: PhaseOneGood[],
+): Promise<Map<string, string>> {
+  const localizationFiles = new Map<string, string>();
+  const localizationBodies = new Map<string, string>();
+  const expectedIds = goods.flatMap((good) => [good.id, `${good.id}_desc`]);
+
+  for (const language of languages) {
+    const relativePath =
+      `in_game/localization/${language}/just_fruits_l_${language}.yml`;
+    const contents = await readFile(
+      path.join(rootDirectory, ...relativePath.split("/")),
+      "utf8",
+    );
+    validateGameFileEncoding(relativePath, contents);
+    const normalized = contents.replace(/^\uFEFF/, "");
+    const header = `l_${language}:\n`;
+    if (!normalized.startsWith(header)) {
+      throw new Error(`${relativePath} has no matching l_${language} header`);
+    }
+
+    const body = normalized.slice(header.length);
+    if (!body.endsWith("\n")) {
+      throw new Error(`${relativePath} must end with a newline`);
+    }
+    const lines = body.slice(0, -1).split("\n");
+    const ids = lines.map((line) => {
+      const match = /^ ([a-z0-9_]+): ".*"$/.exec(line);
+      if (!match) {
+        throw new Error(`${relativePath} contains an invalid localization entry`);
+      }
+      return match[1];
+    });
+    if (new Set(ids).size !== ids.length) {
+      throw new Error(`${relativePath} contains duplicate localization keys`);
+    }
+    assertSameIds(expectedIds, ids, `Localization entries in ${relativePath}`);
+    localizationFiles.set(relativePath, normalized);
+    localizationBodies.set(language, body);
+  }
+
+  const englishBody = localizationBodies.get("english");
+  if (englishBody === undefined) {
+    throw new Error("Tracked localizations are missing the English source file");
+  }
+  for (const [language, body] of localizationBodies) {
+    if (body !== englishBody) {
+      throw new Error(
+        `Tracked ${language} localization must contain the same English entries`,
+      );
+    }
+  }
+
+  const sourceFiles = await listFiles(
+    path.join(rootDirectory, "in_game", "localization"),
+  );
+  assertSameIds(
+    [...localizationFiles.keys()].map((file) =>
+      file.slice("in_game/localization/".length),
+    ),
+    sourceFiles.map((file) => file.split(path.sep).join("/")),
+    "Tracked localization files",
+  );
+  return localizationFiles;
 }
 
 async function listFiles(directory: string): Promise<string[]> {

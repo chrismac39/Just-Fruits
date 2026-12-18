@@ -31,6 +31,37 @@ The overlay introduces these 15 goods:
 `eurasia_stonefruit_orchard`, `eurasia_temperate_orchard`, `grapes`, `mango`,
 `mediterranean_orchard`, `pineapple`, and `tamarind`.
 
+## English display names
+
+The grouped goods use concise biogeographic or ecological labels; descriptions
+identify their representative crops. These labels do not change internal good
+IDs or RGO assignments.
+
+| Good ID | English display name |
+|---|---|
+| `africa_orchard` | Afrotropic |
+| `america_temperate_orchard` | Nearctic |
+| `america_tropical_orchard` | Neotropic |
+| `asia_tropical_orchard` | Paleotropic |
+| `eurasia_stonefruit_orchard` | Drupes |
+| `eurasia_temperate_orchard` | Palearctic |
+| `mediterranean_orchard` | Xeric |
+| `citrus_orchard` | Citrus |
+| `banana` | Banana |
+| `coconut` | Coconut |
+| `datepalm` | Dates |
+| `grapes` | Grapes |
+| `mango` | Mango |
+| `pineapple` | Pineapple |
+| `tamarind` | Tamarind |
+
+Tracked source files under `in_game/localization/` provide the English strings
+for every supported locale under its matching `l_<locale>:` header. The build
+discovers locale IDs from the installed vanilla
+`main_menu/localization/<locale>/goods_l_<locale>.yml` files and verifies that
+the tracked files contain the expected keys and identical English fallback
+text. These are compatibility fallbacks, not translations.
+
 Each good uses its custom icon and larger illustration. The build also
 packages every game-ready DDS asset under `main_menu/gfx`, including the
 custom modifier artwork; PNG source images remain in the repository for
