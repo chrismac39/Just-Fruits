@@ -1,0 +1,21 @@
+﻿INJECT:pop_demand = {
+	fruit = 0
+}
+
+TRY_INJECT:pop_demand = {
+	africa_orchard = 1
+	america_temperate_orchard = 1
+	america_tropical_orchard = 1
+	asia_tropical_orchard = 1
+	banana = 1
+	citrus_orchard = 1
+	coconut = 1
+	datepalm = 1
+	eurasia_stonefruit_orchard = 1
+	eurasia_temperate_orchard = 1
+	grapes = 1
+	mango = 1
+	mediterranean_orchard = 1
+	pineapple = 1
+	tamarind = 1
+}

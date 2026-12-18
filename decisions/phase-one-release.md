@@ -139,10 +139,39 @@ category, and per-good colors:
   3 or higher. Goods priced below 3 have no `wealth_impact_threshold` block.
 - Each new fruit is added to the special `pop_demand` list with weight 1.
 - Vanilla `fruit` is retained for existing vanilla references, but its direct
-  population demand and special `pop_demand` weight are set to zero. Four
-  vanilla event special demands (`eng_lancasters_findings`, `frost_fair`,
-  `the_experienced_english_housekeeper`, and `chk_demand_of_new_traders`) are
-  also patched to request zero `fruit`.
+  population demand and special `pop_demand` weight are set to zero. All four
+  vanilla event special demands stop requesting generic `fruit` and substitute
+  the agreed Just Fruits goods at the vanilla Fruit weight:
+  - Lancaster's findings: Citrus Orchard 10.
+  - Frost Fair: Eurasia Temperate Orchard 3.
+  - The Experienced English Housekeeper: Eurasia Temperate Orchard, America
+    Temperate Orchard, and America Tropical Orchard 2 each. This demand
+    applies to Blackburn and any eligible colonial subject capital market, so
+    the anglosphere-focused basket is available in both.
+  - Cahokia's new traders: America Temperate Orchard 2.5.
+- The event-demand file also defines a visible `just_fruits_<good>_found`
+  special-demand basket of 5 for each of the 15 fruit goods, following Just
+  Goods' special-demand block structure. A yearly country pulse can trigger
+  one event per fruit and country after the country has discovered an area
+  containing that good; the event adds its 5-point demand to the capital
+  market for 36 months.
+- Lancaster's option B still requires a discovered Madagascar location whose
+  market produces a fruit good. The build reads the installed EU5
+  `in_game/events/DHE/flavor_ENG.txt` and `in_game/map_data/definitions.txt`,
+  derives the distinct Just Fruits goods assigned in `madagascar_region`, and
+  generates `in_game/events/0000_just_fruits_lancaster.txt` in the local package.
+  This early-loaded event definition preserves vanilla `flavor_eng.155` and
+  changes only its market-production check from vanilla `fruit` to an OR of
+  those Just Fruits goods (currently African Orchard, Banana, Citrus Orchard,
+  Coconut, Mango, and Tamarind). The build fails if the installed event no
+  longer has the expected single check or a Madagascar location lacks an
+  approved assignment. EU5 event files do not support database-entry `INJECT`
+  for modifying an event, so the generated file uses the documented
+  first-loaded duplicate-event technique; EU5 may log the duplicate event ID
+  as a benign warning. Because this generated file contains a full
+  vanilla-derived event block, it remains package-only and is not mirrored into
+  tracked source. It is for local playtesting; verify redistribution
+  permissions before including it in a Workshop release.
 
 The vanilla fruit climate-demand modifiers remain. All 15 goods also require
 market availability before generating pop demand. The Cheese category

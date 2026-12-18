@@ -10,6 +10,7 @@ import {
   parseLocationRgoSetters,
   renderAgeDemand,
   renderGoods,
+  renderLancasterEventOverride,
   renderLegacyFruitDemandPatch,
   renderLegacyFruitEventDemandPatch,
   renderModifierIcons,
@@ -18,6 +19,11 @@ import {
   renderNileDeltaModifierEffects,
   renderOnActions,
   renderPopDemand,
+  renderFruitSpecialDemands,
+  renderFruitDiscoveryEvents,
+  renderFruitDiscoveryOnActions,
+  resolveMadagascarFruitGoods,
+  resolveFruitDiscoveryAreas,
   resolveEffectiveRgoLocations,
 } from "../scripts/build-mod.js";
 
@@ -237,6 +243,208 @@ test("vanilla event special demands no longer request generic Fruit", () => {
     "chk_demand_of_new_traders",
   ]);
   assert.equal([...patch.matchAll(/^\tfruit = 0$/gm)].length, 4);
+  assert.match(
+    patch,
+    /INJECT:eng_lancasters_findings = \{\n\tfruit = 0\n\tcitrus_orchard = 10\n\}/,
+  );
+  assert.match(
+    patch,
+    /INJECT:frost_fair = \{\n\tfruit = 0\n\teurasia_temperate_orchard = 3\n\}/,
+  );
+  assert.match(
+    patch,
+    /INJECT:the_experienced_english_housekeeper = \{\n\tfruit = 0\n\teurasia_temperate_orchard = 2\n\tamerica_temperate_orchard = 2\n\tamerica_tropical_orchard = 2\n\}/,
+  );
+  assert.match(
+    patch,
+    /INJECT:chk_demand_of_new_traders = \{\n\tfruit = 0\n\tamerica_temperate_orchard = 2\.5\n\}/,
+  );
+});
+
+test("fruit event special demands match the Just Goods demand-block layout", async () => {
+  const goods = await loadGoods();
+  const rendered = renderFruitSpecialDemands(goods);
+
+  assert.equal(
+    [...rendered.matchAll(/^just_fruits_[a-z0-9_]+_found = \{$/gm)].length,
+    goods.length,
+  );
+  for (const good of goods) {
+    assert.ok(
+      rendered.includes(
+        `just_fruits_${good.id}_found = {\n\t${good.id} = 5\n\n\thidden = no\n\tcategory = special_demands\n}`,
+      ),
+      `Expected a visible special-demand block for ${good.id}`,
+    );
+  }
+});
+
+test("fruit discovery areas follow assigned locations in installed-style map definitions", () => {
+  const definitions = `test_region = {
+\tnorthern_area = {
+\t\tnorthern_province = { citrus_location citrus_neighbor }
+\t}
+\tcentral_plateau = {
+\t\tcentral_province = { banana_location }
+\t}
+}`;
+  const areas = resolveFruitDiscoveryAreas(
+    [
+      { locationId: "citrus_location", good: "citrus_orchard" },
+      { locationId: "banana_location", good: "banana" },
+    ],
+    definitions,
+    new Set(["citrus_location", "citrus_neighbor", "banana_location"]),
+    new Set(["citrus_orchard", "banana"]),
+  );
+
+  assert.deepEqual(
+    [...areas],
+    [
+      ["citrus_orchard", ["northern_area"]],
+      ["banana", ["central_plateau"]],
+    ],
+  );
+});
+
+test("fruit discovery events apply each one-time demand from its assigned area", async () => {
+  const goods = await loadGoods();
+  const areas = new Map(
+    goods.map((good) => [good.id, [`${good.id}_area`]]),
+  );
+  const events = renderFruitDiscoveryEvents(goods, areas);
+  const onActions = renderFruitDiscoveryOnActions(goods);
+
+  assert.equal(
+    [...events.matchAll(/^just_fruits_discovery\.\d+ = \{$/gm)].length,
+    goods.length,
+  );
+  assert.equal([...events.matchAll(/fire_only_once = yes/g)].length, goods.length);
+  assert.equal([...onActions.matchAll(/= just_fruits_discovery\.\d+/g)].length, goods.length);
+  for (const [index, good] of goods.entries()) {
+    const eventId = `just_fruits_discovery.${101 + index}`;
+    assert.ok(events.includes(`${eventId} = {`));
+    assert.ok(events.includes(`has_discovered_area = area:${good.id}_area`));
+    assert.ok(events.includes(`type = demand:just_fruits_${good.id}_found`));
+    assert.ok(events.includes("months = 36"));
+    assert.ok(onActions.includes(`10 = ${eventId}`));
+  }
+  assert.match(onActions, /chance_to_happen = 50/);
+});
+
+test("Madagascar event goods are resolved from every assigned fruit RGO", () => {
+  const locations = [
+    "andranosoa",
+    "ambovontany",
+    "manabondro",
+    "antalaha",
+    "fenoarivo_east",
+    "manahoro",
+    "ihosy",
+    "kavitaha",
+    "rodrigues",
+    "antsohihy",
+    "beanka",
+    "soalara",
+    "mahabo",
+  ];
+  const assignments = [
+    { locationId: "andranosoa", good: "africa_orchard" },
+    { locationId: "manabondro", good: "coconut" },
+    { locationId: "antalaha", good: "coconut" },
+    { locationId: "fenoarivo_east", good: "tamarind" },
+    { locationId: "manahoro", good: "mango" },
+    { locationId: "ihosy", good: "africa_orchard" },
+    { locationId: "kavitaha", good: "africa_orchard" },
+    { locationId: "rodrigues", good: "coconut" },
+    { locationId: "antsohihy", good: "tamarind" },
+    { locationId: "beanka", good: "banana" },
+    { locationId: "soalara", good: "citrus_orchard" },
+    { locationId: "mahabo", good: "africa_orchard" },
+  ];
+  const definitions = `madagascar_region = {
+\teast_madagascar_area = {
+\t\tantandroy_province = { andranosoa ambovontany }
+\t\tantemoro_province = { manabondro }
+\t\tnorth_betsimisaraka_province = { antalaha fenoarivo_east }
+\t\tsouth_betsimisaraka_province = { manahoro }
+\t}
+\tmalagasy_highlands_area = {
+\t\tibara_province = { ihosy }
+\t\tmerina_province = { kavitaha }
+\t}
+\tnorth_madagascar_area = {
+\t\tiboina_province = { antsohihy }
+\t}
+\twest_madagascar_area = {
+\t\tmailaka_province = { beanka }
+\t\tmaroserana_province = { soalara }
+\t\tmenabe_province = { mahabo }
+\t}
+\tmascarene_islands_area = {
+\t\tmascarene_islands_province = { rodrigues }
+\t}
+}`;
+  assert.deepEqual(
+    resolveMadagascarFruitGoods(
+      assignments,
+      definitions,
+      new Set(locations),
+      new Set([
+        "africa_orchard",
+        "coconut",
+        "tamarind",
+        "mango",
+        "banana",
+        "citrus_orchard",
+      ]),
+    ),
+    [
+      "africa_orchard",
+      "banana",
+      "citrus_orchard",
+      "coconut",
+      "mango",
+      "tamarind",
+    ],
+  );
+});
+
+test("Lancaster option B checks every current Madagascar fruit good", () => {
+  const vanillaEventFile = `namespace = flavor_eng
+
+flavor_eng.155 = {
+\toption = {
+\t\tname = flavor_eng.155.b
+\t\ttrigger = {
+\t\t\tregion:madagascar_region = {
+\t\t\t\tany_location_in_region = {
+\t\t\t\t\tis_discovered_by = root
+\t\t\t\t\tmarket = {
+\t\t\t\t\t\tis_produced_in_market = goods:fruit
+\t\t\t\t\t}
+\t\t\t\t}
+\t\t\t}
+\t\t}
+\t\tadd_prestige = prestige_mild_bonus
+\t}
+}`;
+  const goods = [
+    "africa_orchard",
+    "banana",
+    "citrus_orchard",
+    "coconut",
+    "mango",
+    "tamarind",
+  ];
+  const override = renderLancasterEventOverride(vanillaEventFile, goods);
+  assert.match(override, /namespace = flavor_eng/);
+  assert.match(override, /OR = \{/);
+  for (const good of goods) {
+    assert.ok(override.includes(`is_produced_in_market = goods:${good}`));
+  }
+  assert.ok(!override.includes("is_produced_in_market = goods:fruit"));
+  assert.match(override, /add_prestige = prestige_mild_bonus/);
 });
 
 test("effective Wine parsing includes multiline templates and Just Goods overrides", () => {

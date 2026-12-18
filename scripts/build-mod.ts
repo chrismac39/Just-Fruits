@@ -17,6 +17,8 @@ const rootDirectory = path.resolve(
 const localConfigPath = ".local/rgo-research.json";
 const outputDirectory = path.join(rootDirectory, "dist", "just_fruits");
 const utf8Bom = "\uFEFF";
+const vanillaDerivedEventPath =
+  "in_game/events/0000_just_fruits_lancaster.txt";
 
 interface LocalConfig {
   gamePath: string;
@@ -87,7 +89,9 @@ interface BuildInput {
   localizationFiles: Map<string, string>;
   cheeseBaseline: CheeseBaseline;
   assignments: Array<{ locationId: string; good: string }>;
+  fruitDiscoveryAreas: Map<string, string[]>;
   vanillaFruitBlock: string;
+  lancasterEventOverride: string;
   artworkFiles: Map<string, Buffer>;
   metadata: string;
 }
@@ -401,9 +405,11 @@ async function readGameReadyArtwork(): Promise<Map<string, Buffer>> {
 }
 
 function extractTopLevelBlock(contents: string, id: string): string {
-  const match = new RegExp(`^[ \\t]*${id}[ \\t]*=[ \\t]*\\{`, "m").exec(
-    contents,
-  );
+  const escapedId = id.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const match = new RegExp(
+    `^[ \\t]*${escapedId}[ \\t]*=[ \\t]*\\{`,
+    "m",
+  ).exec(contents);
   if (!match || match.index === undefined) {
     throw new Error(`Could not find the ${id} definition`);
   }
@@ -445,6 +451,194 @@ function extractTopLevelBlock(contents: string, id: string): string {
     }
   }
   throw new Error(`The ${id} definition has unbalanced braces`);
+}
+
+export function resolveMadagascarFruitGoods(
+  assignments: Array<{ locationId: string; good: string }>,
+  mapDefinitions: string,
+  knownLocationIds: ReadonlySet<string>,
+  fruitGoodIds: ReadonlySet<string>,
+): string[] {
+  const regionBlock = extractTopLevelBlock(
+    mapDefinitions.replace(/^\uFEFF/, ""),
+    "madagascar_region",
+  );
+  const regionTokens = new Set(
+    regionBlock.replace(/#.*$/gm, "").match(/[a-z0-9_]+/g) ?? [],
+  );
+  const regionLocationIds = new Set(
+    [...knownLocationIds].filter((locationId) => regionTokens.has(locationId)),
+  );
+  if (regionLocationIds.size === 0) {
+    throw new Error("Vanilla Madagascar region has no recognized locations");
+  }
+
+  const fruitGoods = [
+    ...new Set(
+      assignments
+        .filter(
+          ({ locationId, good }) =>
+            regionLocationIds.has(locationId) && fruitGoodIds.has(good),
+        )
+        .map(({ good }) => good),
+    ),
+  ].sort();
+  if (fruitGoods.length === 0) {
+    throw new Error("No Just Fruits goods are assigned in Madagascar");
+  }
+  return fruitGoods;
+}
+
+export function resolveFruitDiscoveryAreas(
+  assignments: Array<{ locationId: string; good: string }>,
+  mapDefinitions: string,
+  knownLocationIds: ReadonlySet<string>,
+  fruitGoodIds: ReadonlySet<string>,
+): Map<string, string[]> {
+  const normalized = mapDefinitions
+    .replace(/^\uFEFF/, "")
+    .replace(/#[^\r\n]*/g, "");
+  const areasByLocation = new Map<string, Set<string>>();
+  const blockDefinitions: Array<{
+    id: string;
+    openingBrace: number;
+    depth: number;
+    isArea: boolean;
+  }> = [];
+  const blockStack: typeof blockDefinitions = [];
+  let depth = 0;
+  let cursor = 0;
+
+  for (const match of normalized.matchAll(/([A-Za-z0-9_]+)\s*=\s*\{/g)) {
+    if (match.index === undefined) {
+      throw new Error("Could not locate a map block definition");
+    }
+    while (cursor < match.index) {
+      if (normalized[cursor] === "{") {
+        depth++;
+      } else if (normalized[cursor] === "}") {
+        depth--;
+      }
+      cursor++;
+    }
+    const openingBrace = normalized.indexOf("{", match.index);
+    const block = {
+      id: match[1].toLowerCase(),
+      openingBrace,
+      depth,
+      isArea: match[1].toLowerCase().endsWith("_area"),
+    };
+    while (
+      blockStack.length > 0 &&
+      blockStack[blockStack.length - 1].depth >= block.depth
+    ) {
+      blockStack.pop();
+    }
+    const parent = blockStack[blockStack.length - 1];
+    if (
+      block.id.endsWith("_province") &&
+      parent?.depth === block.depth - 1
+    ) {
+      parent.isArea = true;
+    }
+    blockDefinitions.push(block);
+    blockStack.push(block);
+    depth++;
+    cursor = openingBrace + 1;
+  }
+
+  for (const { id: areaId, openingBrace, isArea } of blockDefinitions) {
+    if (!isArea) {
+      continue;
+    }
+    const areaBlock = extractBalancedBlock(normalized, openingBrace);
+    for (const token of areaBlock.match(/[A-Za-z0-9_]+/g) ?? []) {
+      const locationId = token.toLowerCase();
+      if (!knownLocationIds.has(locationId)) {
+        continue;
+      }
+      const areas = areasByLocation.get(locationId) ?? new Set<string>();
+      areas.add(areaId);
+      areasByLocation.set(locationId, areas);
+    }
+  }
+
+  const areasByGood = new Map<string, Set<string>>(
+    [...fruitGoodIds].map((good) => [good, new Set<string>()]),
+  );
+  for (const { locationId, good } of assignments) {
+    if (!fruitGoodIds.has(good)) {
+      continue;
+    }
+    const areas = areasByLocation.get(locationId);
+    if (!areas || areas.size === 0) {
+      throw new Error(
+        `Fruit assignment ${locationId}=${good} has no installed map area`,
+      );
+    }
+    for (const area of areas) {
+      const areasForGood = areasByGood.get(good);
+      if (!areasForGood) {
+        throw new Error(`Could not find discovery area set for ${good}`);
+      }
+      areasForGood.add(area);
+    }
+  }
+
+  return new Map(
+    [...areasByGood].map(([good, areas]) => {
+      if (areas.size === 0) {
+        throw new Error(`Fruit good ${good} has no assigned discovery areas`);
+      }
+      return [good, [...areas].sort()];
+    }),
+  );
+}
+
+export function renderLancasterEventOverride(
+  vanillaEventFile: string,
+  madagascarFruitGoods: string[],
+): string {
+  const normalized = vanillaEventFile
+    .replace(/^\uFEFF/, "")
+    .replace(/\r\n/g, "\n");
+  if (!/^[ \t]*namespace[ \t]*=[ \t]*flavor_eng[ \t]*$/m.test(normalized)) {
+    throw new Error("Installed flavor_ENG.txt has no flavor_eng namespace");
+  }
+  if (
+    madagascarFruitGoods.length === 0 ||
+    madagascarFruitGoods.some((good) => !/^[a-z0-9_]+$/.test(good)) ||
+    new Set(madagascarFruitGoods).size !== madagascarFruitGoods.length
+  ) {
+    throw new Error("Madagascar fruit goods must be unique valid good IDs");
+  }
+
+  const event = extractTopLevelBlock(normalized, "flavor_eng.155");
+  const fruitChecks = [
+    ...event.matchAll(
+      /^([ \t]*)is_produced_in_market = goods:fruit[ \t]*$/gm,
+    ),
+  ];
+  if (fruitChecks.length !== 1) {
+    throw new Error(
+      "Installed flavor_eng.155 no longer has exactly one Madagascar Fruit market check",
+    );
+  }
+
+  const [fruitCheck] = fruitChecks;
+  const indentation = fruitCheck[1];
+  const replacement = [
+    `${indentation}OR = {`,
+    ...madagascarFruitGoods.map(
+      (good) => `${indentation}\tis_produced_in_market = goods:${good}`,
+    ),
+    `${indentation}}`,
+  ].join("\n");
+  const patchedEvent =
+    event.slice(0, fruitCheck.index) +
+    replacement +
+    event.slice(fruitCheck.index + fruitCheck[0].length);
+  return `namespace = flavor_eng\n\n${patchedEvent}\n`;
 }
 
 function parseNumericAssignments(
@@ -1017,6 +1211,30 @@ async function loadBuildInput(): Promise<BuildInput> {
     globalLocationIds,
     "Vanilla and Historical RGOs - Global location templates",
   );
+  const vanillaMapDefinitions = await readFile(
+    path.join(gamePath, "in_game", "map_data", "definitions.txt"),
+    "utf8",
+  );
+  const madagascarFruitGoods = resolveMadagascarFruitGoods(
+    assignments,
+    vanillaMapDefinitions,
+    vanillaLocationIds,
+    new Set(goods.map((good) => good.id)),
+  );
+  const fruitDiscoveryAreas = resolveFruitDiscoveryAreas(
+    assignments,
+    vanillaMapDefinitions,
+    vanillaLocationIds,
+    new Set(goods.map((good) => good.id)),
+  );
+  const vanillaLancasterEventFile = await readFile(
+    path.join(gamePath, "in_game", "events", "DHE", "flavor_ENG.txt"),
+    "utf8",
+  );
+  const lancasterEventOverride = renderLancasterEventOverride(
+    vanillaLancasterEventFile,
+    madagascarFruitGoods,
+  );
   const globalRawMaterials = parseLocationRawMaterials(
     globalLocationTemplates,
   );
@@ -1134,7 +1352,9 @@ async function loadBuildInput(): Promise<BuildInput> {
     localizationFiles,
     cheeseBaseline,
     assignments,
+    fruitDiscoveryAreas,
     vanillaFruitBlock,
+    lancasterEventOverride,
     artworkFiles,
     metadata,
   };
@@ -1164,17 +1384,107 @@ export function renderLegacyFruitDemandPatch(): string {
 
 export function renderLegacyFruitEventDemandPatch(): string {
   return [
-    "eng_lancasters_findings",
-    "frost_fair",
-    "the_experienced_english_housekeeper",
-    "chk_demand_of_new_traders",
-  ]
+    `INJECT:eng_lancasters_findings = {
+\tfruit = 0
+\tcitrus_orchard = 10
+}`,
+    `INJECT:frost_fair = {
+\tfruit = 0
+\teurasia_temperate_orchard = 3
+}`,
+    `INJECT:the_experienced_english_housekeeper = {
+\tfruit = 0
+\teurasia_temperate_orchard = 2
+\tamerica_temperate_orchard = 2
+\tamerica_tropical_orchard = 2
+}`,
+    `INJECT:chk_demand_of_new_traders = {
+\tfruit = 0
+\tamerica_temperate_orchard = 2.5
+}`,
+  ].join("\n\n").concat("\n");
+}
+
+export function renderFruitSpecialDemands(goods: PhaseOneGood[]): string {
+  return `${goods
     .map(
-      (demandId) =>
-        `INJECT:${demandId} = {\n\tfruit = 0\n}`,
+      (good) => `just_fruits_${good.id}_found = {
+\t${good.id} = 5
+
+\thidden = no
+\tcategory = special_demands
+}`,
     )
-    .join("\n\n")
-    .concat("\n");
+    .join("\n\n")}\n`;
+}
+
+export function renderFruitDiscoveryOnActions(
+  goods: PhaseOneGood[],
+): string {
+  const eventIds = goods
+    .map((_, index) => `\t\t10 = just_fruits_discovery.${101 + index}`)
+    .join("\n");
+  return `yearly_country_pulse = {
+\trandom_events = {
+${eventIds}
+\t\tchance_to_happen = 50
+\t}
+}
+`;
+}
+
+export function renderFruitDiscoveryEvents(
+  goods: PhaseOneGood[],
+  discoveryAreas: ReadonlyMap<string, string[]>,
+): string {
+  if (goods.length === 0) {
+    throw new Error("Fruit discovery events require at least one good");
+  }
+  const events = goods.map((good, index) => {
+    const areas = discoveryAreas.get(good.id);
+    if (
+      !areas ||
+      areas.length === 0 ||
+      areas.some((area) => !/^[a-z0-9_]+$/.test(area))
+    ) {
+      throw new Error(`Fruit good ${good.id} has invalid discovery areas`);
+    }
+    const eventId = `just_fruits_discovery.${101 + index}`;
+    const discoveredAreas = areas
+      .map((area) => `\t\t\thas_discovered_area = area:${area}`)
+      .join("\n");
+    return `${eventId} = {
+\ttype = country_event
+\ttitle = ${eventId}.title
+\tdesc = ${eventId}.desc
+\toutcome = neutral
+\tfire_only_once = yes
+\timage = "gfx/interface/icons/trade_goods/illustrations/icon_goods_${good.id}.dds"
+
+\ttrigger = {
+\t\thidden_trigger = {
+\t\t\tat_war = no
+\t\t}
+\t\tOR = {
+${discoveredAreas}
+\t\t}
+\t}
+
+\toption = {
+\t\tname = ${eventId}.a
+\t\tcapital = {
+\t\t\tmarket = {
+\t\t\t\tadd_temporary_demand = {
+\t\t\t\t\ttype = demand:just_fruits_${good.id}_found
+\t\t\t\t\tmonths = 36
+\t\t\t\t}
+\t\t\t}
+\t\t}
+\t\tai_will_select = { value = 100 }
+\t}
+}`;
+  });
+  return `namespace = just_fruits_discovery\n\n${events.join("\n\n")}\n`;
 }
 
 export function renderPopDemand(
@@ -1342,6 +1652,24 @@ function renderModifierLocalizationEntries(goods: PhaseOneGood[]): string[] {
   ]);
 }
 
+function renderFruitDiscoveryLocalizationEntries(
+  goods: PhaseOneGood[],
+  goodsNames: ReadonlyMap<string, string>,
+): string[] {
+  return goods.flatMap((good, index) => {
+    const goodsName = goodsNames.get(good.id);
+    if (goodsName === undefined) {
+      throw new Error(`Missing localization name for fruit good ${good.id}`);
+    }
+    const eventId = `just_fruits_discovery.${101 + index}`;
+    return [
+      ` ${eventId}.title: "${goodsName} in Demand"`,
+      ` ${eventId}.desc: "Reports of ${goodsName} are reaching merchants in the capital, stirring new demand."`,
+      ` ${eventId}.a: "Encourage the new trade."`,
+    ];
+  });
+}
+
 function renderScriptedEffects(
   assignments: BuildInput["assignments"],
 ): string {
@@ -1430,7 +1758,19 @@ function generatedTextFiles(input: BuildInput): Map<string, string> {
     ],
     [
       "in_game/common/goods_demand/just_fruits_event_demands.txt",
-      renderLegacyFruitEventDemandPatch(),
+      `${renderLegacyFruitEventDemandPatch()}\n${renderFruitSpecialDemands(input.goods)}`,
+    ],
+    [
+      "in_game/common/on_action/just_fruits_discovery_on_actions.txt",
+      renderFruitDiscoveryOnActions(input.goods),
+    ],
+    [
+      "in_game/events/just_fruits_discovery_events.txt",
+      renderFruitDiscoveryEvents(input.goods, input.fruitDiscoveryAreas),
+    ],
+    [
+      "in_game/events/0000_just_fruits_lancaster.txt",
+      input.lancasterEventOverride,
     ],
     [
       "main_menu/common/modifier_type_definitions/just_fruits_modifier_types.txt",
@@ -1506,12 +1846,28 @@ async function loadLocalizationFiles(
       throw new Error(`${relativePath} contains duplicate localization keys`);
     }
     assertSameIds(expectedIds, ids, `Localization entries in ${relativePath}`);
-    const packagedLocalization = [
-      normalized.slice(0, -1),
+    const goodsNames = new Map(
+      goods.map((good) => {
+        const line = lines.find((entry) =>
+          entry.startsWith(` ${good.id}: "`),
+        );
+        const match = line && /^ [a-z0-9_]+: "(.*)"$/.exec(line);
+        if (!match) {
+          throw new Error(`${relativePath} is missing the name for ${good.id}`);
+        }
+        return [good.id, match[1]];
+      }),
+    );
+    localizationFiles.set(relativePath, normalized);
+    const generatedLocalizationPath =
+      `main_menu/localization/${language}/just_fruits_generated_l_${language}.yml`;
+    const generatedLocalization = [
+      `l_${language}:`,
+      ...renderFruitDiscoveryLocalizationEntries(goods, goodsNames),
       ...renderModifierLocalizationEntries(goods),
       "",
     ].join("\n");
-    localizationFiles.set(relativePath, packagedLocalization);
+    localizationFiles.set(generatedLocalizationPath, generatedLocalization);
     localizationBodies.set(language, body);
   }
 
@@ -1530,13 +1886,30 @@ async function loadLocalizationFiles(
   const sourceFiles = await listFiles(
     path.join(rootDirectory, "main_menu", "localization"),
   );
-  assertSameIds(
-    [...localizationFiles.keys()].map((file) =>
-      file.slice("main_menu/localization/".length),
-    ),
-    sourceFiles.map((file) => file.split(path.sep).join("/")),
-    "Tracked localization files",
+  const normalizedSourceFiles = sourceFiles.map((file) =>
+    file.split(path.sep).join("/"),
   );
+  const expectedBaseFiles = languages.map(
+    (language) => `${language}/just_fruits_l_${language}.yml`,
+  );
+  const expectedGeneratedFiles = languages.map(
+    (language) => `${language}/just_fruits_generated_l_${language}.yml`,
+  );
+  assertSameIds(
+    expectedBaseFiles,
+    normalizedSourceFiles.filter((file) => expectedBaseFiles.includes(file)),
+    "Tracked base localization files",
+  );
+  const unexpectedFiles = normalizedSourceFiles.filter(
+    (file) =>
+      !expectedBaseFiles.includes(file) &&
+      !expectedGeneratedFiles.includes(file),
+  );
+  if (unexpectedFiles.length > 0) {
+    throw new Error(
+      `Unexpected tracked localization files: ${unexpectedFiles.sort().join(", ")}`,
+    );
+  }
   return localizationFiles;
 }
 
@@ -1602,6 +1975,16 @@ async function validateOutput(input: BuildInput): Promise<void> {
       path.join(outputDirectory, ...relativePath.split("/")),
     );
     assert.deepEqual(actual, expected, `Generated file differs: ${relativePath}`);
+    if (relativePath !== vanillaDerivedEventPath) {
+      const source = await readFile(
+        path.join(rootDirectory, ...relativePath.split("/")),
+      );
+      assert.deepEqual(
+        source,
+        expected,
+        `Tracked mod source differs: ${relativePath}`,
+      );
+    }
   }
 
   const effects = await readFile(
@@ -1636,9 +2019,24 @@ async function validateOutput(input: BuildInput): Promise<void> {
 }
 
 async function buildOutput(input: BuildInput): Promise<void> {
+  const generatedFiles = generatedTextFiles(input);
+  for (const [relativePath, contents] of generatedFiles) {
+    if (relativePath === vanillaDerivedEventPath) {
+      continue;
+    }
+    const sourcePath = path.join(
+      rootDirectory,
+      ...relativePath.split("/"),
+    );
+    await mkdir(path.dirname(sourcePath), { recursive: true });
+    const sourceContents = `${utf8Bom}${contents}`;
+    validateGameFileEncoding(relativePath, sourceContents);
+    await writeFile(sourcePath, sourceContents, "utf8");
+  }
+
   await rm(outputDirectory, { recursive: true, force: true });
   await mkdir(outputDirectory, { recursive: true });
-  for (const [relativePath, contents] of generatedTextFiles(input)) {
+  for (const [relativePath, contents] of generatedFiles) {
     const filePath = path.join(
       outputDirectory,
       ...relativePath.split("/"),

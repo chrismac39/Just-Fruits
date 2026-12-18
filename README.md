@@ -9,9 +9,11 @@ effective Wine-to-Grapes conversions. Three reviewed proposals are explicitly
 superseded by user-directed assignments. Phase 2's buildings, production
 methods, wineries, and economic balancing remain proposals and are not
 required for this playtest build. Vanilla `fruit` remains defined for
-compatibility, but its direct and population demand plus four event-based
-demand sources are disabled. Ten handoff locations still require Just Tubers
-to remove generic Fruit from a combined playset.
+compatibility, but its direct and population demand are disabled. The four
+vanilla event baskets replace generic Fruit with Just Fruits goods, and
+Lancaster's Madagascar production check recognizes the current Just Fruits
+fruit RGOs. Ten handoff locations still require Just Tubers to remove generic
+Fruit from a combined playset.
 
 The design is expanding beyond RGO geography toward agricultural development,
 secondary crop cultivation, and deliberate specialization over the campaign.
@@ -41,15 +43,20 @@ The Workshop description and thumbnail are under `workshop/`. See
 Localization source files are tracked under `main_menu/localization/`. Each
 supported locale currently uses the English strings with its matching
 `l_<locale>:` header. The build discovers locales from vanilla goods
-localizations, validates the source files, and packages them into `dist`.
+localizations, validates the source files, and writes generated discovery-event
+and modifier strings to a companion tracked localization file for each locale.
 
 The repository tracks the mod sources and release collateral needed to
 assemble the Workshop package: metadata, goods and RGO decisions, localization,
 all game-ready DDS assets and their editable artwork, the Workshop page,
-thumbnail, and change notes. `dist/` is generated and intentionally ignored.
-A clean checkout still requires an installed EU5 copy and the installed
-Historical RGOs - Global and Just Goods sources; upstream source files are not
-bundled. Copy `config/rgo-research.local.example.json` to the ignored
+thumbnail, change notes, and game-content files under `in_game/` and
+`main_menu/`. `npm run build:mod` refreshes these tracked game-content files
+and assembles the complete local package in `dist/`, which remains generated
+and ignored. The full vanilla-derived Lancaster event override is generated
+only in `dist/` and is not mirrored into tracked source. A clean checkout still
+requires an installed EU5 copy and the installed Historical RGOs - Global and
+Just Goods sources; upstream source files are not bundled. Copy
+`config/rgo-research.local.example.json` to the ignored
 `.local/rgo-research.json` and set the local paths before building.
 
 Build and validate the final assembled mod with:

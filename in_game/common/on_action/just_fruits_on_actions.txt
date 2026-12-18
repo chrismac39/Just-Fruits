@@ -1,0 +1,43 @@
+﻿on_game_start = {
+	on_actions = {
+		just_fruits_apply_starting_rgos
+	}
+}
+
+just_fruits_apply_starting_rgos = {
+	effect = {
+		just_fruits_assign_africa_orchard = yes
+		just_fruits_assign_america_temperate_orchard = yes
+		just_fruits_assign_america_tropical_orchard = yes
+		just_fruits_assign_asia_tropical_orchard = yes
+		just_fruits_assign_banana = yes
+		just_fruits_assign_citrus_orchard = yes
+		just_fruits_assign_coconut = yes
+		just_fruits_assign_coffee = yes
+		just_fruits_assign_cotton = yes
+		just_fruits_assign_datepalm = yes
+		just_fruits_assign_eurasia_stonefruit_orchard = yes
+		just_fruits_assign_eurasia_temperate_orchard = yes
+		just_fruits_assign_fish = yes
+		just_fruits_assign_grapes = yes
+		just_fruits_assign_legumes = yes
+		just_fruits_assign_livestock = yes
+		just_fruits_assign_lumber = yes
+		just_fruits_assign_maize = yes
+		just_fruits_assign_mango = yes
+		just_fruits_assign_mediterranean_orchard = yes
+		just_fruits_assign_millet = yes
+		just_fruits_assign_olives = yes
+		just_fruits_assign_pineapple = yes
+		just_fruits_assign_rice = yes
+		just_fruits_assign_saffron = yes
+		just_fruits_assign_silk = yes
+		just_fruits_assign_stone = yes
+		just_fruits_assign_sugar = yes
+		just_fruits_assign_tamarind = yes
+		just_fruits_assign_wheat = yes
+		just_fruits_assign_wild_game = yes
+		just_fruits_assign_wool = yes
+		just_fruits_replace_nile_delta_fruit_modifiers = yes
+	}
+}
