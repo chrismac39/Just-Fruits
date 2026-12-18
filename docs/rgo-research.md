@@ -58,15 +58,9 @@ assignments.
 
 Install the project's development dependencies with `npm install`. Configure
 the installed EU5 game directory and local Just Goods source directory in the
-ignored `.local/rgo-research.json` file:
-
-```json
-{
-  "gamePath": "C:\\path\\to\\Europa Universalis V\\game",
-  "justGoodsGoodsDirectory": "C:\\path\\to\\Just Goods\\game\\in_game\\common\\goods",
-  "historicalRgosGlobalLocationTemplates": "C:\\path\\to\\Historical RGOs - Global\\in_game\\map_data\\location_templates.txt"
-}
-```
+ignored `.local/rgo-research.json` file. Start from the tracked
+[`rgo-research.local.example.json`](../config/rgo-research.local.example.json)
+template and replace its placeholder paths.
 
 The game path must be the `game` directory containing `in_game`; the Just Goods
 path must contain its raw-material definition `.txt` files. The Global map

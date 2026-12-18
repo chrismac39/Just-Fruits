@@ -1,12 +1,11 @@
-# Just Fruits
+# RGO Expansion - Fruits
 
-Just Fruits is the project repository for the EU5 **RGO - Synthesis** mod.
-It contains synthesis-specific artwork, design notes, and Workshop draft
-materials. Phase 1 is implemented as a standalone RGO-placement overlay: it
-defines the approved fruit and orchard goods and applies 759 reviewed location
-assignments at game start. Phase 2's buildings, production methods, wineries,
-and economic balancing remain proposals and are not required for this
-playtest build.
+This is the source repository for the EU5 mod **RGO Expansion - Fruits**.
+It contains synthesis-specific artwork, design notes, and Workshop materials.
+Phase 1 is implemented as a standalone RGO-placement overlay: it defines the
+approved fruit and orchard goods and applies 759 reviewed location assignments
+at game start. Phase 2's buildings, production methods, wineries, and economic
+balancing remain proposals and are not required for this playtest build.
 
 The design is expanding beyond RGO geography toward agricultural development,
 secondary crop cultivation, and deliberate specialization over the campaign.
@@ -35,6 +34,15 @@ supported locale currently uses the English strings with its matching
 `l_<locale>:` header. The build discovers locales from vanilla goods
 localizations, validates the source files, and packages them into `dist`.
 
+The repository tracks the mod sources and release collateral needed to
+assemble the Workshop package: metadata, goods and RGO decisions, localization,
+all game-ready DDS assets and their editable artwork, the Workshop page,
+thumbnail, and change notes. `dist/` is generated and intentionally ignored.
+A clean checkout still requires an installed EU5 copy and the installed
+Historical RGOs - Global and Just Goods sources; upstream source files are not
+bundled. Copy `config/rgo-research.local.example.json` to the ignored
+`.local/rgo-research.json` and set the local paths before building.
+
 Build and validate the final assembled mod with:
 
 ```sh
@@ -47,8 +55,9 @@ The build requires the installed-source paths in the ignored
 Copy that folder to the EU5 local mod directory, enable it after Historical
 RGOs - Global and Just Goods (including Just Goods' dependencies), and start a
 fresh campaign. The ten locations handed off to Just Tubers remain unchanged
-in a Just-Fruits-only playset. If Just Tubers is also active, load Just Fruits
-after it so the approved coconut assignment at Maiana Atoll wins. See the
+in a playset with only RGO Expansion - Fruits. If Just Tubers is also active,
+load RGO Expansion - Fruits after it so the approved coconut assignment at
+Maiana Atoll wins. See the
 [Phase 1 release decisions](decisions/phase-one-release.md).
 
 The repository also includes a two-stage RGO research workflow for the
