@@ -8,6 +8,9 @@ import {
   parseGoodsConfig,
   renderAgeDemand,
   renderGoods,
+  renderLegacyFruitDemandPatch,
+  renderModifierIcons,
+  renderModifierTypeDefinitions,
   renderPopDemand,
 } from "../scripts/build-mod.js";
 
@@ -168,6 +171,7 @@ test("fruits use approved per-good prices with Cheese's other baseline values", 
     9,
   );
   assert.equal([...rendered.matchAll(/demand_multiply = \{/g)].length, 0);
+  assert.match(rendered, /INJECT:fruit = \{\n\tdemand_add = \{\n\t\tall = 0/);
   assert.ok(rendered.includes("category = raw_material"));
   assert.ok(rendered.includes("method = farming"));
   assert.ok(rendered.includes("food = 4"));
@@ -186,7 +190,31 @@ test("fruits use approved per-good prices with Cheese's other baseline values", 
   for (const good of goods) {
     assert.ok(popDemand.includes(`\t${good.id} = 1`));
   }
+  assert.match(popDemand, /^INJECT:pop_demand = \{\n\tfruit = 0\n\}/);
   assert.ok(rendered.includes("climate_demand_modifier = {"));
+});
+
+test("custom goods register their dynamic modifier definitions and icons", async () => {
+  const goods = await loadGoods();
+  const modifierTypes = renderModifierTypeDefinitions(goods);
+  const modifierIcons = renderModifierIcons(goods);
+  assert.equal([...modifierTypes.matchAll(/^[a-z0-9_]+=\{/gm)].length, 150);
+  assert.equal([...modifierIcons.matchAll(/^[a-z0-9_]+ = \{/gm)].length, 150);
+  assert.match(
+    modifierTypes,
+    /global_banana_pop_demand=\{\n\tpercent=yes\n\tgame_data=\{\n\t\tcategory=country/,
+  );
+  assert.match(
+    modifierIcons,
+    /global_banana_pop_demand = \{\n\tpositive = "gfx\/interface\/icons\/modifier_types\/global_banana_pop_demand\.dds"/,
+  );
+});
+
+test("legacy vanilla fruit demand is zeroed without removing the good", () => {
+  assert.equal(
+    renderLegacyFruitDemandPatch(),
+    "INJECT:fruit = {\n\tdemand_add = {\n\t\tall = 0\n\t}\n}\n",
+  );
 });
 
 test("Cheese baseline parser reads the installed-style fields and special demand", () => {

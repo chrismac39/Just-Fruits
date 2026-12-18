@@ -55,7 +55,7 @@ IDs or RGO assignments.
 | `pineapple` | Pineapple |
 | `tamarind` | Tamarind |
 
-Tracked source files under `in_game/localization/` provide the English strings
+Tracked source files under `main_menu/localization/` provide the English strings
 for every supported locale under its matching `l_<locale>:` header. The build
 discovers locale IDs from the installed vanilla
 `main_menu/localization/<locale>/goods_l_<locale>.yml` files and verifies that
@@ -83,12 +83,18 @@ category, and per-good colors:
   laborers 0.0015, burghers 0.025, clergy 0.045, and nobles 0.045.
 - Wealth-impact threshold `all = 0.75` applies to goods with a base price of
   3 or higher. Goods priced below 3 have no `wealth_impact_threshold` block.
-- Each fruit is added to the special `pop_demand` list with weight 1.
+- Each new fruit is added to the special `pop_demand` list with weight 1.
+- Vanilla `fruit` is retained for existing vanilla references, but its direct
+  population demand and special `pop_demand` weight are set to zero.
 
 The vanilla fruit climate-demand modifiers remain. All 15 goods also require
 market availability before generating pop demand. The Cheese category
 (`produced`) is intentionally not copied because these goods must remain
 RGO-eligible raw materials.
+
+Just Fruits also defines the goods' standard modifier types and icons, following
+the installed Just Goods definitions. This registers dynamic demand modifiers
+used by the age-specific demand curves.
 
 Origin tags use four historical-origin groups: `american_origin_goods`,
 `african_origin_goods`, `asian_origin_goods`, and `eurasian_origin_goods`.

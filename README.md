@@ -29,7 +29,7 @@ The Workshop description and thumbnail are under `workshop/`. See
 [the design notes](docs/RGO-Synthesis-Design.md) and
 [asset workflow](docs/assets.md) before changing these materials.
 
-Localization source files are tracked under `in_game/localization/`. Each
+Localization source files are tracked under `main_menu/localization/`. Each
 supported locale currently uses the English strings with its matching
 `l_<locale>:` header. The build discovers locales from vanilla goods
 localizations, validates the source files, and packages them into `dist`.

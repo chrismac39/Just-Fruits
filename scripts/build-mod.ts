@@ -809,11 +809,21 @@ export function renderGoods(
   vanillaFruitBlock: string,
   baseline: CheeseBaseline,
 ): string {
-  return `${goods
+  const fruitGoods = goods
     .map((good) =>
       transformVanillaFruitBlock(vanillaFruitBlock, good, baseline),
     )
-    .join("\n\n")}\n`;
+    .join("\n\n");
+  return `${fruitGoods}\n\n${renderLegacyFruitDemandPatch()}`;
+}
+
+export function renderLegacyFruitDemandPatch(): string {
+  return `INJECT:fruit = {
+\tdemand_add = {
+\t\tall = 0
+\t}
+}
+`;
 }
 
 export function renderPopDemand(
@@ -823,7 +833,14 @@ export function renderPopDemand(
   const demandLines = goods
     .map((good) => `\t${good.id} = ${baseline.popDemandWeight}`)
     .join("\n");
-  return `TRY_INJECT:pop_demand = {\n${demandLines}\n}\n`;
+  return `INJECT:pop_demand = {
+\tfruit = 0
+}
+
+TRY_INJECT:pop_demand = {
+${demandLines}
+}
+`;
 }
 
 export function renderAgeDemand(goods: PhaseOneGood[]): string {
@@ -848,6 +865,130 @@ function renderColors(goods: PhaseOneGood[]): string {
         `\tgoods_${good.id} = rgb { ${good.rgb.join(" ")} }`,
     )
     .join("\n")}\n}\n`;
+}
+
+interface ModifierTypeSpec {
+  id: string;
+  valueType: "boolean" | "percent";
+  category: "country" | "location";
+  icon: string;
+  name: string;
+  description: string;
+}
+
+function modifierTypeSpecs(goods: PhaseOneGood[]): ModifierTypeSpec[] {
+  return goods.flatMap((good): ModifierTypeSpec[] => {
+    const id = good.id;
+    const goodName = `[ShowGoodsName('${id}')]`;
+    const goodPlaceholder = `$${id}$`;
+    return [
+      {
+        id: `can_extract_${id}`,
+        valueType: "boolean",
+        category: "country",
+        icon: `${id}_positive.dds`,
+        name: `Can Extract ${goodPlaceholder}`,
+        description: `This allows the extraction of ${goodName} by allowing an [rgo|e] in a [location|e].`,
+      },
+      {
+        id: `ban_exports_of_${id}`,
+        valueType: "boolean",
+        category: "country",
+        icon: `${id}_negative.dds`,
+        name: `Ban Exports of ${goodPlaceholder}`,
+        description: `This blocks the [export|e] of ${goodName} from all [markets|e] that a [country|e] owns.`,
+      },
+      {
+        id: `ban_imports_of_${id}`,
+        valueType: "boolean",
+        category: "country",
+        icon: `${id}_negative.dds`,
+        name: `Ban Imports of ${goodPlaceholder}`,
+        description: `This blocks the [import|e] of ${goodName} to all [markets|e] that a [country|e] owns.`,
+      },
+      {
+        id: `local_${id}_output_modifier`,
+        valueType: "percent",
+        category: "location",
+        icon: `${id}_positive.dds`,
+        name: `Local ${goodPlaceholder} Output`,
+        description: `This modifies the [output|e] of ${goodName} in this [location|e].`,
+      },
+      {
+        id: `global_${id}_output_modifier`,
+        valueType: "percent",
+        category: "country",
+        icon: `${id}_positive.dds`,
+        name: `${goodPlaceholder} Output`,
+        description: `This modifies the [output|e] of ${goodName} in the entire [country|e].`,
+      },
+      {
+        id: `global_${id}_pop_demand`,
+        valueType: "percent",
+        category: "country",
+        icon: `global_${id}_pop_demand.dds`,
+        name: `National ${goodPlaceholder} Demand`,
+        description: `This modifies the [pop_needs|e] of the ${goodName} [raw_material|e].`,
+      },
+      {
+        id: `${id}_impacts_inflation`,
+        valueType: "percent",
+        category: "country",
+        icon: `${id}_impacts_inflation.dds`,
+        name: `${goodPlaceholder} Impacts Inflation`,
+        description: `This determines how the production of ${goodName} impacts [inflation|e] in the [country|e].`,
+      },
+      {
+        id: `${id}_used_for_minting`,
+        valueType: "boolean",
+        category: "country",
+        icon: `${id}_impacts_inflation.dds`,
+        name: `${goodPlaceholder} Used for Minting`,
+        description: `This determines if ${goodName} is used for coins in the [country|e].`,
+      },
+      {
+        id: `local_${id}_establishment_speed`,
+        valueType: "percent",
+        category: "location",
+        icon: `${id}_positive.dds`,
+        name: `Local ${goodPlaceholder} Establishment Speed`,
+        description: `How quickly newly constructed [buildings|e] producing ${goodName} in this [location|e] reach their full [production_efficiency|e].`,
+      },
+      {
+        id: `global_${id}_establishment_speed`,
+        valueType: "percent",
+        category: "country",
+        icon: `${id}_positive.dds`,
+        name: `${goodPlaceholder} Establishment Speed`,
+        description: `How quickly newly constructed [buildings|e] producing ${goodName} in the entire [country|e] reach their full [production_efficiency|e].`,
+      },
+    ];
+  });
+}
+
+export function renderModifierTypeDefinitions(goods: PhaseOneGood[]): string {
+  return `${modifierTypeSpecs(goods)
+    .map(
+      (spec) =>
+        `${spec.id}={\n\t${spec.valueType}=yes\n\tgame_data={\n\t\tcategory=${spec.category}\n\t}\n}`,
+    )
+    .join("\n\n")}\n`;
+}
+
+export function renderModifierIcons(goods: PhaseOneGood[]): string {
+  return `${modifierTypeSpecs(goods)
+    .map(
+      (spec) =>
+        `${spec.id} = {\n\tpositive = "gfx/interface/icons/modifier_types/${spec.icon}"\n}`,
+    )
+    .join("\n")}\n`;
+}
+
+function renderModifierLocalizationEntries(goods: PhaseOneGood[]): string[] {
+  return modifierTypeSpecs(goods).flatMap((spec) => [
+    ` MODIFIER_TYPE_NAME_${spec.id}: "${spec.name}"`,
+    ` MODIFIER_TYPE_DESC_${spec.id}: "${spec.description}"`,
+  ]);
 }
 
 function renderScriptedEffects(
@@ -906,6 +1047,14 @@ function generatedTextFiles(input: BuildInput): Map<string, string> {
       renderPopDemand(input.goods, input.cheeseBaseline),
     ],
     [
+      "main_menu/common/modifier_type_definitions/just_fruits_modifier_types.txt",
+      renderModifierTypeDefinitions(input.goods),
+    ],
+    [
+      "main_menu/common/modifier_icons/just_fruits_modifier_icons.txt",
+      renderModifierIcons(input.goods),
+    ],
+    [
       "in_game/common/age/just_fruits_goods_demand.txt",
       renderAgeDemand(input.goods),
     ],
@@ -935,7 +1084,7 @@ async function loadLocalizationFiles(
 
   for (const language of languages) {
     const relativePath =
-      `in_game/localization/${language}/just_fruits_l_${language}.yml`;
+      `main_menu/localization/${language}/just_fruits_l_${language}.yml`;
     const contents = await readFile(
       path.join(rootDirectory, ...relativePath.split("/")),
       "utf8",
@@ -963,7 +1112,12 @@ async function loadLocalizationFiles(
       throw new Error(`${relativePath} contains duplicate localization keys`);
     }
     assertSameIds(expectedIds, ids, `Localization entries in ${relativePath}`);
-    localizationFiles.set(relativePath, normalized);
+    const packagedLocalization = [
+      normalized.slice(0, -1),
+      ...renderModifierLocalizationEntries(goods),
+      "",
+    ].join("\n");
+    localizationFiles.set(relativePath, packagedLocalization);
     localizationBodies.set(language, body);
   }
 
@@ -980,11 +1134,11 @@ async function loadLocalizationFiles(
   }
 
   const sourceFiles = await listFiles(
-    path.join(rootDirectory, "in_game", "localization"),
+    path.join(rootDirectory, "main_menu", "localization"),
   );
   assertSameIds(
     [...localizationFiles.keys()].map((file) =>
-      file.slice("in_game/localization/".length),
+      file.slice("main_menu/localization/".length),
     ),
     sourceFiles.map((file) => file.split(path.sep).join("/")),
     "Tracked localization files",
