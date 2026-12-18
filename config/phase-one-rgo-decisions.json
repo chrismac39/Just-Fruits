@@ -2,7 +2,7 @@
   "version": 2,
   "sourceInventory": "decisions/fruit-location-review-1.4.10.md",
   "approvedProposalCount": 760,
-  "assignmentCount": 953,
+  "assignmentCount": 961,
   "tuberHandoffs": [
     {
       "locationId": "biobio",
@@ -100,6 +100,46 @@
       "locationId": "qalyub",
       "good": "citrus_orchard",
       "reason": "User-requested citrus addition; supersedes Just Goods 1.1.0's game-start limestone assignment."
+    },
+    {
+      "locationId": "taif",
+      "good": "mediterranean_orchard",
+      "reason": "User-requested Xeric assignment; replaces vanilla wheat."
+    },
+    {
+      "locationId": "sabu",
+      "good": "banana",
+      "reason": "User-requested Banana assignment; replaces vanilla fish."
+    },
+    {
+      "locationId": "sabt_bani_bishr",
+      "good": "citrus_orchard",
+      "reason": "User-requested Citrus assignment for Sabt Bani Bishr; replaces vanilla stone."
+    },
+    {
+      "locationId": "jalalabad",
+      "good": "citrus_orchard",
+      "reason": "User-requested Citrus assignment; replaces vanilla wheat."
+    },
+    {
+      "locationId": "asadabad_kunar",
+      "good": "citrus_orchard",
+      "reason": "User-requested Citrus assignment; replaces vanilla livestock."
+    },
+    {
+      "locationId": "khost",
+      "good": "citrus_orchard",
+      "reason": "User-requested Citrus assignment; replaces vanilla livestock."
+    },
+    {
+      "locationId": "arua",
+      "good": "pineapple",
+      "reason": "User-requested Pineapple assignment; replaces vanilla lumber."
+    },
+    {
+      "locationId": "guayaquil",
+      "good": "pineapple",
+      "reason": "User-requested Pineapple assignment; replaces vanilla clay."
     }
   ],
   "reviewedOverrides": [
@@ -120,6 +160,66 @@
       "expectedProposal": "citrus_orchard",
       "good": "livestock",
       "reason": "User-requested Livestock assignment for the Egypt location in Lower Egypt."
+    },
+    {
+      "locationId": "habiyah",
+      "expectedProposal": "citrus_orchard",
+      "good": "datepalm",
+      "reason": "User-requested Date Palm assignment for Habiyah in Dawasir."
+    },
+    {
+      "locationId": "al_hawra",
+      "expectedProposal": "mango",
+      "good": "datepalm",
+      "reason": "User-requested Date Palm assignment for Al-Hawra."
+    },
+    {
+      "locationId": "al_ula",
+      "expectedProposal": "citrus_orchard",
+      "good": "mediterranean_orchard",
+      "reason": "User-requested Xeric assignment for Al-Ula."
+    },
+    {
+      "locationId": "al_mundassah",
+      "expectedProposal": "citrus_orchard",
+      "good": "wheat",
+      "reason": "User-requested Wheat assignment for Al-Mundassah."
+    },
+    {
+      "locationId": "kerman",
+      "expectedProposal": "citrus_orchard",
+      "good": "saffron",
+      "reason": "User-requested Saffron assignment for Kerman."
+    },
+    {
+      "locationId": "zadian",
+      "expectedProposal": "citrus_orchard",
+      "good": "mediterranean_orchard",
+      "reason": "User-requested Xeric assignment for Zadian."
+    },
+    {
+      "locationId": "gaiman",
+      "expectedProposal": "pineapple",
+      "good": "maize",
+      "reason": "User-requested Maize assignment for Gaiman in La Plata."
+    },
+    {
+      "locationId": "ariste",
+      "expectedProposal": "america_tropical_orchard",
+      "good": "pineapple",
+      "reason": "User-requested Pineapple assignment for Ariste."
+    },
+    {
+      "locationId": "coctu",
+      "expectedProposal": "coconut",
+      "good": "america_tropical_orchard",
+      "reason": "User-requested Neotropic assignment for Coctu."
+    },
+    {
+      "locationId": "iscuande",
+      "expectedProposal": "coconut",
+      "good": "pineapple",
+      "reason": "User-requested Pineapple assignment for Iscuande."
     }
   ],
   "wineToGrapes": {

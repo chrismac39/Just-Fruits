@@ -3,8 +3,8 @@
 This is the source repository for the EU5 mod **RGO Expansion - Fruits**.
 It contains synthesis-specific artwork, design notes, and Workshop materials.
 Phase 1 is implemented as a standalone RGO-placement overlay: it defines the
-approved fruit and orchard goods and applies 953 location assignments at game
-start: 759 reviewed assignments, 10 additional location overrides, and 184
+approved fruit and orchard goods and applies 961 location assignments at game
+start: 759 reviewed assignments, 18 additional location overrides, and 184
 effective Wine-to-Grapes conversions. Three reviewed proposals are explicitly
 superseded by user-directed assignments. Phase 2's buildings, production
 methods, wineries, and economic balancing remain proposals and are not

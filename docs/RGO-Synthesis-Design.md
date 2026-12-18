@@ -32,8 +32,8 @@ validated Phase 1 raw goods and starting RGO placement.
 
 The former Concordia `rgo-synthesis` profile targeted EU5 1.4.5 and reused
 RGO Harmony's compatibility payload unchanged. This standalone repository
-now defines 15 custom raw goods and 953 game-start RGO assignments (759
-reviewed assignments, 10 additional location overrides, and 184 effective
+now defines 15 custom raw goods and 961 game-start RGO assignments (759
+reviewed assignments, 18 additional location overrides, and 184 effective
 Wine-to-Grapes conversions); it does not import that compatibility payload.
 Buildings, production methods, consolidation rules, and production changes
 remain out of scope. Just Fruits is intended to replace Fruits Expanded

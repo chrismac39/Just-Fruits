@@ -9,8 +9,8 @@ production methods, wineries, and economic balancing remain out of scope.
 The reviewed source of assignments is the [refreshed EU5 1.4.10 inventory](./fruit-location-review-1.4.10.md),
 built from EU5 1.4.10, Historical RGOs - Global 1.4, and Just Goods 1.1.0.
 The inventory has 769 effective vanilla-fruit locations and 760 populated
-proposals. The approved Just Fruits overlay contains 953 assignments: 759
-reviewed assignments, 10 additional location overrides, and 184 effective
+proposals. The approved Just Fruits overlay contains 961 assignments: 759
+reviewed assignments, 18 additional location overrides, and 184 effective
 Wine-to-Grapes conversions:
 
 - The nine rows without a fruit proposal are handed to Just Tubers.
@@ -18,31 +18,43 @@ Wine-to-Grapes conversions:
 - All other populated proposals are implemented by Just Fruits.
 - Maiana Atoll is coconut in Just Fruits, superseding Just Tubers' taro
   proposal when both mods are active.
-- Ten locations outside the effective vanilla-fruit inventory are assigned
-  to `citrus_orchard`, replacing their effective input resources from the
-  installed vanilla, Historical RGOs - Global, and Just Goods source stack:
+- Eighteen locations outside the effective vanilla-fruit inventory receive
+  explicit user-selected RGOs, replacing their effective input resources from
+  the installed vanilla, Historical RGOs - Global, and Just Goods source
+  stack:
 
-  | Location | EU5 ID | Effective input RGO |
-  |---|---|---|
-  | Cefalu | `cefalu` | `lumber` |
-  | Cosenza | `cosenza` | `lumber` |
-  | Scalea | `scalea` | `lumber` |
-  | Reggiocal | `reggiocal` | `cotton` |
-  | Syracuse | `syracuse` | `sugar` |
-  | Salerno | `salerno` | `medicaments` |
-  | Savona | `savona` | `olives` |
-  | Vintimiglia | `ventimiglia` | `olives` |
-  | Nabeul | `nabeul` | `cotton` |
-  | Qalyub | `qalyub` | `limestone` |
+  | Location | EU5 ID | Assigned RGO | Effective input RGO |
+  |---|---|---|---|
+  | Cefalu | `cefalu` | Citrus Orchard | `lumber` |
+  | Cosenza | `cosenza` | Citrus Orchard | `lumber` |
+  | Scalea | `scalea` | Citrus Orchard | `lumber` |
+  | Reggiocal | `reggiocal` | Citrus Orchard | `cotton` |
+  | Syracuse | `syracuse` | Citrus Orchard | `sugar` |
+  | Salerno | `salerno` | Citrus Orchard | `medicaments` |
+  | Savona | `savona` | Citrus Orchard | `olives` |
+  | Vintimiglia | `ventimiglia` | Citrus Orchard | `olives` |
+  | Nabeul | `nabeul` | Citrus Orchard | `cotton` |
+  | Qalyub | `qalyub` | Citrus Orchard | `limestone` |
+  | Taif | `taif` | Xeric (`mediterranean_orchard`) | `wheat` |
+  | Sabu | `sabu` | Banana | `fish` |
+  | Sabt Bani Bishr | `sabt_bani_bishr` | Citrus Orchard | `stone` |
+  | Jalalabad | `jalalabad` | Citrus Orchard | `wheat` |
+  | Asadabad Kunar | `asadabad_kunar` | Citrus Orchard | `livestock` |
+  | Khost | `khost` | Citrus Orchard | `livestock` |
+  | Arua | `arua` | Pineapple | `lumber` |
+  | Guayaquil | `guayaquil` | Pineapple | `clay` |
 
-  Just Goods 1.1.0 has no startup setter for the eight earlier locations or
-  Nabeul. Qalyub's effective input is `limestone` from a Just Goods startup
+  Just Goods 1.1.0 has no startup setter for the 17 locations other than
+  Qalyub. Qalyub's effective input is `limestone` from a Just Goods startup
   setter; the Global map template's `beeswax` assignment is superseded.
-
-- Three proposals inside the generated fruit inventory are replaced by
+- Thirteen proposals inside the generated fruit inventory are replaced by
   explicit user decisions in the maintained configuration: Corfu changes
-  from Grapes to Citrus, Kharibta changes from Date Palm to Citrus, and El
-  Alamein changes from Citrus to vanilla `livestock`. The Livestock request
+  from Grapes to Citrus, Kharibta from Date Palm to Citrus, El Alamein from
+  Citrus to vanilla `livestock`, Habiyah and Al-Hawra to Date Palm, Al-Ula
+  and Zadian to Xeric (`mediterranean_orchard`), Al-Mundassah to vanilla
+  `wheat`, Kerman to vanilla `saffron`, Gaiman from Pineapple to vanilla
+  `maize`, Ariste from Neotropic to Pineapple, Coctu from Coconut to
+  Neotropic, and Iscuande from Coconut to Pineapple. The Livestock request
   refers to El Alamein in Lower Egypt; Al-Bayda in Cyrenaica remains Citrus.
 - The Global map template contains 191 Wine assignments. Just Goods 1.1.0
   changes seven of those at game start, so the overlay converts the remaining
@@ -169,10 +181,10 @@ playtest assumptions, not a balance decision.
 Build the standalone package with `npm run build:mod`; the validated output is
 written to `dist/just_fruits`. Copy that folder into the EU5 local mod directory
 and enable it after Historical RGOs - Global and Just Goods (including Just
-Goods' dependencies). Its start callback applies 953 assignments: 759
-reviewed locations, 10 additional Citrus locations, and 184 Wine-to-Grapes
-conversions. It also replaces the three Nile Delta Fruit modifiers with
-Citrus and Xeric bonuses. Start a fresh campaign to exercise the callback;
+Goods' dependencies). Its start callback applies 961 assignments: 759
+reviewed locations, 18 additional map-review locations, and 184
+Wine-to-Grapes conversions. It also replaces the three Nile Delta Fruit
+modifiers with Citrus and Xeric bonuses. Start a fresh campaign to exercise the callback;
 existing saves will not receive the initial assignments.
 
 When Just Tubers is added to the same playset, load Just Fruits after it so the
