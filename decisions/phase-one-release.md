@@ -6,21 +6,63 @@ production methods, wineries, and economic balancing remain out of scope.
 
 ## Approved locations
 
-The source of assignments is the [refreshed EU5 1.4.10 inventory](./fruit-location-review-1.4.10.md),
+The reviewed source of assignments is the [refreshed EU5 1.4.10 inventory](./fruit-location-review-1.4.10.md),
 built from EU5 1.4.10, Historical RGOs - Global 1.4, and Just Goods 1.1.0.
 The inventory has 769 effective vanilla-fruit locations and 760 populated
-proposals. The approved Just Fruits overlay contains 759 assignments:
+proposals. The approved Just Fruits overlay contains 953 assignments: 759
+reviewed assignments, 10 additional location overrides, and 184 effective
+Wine-to-Grapes conversions:
 
 - The nine rows without a fruit proposal are handed to Just Tubers.
 - Fifinda's taro proposal is handed to Just Tubers.
 - All other populated proposals are implemented by Just Fruits.
 - Maiana Atoll is coconut in Just Fruits, superseding Just Tubers' taro
   proposal when both mods are active.
+- Ten locations outside the effective vanilla-fruit inventory are assigned
+  to `citrus_orchard`, replacing their effective input resources from the
+  installed vanilla, Historical RGOs - Global, and Just Goods source stack:
 
-The handoff list and overlay counts are recorded in
+  | Location | EU5 ID | Effective input RGO |
+  |---|---|---|
+  | Cefalu | `cefalu` | `lumber` |
+  | Cosenza | `cosenza` | `lumber` |
+  | Scalea | `scalea` | `lumber` |
+  | Reggiocal | `reggiocal` | `cotton` |
+  | Syracuse | `syracuse` | `sugar` |
+  | Salerno | `salerno` | `medicaments` |
+  | Savona | `savona` | `olives` |
+  | Vintimiglia | `ventimiglia` | `olives` |
+  | Nabeul | `nabeul` | `cotton` |
+  | Qalyub | `qalyub` | `limestone` |
+
+  Just Goods 1.1.0 has no startup setter for the eight earlier locations or
+  Nabeul. Qalyub's effective input is `limestone` from a Just Goods startup
+  setter; the Global map template's `beeswax` assignment is superseded.
+
+- Three proposals inside the generated fruit inventory are replaced by
+  explicit user decisions in the maintained configuration: Corfu changes
+  from Grapes to Citrus, Kharibta changes from Date Palm to Citrus, and El
+  Alamein changes from Citrus to vanilla `livestock`. The Livestock request
+  refers to El Alamein in Lower Egypt; Al-Bayda in Cyrenaica remains Citrus.
+- The Global map template contains 191 Wine assignments. Just Goods 1.1.0
+  changes seven of those at game start, so the overlay converts the remaining
+  184 effective Wine RGOs to Grapes and preserves those Just Goods
+  assignments: `arcos_de_la_frontera` to aromatics, `carinena` and `cortona`
+  to sulfur, `morella` to limestone, `mullheim` to antimony, `mykonos` to
+  obsidian, and `salacon` to aromatics. The build compares the configured
+  conversion locations against the installed Global map and Just Goods
+  startup setters.
+- The three Nile Delta locations carrying vanilla's `nile_delta_fruit_base`
+  modifier (Kharibta, Tarrana, and Ushmum-Tannah) have that modifier removed
+  at game start. Each receives a Just Fruits modifier granting +25% local
+  Citrus output and +25% local Xeric (`mediterranean_orchard`) output.
+
+The handoff list, map-review overrides, and overlay counts are recorded in
 [`phase-one-rgo-decisions.json`](../config/phase-one-rgo-decisions.json).
 Until Just Tubers implements its assignments, a Just-Fruits-only game leaves
-the ten handoff locations at their vanilla starting RGO.
+the ten handoff locations at their vanilla starting RGO. The recommended
+fruit-free playset includes Just Tubers; load Just Fruits after it so the
+approved coconut assignment at Maiana Atoll wins.
 
 ## Goods and playtest economics
 
@@ -85,7 +127,10 @@ category, and per-good colors:
   3 or higher. Goods priced below 3 have no `wealth_impact_threshold` block.
 - Each new fruit is added to the special `pop_demand` list with weight 1.
 - Vanilla `fruit` is retained for existing vanilla references, but its direct
-  population demand and special `pop_demand` weight are set to zero.
+  population demand and special `pop_demand` weight are set to zero. Four
+  vanilla event special demands (`eng_lancasters_findings`, `frost_fair`,
+  `the_experienced_english_housekeeper`, and `chk_demand_of_new_traders`) are
+  also patched to request zero `fruit`.
 
 The vanilla fruit climate-demand modifiers remain. All 15 goods also require
 market availability before generating pop demand. The Cheese category
@@ -124,9 +169,11 @@ playtest assumptions, not a balance decision.
 Build the standalone package with `npm run build:mod`; the validated output is
 written to `dist/just_fruits`. Copy that folder into the EU5 local mod directory
 and enable it after Historical RGOs - Global and Just Goods (including Just
-Goods' dependencies). Its start callback replaces only the 759 approved
-locations. Start a fresh campaign to exercise the callback; existing saves
-will not receive the initial assignments.
+Goods' dependencies). Its start callback applies 953 assignments: 759
+reviewed locations, 10 additional Citrus locations, and 184 Wine-to-Grapes
+conversions. It also replaces the three Nile Delta Fruit modifiers with
+Citrus and Xeric bonuses. Start a fresh campaign to exercise the callback;
+existing saves will not receive the initial assignments.
 
 When Just Tubers is added to the same playset, load Just Fruits after it so the
 approved coconut assignment at Maiana Atoll wins. No Workshop publishing is

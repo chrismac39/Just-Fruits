@@ -6,12 +6,19 @@ import { fileURLToPath } from "node:url";
 import {
   parseCheeseBaseline,
   parseGoodsConfig,
+  parseLocationRawMaterials,
+  parseLocationRgoSetters,
   renderAgeDemand,
   renderGoods,
   renderLegacyFruitDemandPatch,
+  renderLegacyFruitEventDemandPatch,
   renderModifierIcons,
   renderModifierTypeDefinitions,
+  renderNileDeltaModifierDefinition,
+  renderNileDeltaModifierEffects,
+  renderOnActions,
   renderPopDemand,
+  resolveEffectiveRgoLocations,
 } from "../scripts/build-mod.js";
 
 const rootDirectory = path.resolve(
@@ -214,6 +221,76 @@ test("legacy vanilla fruit demand is zeroed without removing the good", () => {
   assert.equal(
     renderLegacyFruitDemandPatch(),
     "INJECT:fruit = {\n\tdemand_add = {\n\t\tall = 0\n\t}\n}\n",
+  );
+});
+
+test("vanilla event special demands no longer request generic Fruit", () => {
+  const patch = renderLegacyFruitEventDemandPatch();
+  const demandIds = [
+    ...patch.matchAll(/^INJECT:([a-z0-9_]+) = \{$/gm),
+  ].map((match) => match[1]);
+
+  assert.deepEqual(demandIds, [
+    "eng_lancasters_findings",
+    "frost_fair",
+    "the_experienced_english_housekeeper",
+    "chk_demand_of_new_traders",
+  ]);
+  assert.equal([...patch.matchAll(/^\tfruit = 0$/gm)].length, 4);
+});
+
+test("effective Wine parsing includes multiline templates and Just Goods overrides", () => {
+  const mapRawMaterials = parseLocationRawMaterials(`macon = {
+\tclimate = oceanic
+\traw_material = wine
+}
+surviving = { raw_material = wine }
+`);
+  const startupOverrides = parseLocationRgoSetters(`location:macon = {
+\tchange_raw_material = goods:grapes
+}
+location:new_wine = {
+\tchange_raw_material = goods:wine
+}
+`);
+
+  assert.deepEqual(mapRawMaterials.get("macon"), "wine");
+  assert.deepEqual(
+    resolveEffectiveRgoLocations(mapRawMaterials, startupOverrides, "wine"),
+    ["new_wine", "surviving"],
+  );
+});
+
+test("Nile Delta startup modifiers replace Fruit with Citrus and Xeric bonuses", () => {
+  const definition = renderNileDeltaModifierDefinition();
+  const effects = renderNileDeltaModifierEffects();
+  const onActions = renderOnActions([
+    { locationId: "sample", good: "grapes" },
+  ]);
+  const locations = [
+    ...effects.matchAll(/^\tlocation:([a-z0-9_]+) = \{/gm),
+  ].map((match) => match[1]);
+
+  assert.deepEqual(locations, ["kharibta", "tarrana", "ushmum_tannah"]);
+  assert.match(definition, /category = location/);
+  assert.match(definition, /local_citrus_orchard_output_modifier = 0\.25/);
+  assert.match(
+    definition,
+    /local_mediterranean_orchard_output_modifier = 0\.25/,
+  );
+  assert.equal(
+    [...effects.matchAll(/remove_location_modifier = nile_delta_fruit_base/g)]
+      .length,
+    3,
+  );
+  assert.equal(
+    [...effects.matchAll(/add_location_modifier = just_fruits_nile_delta_orchard_bonus/g)]
+      .length,
+    3,
+  );
+  assert.match(
+    onActions,
+    /just_fruits_replace_nile_delta_fruit_modifiers = yes/,
   );
 });
 

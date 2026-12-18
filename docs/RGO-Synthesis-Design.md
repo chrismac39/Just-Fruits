@@ -32,11 +32,12 @@ validated Phase 1 raw goods and starting RGO placement.
 
 The former Concordia `rgo-synthesis` profile targeted EU5 1.4.5 and reused
 RGO Harmony's compatibility payload unchanged. This standalone repository
-now defines 15 custom raw goods and 759 reviewed game-start RGO assignments;
-it does not import that compatibility payload. Buildings, production methods,
-consolidation rules, and production changes remain out of scope. Just Fruits
-is intended to replace Fruits Expanded integration in the playset; Fruits
-Expanded is not a dependency.
+now defines 15 custom raw goods and 953 game-start RGO assignments (759
+reviewed assignments, 10 additional location overrides, and 184 effective
+Wine-to-Grapes conversions); it does not import that compatibility payload.
+Buildings, production methods, consolidation rules, and production changes
+remain out of scope. Just Fruits is intended to replace Fruits Expanded
+integration in the playset; Fruits Expanded is not a dependency.
 
 ## Objective and design rationale
 
@@ -360,10 +361,14 @@ adds grapes as a separate agricultural good. Just Fruits will use:
 
 `Grape RGO → Winery Building → Wine Good`
 
-All vanilla `wine` RGO assignments will be replaced with `grapes`. Wine will
-remain a distinct good, but it will be produced through a new winery building
-and production chain rather than extracted directly from locations. Wineries
-will consume grapes and employ workers to manufacture wine.
+The installed Historical RGOs - Global 1.4 map has 191 Wine assignments.
+Just Goods 1.1.0 replaces seven of those at game start with other goods; Just
+Fruits converts the remaining 184 effective Wine RGOs to `grapes`, preserving
+those explicit Just Goods assignments. The build verifies the conversion
+list against the installed Global map and Just Goods startup RGO setters.
+Wine remains a distinct good, but it will be produced through a new winery
+building and production chain rather than extracted directly from locations.
+Wineries will consume grapes and employ workers to manufacture wine.
 
 This production-chain direction is decided for Phase 2. It is not part of the
 simple Phase 1 RGO-placement release. The winery's exact construction

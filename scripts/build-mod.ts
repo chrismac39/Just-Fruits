@@ -59,6 +59,22 @@ interface PhaseOneDecisions {
   approvedProposalCount: number;
   assignmentCount: number;
   tuberHandoffs: Array<{ locationId: string; good: string }>;
+  reviewedOverrides: Array<{
+    locationId: string;
+    expectedProposal: string;
+    good: string;
+    reason: string;
+  }>;
+  locationOverrides: Array<{
+    locationId: string;
+    good: string;
+    reason: string;
+  }>;
+  wineToGrapes: {
+    sourceGood: string;
+    targetGood: string;
+    locations: string[];
+  };
   maianaAtoll: {
     locationId: string;
     justFruitsGood: string;
@@ -179,6 +195,172 @@ function parseTopLevelIds(contents: string): Set<string> {
     ids.add(match[1]);
   }
   return ids;
+}
+
+function extractBalancedBlock(contents: string, openBraceIndex: number): string {
+  let depth = 0;
+  let inComment = false;
+  let inString = false;
+  let escaped = false;
+  for (let index = openBraceIndex; index < contents.length; index += 1) {
+    const character = contents[index];
+    if (inComment) {
+      if (character === "\n") {
+        inComment = false;
+      }
+      continue;
+    }
+    if (inString) {
+      if (escaped) {
+        escaped = false;
+      } else if (character === "\\") {
+        escaped = true;
+      } else if (character === "\"") {
+        inString = false;
+      }
+      continue;
+    }
+    if (character === "#") {
+      inComment = true;
+    } else if (character === "\"") {
+      inString = true;
+    } else if (character === "{") {
+      depth += 1;
+    } else if (character === "}") {
+      depth -= 1;
+      if (depth === 0) {
+        return contents.slice(openBraceIndex + 1, index);
+      }
+    }
+  }
+  throw new Error("Unterminated game-data block");
+}
+
+export function parseLocationRawMaterials(
+  contents: string,
+): Map<string, string> {
+  const normalized = contents.replace(/^\uFEFF/, "");
+  const rawMaterials = new Map<string, string>();
+  for (const match of normalized.matchAll(/^([A-Za-z0-9_]+)\s*=\s*\{/gm)) {
+    const matchIndex = match.index;
+    if (matchIndex === undefined) {
+      throw new Error("Could not locate a top-level map entry");
+    }
+    const openBraceIndex = matchIndex + match[0].lastIndexOf("{");
+    const block = extractBalancedBlock(normalized, openBraceIndex).replace(
+      /#[^\r\n]*/g,
+      "",
+    );
+    const rawMaterial = /\braw_material\s*=\s*([A-Za-z0-9_]+)/i.exec(block);
+    if (!rawMaterial) {
+      continue;
+    }
+    const locationId = match[1].toLowerCase();
+    if (rawMaterials.has(locationId)) {
+      throw new Error(`Duplicate map template for ${locationId}`);
+    }
+    rawMaterials.set(locationId, rawMaterial[1].toLowerCase());
+  }
+  return rawMaterials;
+}
+
+export function parseLocationRgoSetters(contents: string): Map<string, string> {
+  const normalized = contents.replace(/^\uFEFF/, "").replace(/#[^\r\n]*/g, "");
+  const setters = new Map<string, string>();
+  for (const match of normalized.matchAll(
+    /\blocation:([A-Za-z0-9_]+)\s*=\s*\{/g,
+  )) {
+    const matchIndex = match.index;
+    if (matchIndex === undefined) {
+      throw new Error("Could not locate a scripted location scope");
+    }
+    const openBraceIndex = matchIndex + match[0].lastIndexOf("{");
+    const block = extractBalancedBlock(normalized, openBraceIndex);
+    const locationId = match[1].toLowerCase();
+    for (const change of block.matchAll(
+      /\bchange_raw_material\s*=\s*goods:([A-Za-z0-9_]+)/gi,
+    )) {
+      const good = change[1].toLowerCase();
+      const previousGood = setters.get(locationId);
+      if (previousGood !== undefined && previousGood !== good) {
+        throw new Error(
+          `Conflicting Just Goods startup RGO setters for ${locationId}: ${previousGood} and ${good}`,
+        );
+      }
+      setters.set(locationId, good);
+    }
+  }
+  return setters;
+}
+
+async function readJustGoodsStartupRgoAssignments(
+  justGoodsCommonDirectory: string,
+): Promise<Map<string, string>> {
+  const assignments = new Map<string, string>();
+  const sourceFiles: string[] = [];
+  const scriptedEffectsDirectory = path.join(
+    justGoodsCommonDirectory,
+    "scripted_effects",
+  );
+  const scriptedEffectEntries = await readdir(scriptedEffectsDirectory, {
+    withFileTypes: true,
+  });
+  sourceFiles.push(
+    ...scriptedEffectEntries
+      .filter(
+        (entry) =>
+          entry.isFile() && /_rgo_effects\.txt$/i.test(entry.name),
+      )
+      .map((entry) => path.join(scriptedEffectsDirectory, entry.name)),
+  );
+  const onActionDirectory = path.join(justGoodsCommonDirectory, "on_action");
+  const onActionEntries = await readdir(onActionDirectory, {
+    withFileTypes: true,
+  });
+  for (const entry of onActionEntries.filter(
+    (candidate) =>
+      candidate.isFile() && path.extname(candidate.name) === ".txt",
+  )) {
+    const filePath = path.join(onActionDirectory, entry.name);
+    const contents = await readFile(filePath, "utf8");
+    if (
+      /\bon_game_start\s*=/i.test(contents) &&
+      /\bchange_raw_material\s*=/i.test(contents)
+    ) {
+      sourceFiles.push(filePath);
+    }
+  }
+  if (sourceFiles.length === 0) {
+    throw new Error("Installed Just Goods source has no startup RGO setters");
+  }
+  for (const filePath of sourceFiles) {
+    const contents = await readFile(filePath, "utf8");
+    for (const [locationId, good] of parseLocationRgoSetters(contents)) {
+      const previousGood = assignments.get(locationId);
+      if (previousGood !== undefined && previousGood !== good) {
+        throw new Error(
+          `Conflicting Just Goods startup RGO setters for ${locationId}: ${previousGood} and ${good}`,
+        );
+      }
+      assignments.set(locationId, good);
+    }
+  }
+  return assignments;
+}
+
+export function resolveEffectiveRgoLocations(
+  mapRawMaterials: ReadonlyMap<string, string>,
+  startupOverrides: ReadonlyMap<string, string>,
+  good: string,
+): string[] {
+  const effectiveRawMaterials = new Map(mapRawMaterials);
+  for (const [locationId, assignedGood] of startupOverrides) {
+    effectiveRawMaterials.set(locationId, assignedGood);
+  }
+  return [...effectiveRawMaterials]
+    .filter(([, assignedGood]) => assignedGood === good)
+    .map(([locationId]) => locationId)
+    .sort();
 }
 
 async function readTopLevelIdsFromDirectory(
@@ -518,10 +700,12 @@ export function parseGoodsConfig(value: unknown): PhaseOneGood[] {
 function parseDecisionConfig(value: unknown): PhaseOneDecisions {
   const record = requireRecord(value, "config/phase-one-rgo-decisions.json");
   if (
-    record.version !== 1 ||
+    record.version !== 2 ||
     typeof record.approvedProposalCount !== "number" ||
     typeof record.assignmentCount !== "number" ||
-    !Array.isArray(record.tuberHandoffs)
+    !Array.isArray(record.tuberHandoffs) ||
+    !Array.isArray(record.reviewedOverrides) ||
+    !Array.isArray(record.locationOverrides)
   ) {
     throw new Error("Phase 1 decision config has an unsupported format");
   }
@@ -532,6 +716,67 @@ function parseDecisionConfig(value: unknown): PhaseOneDecisions {
       good: requireString(handoff, "good", "Tuber handoff"),
     };
   });
+  const reviewedOverrides = record.reviewedOverrides.map((value, index) => {
+    const override = requireRecord(
+      value,
+      `Reviewed location override ${index + 1}`,
+    );
+    return {
+      locationId: requireString(
+        override,
+        "locationId",
+        "Reviewed location override",
+      ),
+      expectedProposal: requireString(
+        override,
+        "expectedProposal",
+        "Reviewed location override",
+      ),
+      good: requireString(override, "good", "Reviewed location override"),
+      reason: requireString(
+        override,
+        "reason",
+        "Reviewed location override",
+      ),
+    };
+  });
+  const locationOverrides = record.locationOverrides.map((value, index) => {
+    const override = requireRecord(
+      value,
+      `Map-review location override ${index + 1}`,
+    );
+    return {
+      locationId: requireString(
+        override,
+        "locationId",
+        "Map-review location override",
+      ),
+      good: requireString(override, "good", "Map-review location override"),
+      reason: requireString(
+        override,
+        "reason",
+        "Map-review location override",
+      ),
+    };
+  });
+  const wineToGrapes = requireRecord(
+    record.wineToGrapes,
+    "Wine-to-Grapes decision",
+  );
+  if (!Array.isArray(wineToGrapes.locations)) {
+    throw new Error("Wine-to-Grapes decision has no locations array");
+  }
+  const wineLocations = wineToGrapes.locations.map((locationId, index) => {
+    if (typeof locationId !== "string" || locationId.length === 0) {
+      throw new Error(
+        `Wine-to-Grapes location ${index + 1} must be a non-empty string`,
+      );
+    }
+    return locationId;
+  });
+  if (new Set(wineLocations).size !== wineLocations.length) {
+    throw new Error("Wine-to-Grapes decision contains duplicate locations");
+  }
   const maiana = requireRecord(record.maianaAtoll, "Maiana Atoll decision");
   return {
     sourceInventory: requireString(
@@ -542,6 +787,21 @@ function parseDecisionConfig(value: unknown): PhaseOneDecisions {
     approvedProposalCount: record.approvedProposalCount,
     assignmentCount: record.assignmentCount,
     tuberHandoffs: handoffs,
+    reviewedOverrides,
+    locationOverrides,
+    wineToGrapes: {
+      sourceGood: requireString(
+        wineToGrapes,
+        "sourceGood",
+        "Wine-to-Grapes decision",
+      ),
+      targetGood: requireString(
+        wineToGrapes,
+        "targetGood",
+        "Wine-to-Grapes decision",
+      ),
+      locations: wineLocations,
+    },
     maianaAtoll: {
       locationId: requireString(maiana, "locationId", "Maiana Atoll decision"),
       justFruitsGood: requireString(
@@ -662,6 +922,65 @@ async function loadBuildInput(): Promise<BuildInput> {
     }
     return [{ locationId: row.locationId, good: row.proposedRgo }];
   });
+  const reviewedOverrideIds = decisions.reviewedOverrides.map(
+    (override) => override.locationId,
+  );
+  if (new Set(reviewedOverrideIds).size !== reviewedOverrideIds.length) {
+    throw new Error("Phase 1 decision config contains duplicate reviewed overrides");
+  }
+  for (const override of decisions.reviewedOverrides) {
+    const reviewDecision = reviewDecisions.find(
+      (row) => row.locationId === override.locationId,
+    );
+    const assignmentIndex = assignments.findIndex(
+      (assignment) => assignment.locationId === override.locationId,
+    );
+    if (
+      !reviewDecision ||
+      reviewDecision.proposedRgo !== override.expectedProposal ||
+      assignmentIndex < 0
+    ) {
+      throw new Error(
+        `Reviewed override for ${override.locationId} no longer matches proposal ${override.expectedProposal}`,
+      );
+    }
+    assignments[assignmentIndex] = {
+      locationId: override.locationId,
+      good: override.good,
+    };
+  }
+  const reviewLocationIds = new Set(
+    reviewDecisions.map((row) => row.locationId),
+  );
+  const overrideIds = decisions.locationOverrides.map(
+    (override) => override.locationId,
+  );
+  if (new Set(overrideIds).size !== overrideIds.length) {
+    throw new Error("Phase 1 decision config contains duplicate location overrides");
+  }
+  for (const override of decisions.locationOverrides) {
+    if (reviewLocationIds.has(override.locationId)) {
+      throw new Error(
+        `Map-review override ${override.locationId} duplicates a reviewed fruit location`,
+      );
+    }
+    assignments.push({
+      locationId: override.locationId,
+      good: override.good,
+    });
+  }
+  assignments.push(
+    ...decisions.wineToGrapes.locations.map((locationId) => ({
+      locationId,
+      good: decisions.wineToGrapes.targetGood,
+    })),
+  );
+  if (
+    new Set(assignments.map((assignment) => assignment.locationId)).size !==
+    assignments.length
+  ) {
+    throw new Error("Phase 1 RGO decision sources contain duplicate locations");
+  }
   if (assignments.length !== decisions.assignmentCount) {
     throw new Error(
       `Approved assignment count is ${assignments.length}; expected ${decisions.assignmentCount}`,
@@ -683,19 +1002,36 @@ async function loadBuildInput(): Promise<BuildInput> {
     );
   }
 
-  const vanillaLocationIds = parseTopLevelIds(
-    await readFile(
-      path.join(gamePath, "in_game", "map_data", "location_templates.txt"),
-      "utf8",
-    ),
+  const vanillaLocationTemplates = await readFile(
+    path.join(gamePath, "in_game", "map_data", "location_templates.txt"),
+    "utf8",
   );
-  const globalLocationIds = parseTopLevelIds(
-    await readFile(globalLocationTemplatesPath, "utf8"),
+  const globalLocationTemplates = await readFile(
+    globalLocationTemplatesPath,
+    "utf8",
   );
+  const vanillaLocationIds = parseTopLevelIds(vanillaLocationTemplates);
+  const globalLocationIds = parseTopLevelIds(globalLocationTemplates);
   assertSameIds(
     vanillaLocationIds,
     globalLocationIds,
     "Vanilla and Historical RGOs - Global location templates",
+  );
+  const globalRawMaterials = parseLocationRawMaterials(
+    globalLocationTemplates,
+  );
+  const justGoodsRgoAssignments = await readJustGoodsStartupRgoAssignments(
+    path.dirname(justGoodsGoodsDirectory),
+  );
+  const effectiveWineLocations = resolveEffectiveRgoLocations(
+    globalRawMaterials,
+    justGoodsRgoAssignments,
+    decisions.wineToGrapes.sourceGood,
+  );
+  assertSameIds(
+    decisions.wineToGrapes.locations,
+    effectiveWineLocations,
+    "Approved Wine-to-Grapes locations and effective installed Wine RGOs",
   );
   for (const assignment of assignments) {
     if (
@@ -824,6 +1160,21 @@ export function renderLegacyFruitDemandPatch(): string {
 \t}
 }
 `;
+}
+
+export function renderLegacyFruitEventDemandPatch(): string {
+  return [
+    "eng_lancasters_findings",
+    "frost_fair",
+    "the_experienced_english_housekeeper",
+    "chk_demand_of_new_traders",
+  ]
+    .map(
+      (demandId) =>
+        `INJECT:${demandId} = {\n\tfruit = 0\n}`,
+    )
+    .join("\n\n")
+    .concat("\n");
 }
 
 export function renderPopDemand(
@@ -1011,11 +1362,42 @@ function renderScriptedEffects(
     .join("\n\n")}\n`;
 }
 
-function renderOnActions(assignments: BuildInput["assignments"]): string {
-  const effectCalls = [...new Set(assignments.map((assignment) => assignment.good))]
-    .sort()
-    .map((good) => `\t\tjust_fruits_assign_${good} = yes`)
-    .join("\n");
+export function renderNileDeltaModifierDefinition(): string {
+  return `just_fruits_nile_delta_orchard_bonus = {
+\tgame_data = {
+\t\tcategory = location
+\t}
+\tlocal_citrus_orchard_output_modifier = 0.25
+\tlocal_mediterranean_orchard_output_modifier = 0.25
+}
+`;
+}
+
+export function renderNileDeltaModifierEffects(): string {
+  return `just_fruits_replace_nile_delta_fruit_modifiers = {
+\tlocation:kharibta = {
+\t\tremove_location_modifier = nile_delta_fruit_base
+\t\tadd_location_modifier = just_fruits_nile_delta_orchard_bonus
+\t}
+\tlocation:tarrana = {
+\t\tremove_location_modifier = nile_delta_fruit_base
+\t\tadd_location_modifier = just_fruits_nile_delta_orchard_bonus
+\t}
+\tlocation:ushmum_tannah = {
+\t\tremove_location_modifier = nile_delta_fruit_base
+\t\tadd_location_modifier = just_fruits_nile_delta_orchard_bonus
+\t}
+}
+`;
+}
+
+export function renderOnActions(assignments: BuildInput["assignments"]): string {
+  const effectCalls = [
+    ...[...new Set(assignments.map((assignment) => assignment.good))]
+      .sort()
+      .map((good) => `\t\tjust_fruits_assign_${good} = yes`),
+    "\t\tjust_fruits_replace_nile_delta_fruit_modifiers = yes",
+  ].join("\n");
   return [
     "on_game_start = {",
     "\ton_actions = {",
@@ -1047,12 +1429,20 @@ function generatedTextFiles(input: BuildInput): Map<string, string> {
       renderPopDemand(input.goods, input.cheeseBaseline),
     ],
     [
+      "in_game/common/goods_demand/just_fruits_event_demands.txt",
+      renderLegacyFruitEventDemandPatch(),
+    ],
+    [
       "main_menu/common/modifier_type_definitions/just_fruits_modifier_types.txt",
       renderModifierTypeDefinitions(input.goods),
     ],
     [
       "main_menu/common/modifier_icons/just_fruits_modifier_icons.txt",
       renderModifierIcons(input.goods),
+    ],
+    [
+      "main_menu/common/static_modifiers/just_fruits_location_modifiers.txt",
+      renderNileDeltaModifierDefinition(),
     ],
     [
       "in_game/common/age/just_fruits_goods_demand.txt",
@@ -1065,6 +1455,10 @@ function generatedTextFiles(input: BuildInput): Map<string, string> {
     [
       "in_game/common/scripted_effects/just_fruits_rgo_effects.txt",
       renderScriptedEffects(input.assignments),
+    ],
+    [
+      "in_game/common/scripted_effects/just_fruits_location_modifier_effects.txt",
+      renderNileDeltaModifierEffects(),
     ],
     ...input.localizationFiles,
     [
