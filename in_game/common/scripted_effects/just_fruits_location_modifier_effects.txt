@@ -1,0 +1,14 @@
+﻿just_fruits_replace_nile_delta_fruit_modifiers = {
+	location:kharibta = {
+		remove_location_modifier = nile_delta_fruit_base
+		add_location_modifier = just_fruits_nile_delta_orchard_bonus
+	}
+	location:tarrana = {
+		remove_location_modifier = nile_delta_fruit_base
+		add_location_modifier = just_fruits_nile_delta_orchard_bonus
+	}
+	location:ushmum_tannah = {
+		remove_location_modifier = nile_delta_fruit_base
+		add_location_modifier = just_fruits_nile_delta_orchard_bonus
+	}
+}

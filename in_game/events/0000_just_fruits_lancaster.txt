@@ -1,0 +1,171 @@
+﻿namespace = flavor_eng
+
+flavor_eng.155 = {
+	type = country_event
+
+	fire_only_once = yes
+
+	title = flavor_eng.155.title
+	desc = flavor_eng.155.desc
+	outcome = neutral
+
+	dynamic_historical_event = {
+		tag = ENG
+		from = 1570.1.1
+		to = 1620.1.1
+		monthly_chance = 5
+	}
+
+	trigger = {
+
+		region:madagascar_region = {
+			any_location_in_region = {
+				is_coastal = yes
+				is_discovered_by = root
+			}
+		}
+
+		modifier:may_explore = yes
+
+		location:southampton = { owner = root }
+
+	}
+
+	illustration_tags = {
+		10 = regular
+		10 = exterior
+	}
+	
+	immediate = {
+		event_illustration_estate_effect = { foreground = estate_type:burghers_estate background = estate_type:burghers_estate }
+		location:southampton = { save_scope_as = target_location }
+
+		create_character = {
+			first_name = name_james
+			last_name = Lancaster
+			adm = 40
+			dip = 80
+			mil = 65
+			birth_date = 1554.1.1
+			birth_location = location:southampton
+			estate = estate_type:burghers_estate
+			religion = root.religion
+			save_scope_as = james_lancaster
+			script = eng_james_lancaster
+		}
+
+		region:madagascar_region = {
+			random_location_in_region = {
+				limit = {
+					NOT = { location_rank = location_rank:rural_settlement }
+					owner != root
+					NOT = { dominant_religion.group = root.religion.group }
+					is_coastal = yes
+					is_discovered_by = root
+				}
+				save_scope_as = trade_office_location
+			}
+		}
+
+	}
+
+	option = {
+		name = flavor_eng.155.a
+		historical_option = yes
+
+		character:eng_james_lancaster ?= {
+			add_trait = trait:cartographer
+	    }
+
+		capital.market = {
+			add_temporary_demand = {
+				type = demand:eng_lancasters_findings
+				months = 60
+			}
+		}
+
+		custom_tooltip = flavor_eng.155.tt1
+		custom_tooltip = flavor_eng.155.tt2
+
+	}
+
+	option = {
+		name = flavor_eng.155.b
+		trigger = {
+			region:madagascar_region = {
+				any_location_in_region = {
+					is_discovered_by = root
+					market = {
+						OR = {
+							is_produced_in_market = goods:africa_orchard
+							is_produced_in_market = goods:banana
+							is_produced_in_market = goods:citrus_orchard
+							is_produced_in_market = goods:coconut
+							is_produced_in_market = goods:mango
+							is_produced_in_market = goods:tamarind
+						}
+					}
+				}
+			}
+		}
+
+		scope:trade_office_location.market = {
+			ordered_location_in_market = {
+				limit = {
+					NOT = { location_rank = location_rank:rural_settlement }
+					owner != root
+					NOT = { dominant_religion.group = root.religion.group }
+					is_coastal = yes
+					is_discovered_by = root
+				}
+				order_by = population
+				max = 1
+
+				change_building_level_in_location = {
+					building = building_type:trade_office
+					value = 1
+					owner = root
+				}
+			}
+		}
+
+		change_gold_effect = { scale = -3 }
+
+		character:eng_james_lancaster ?= {
+			add_trait = trait:cartographer
+	    }
+
+		capital.market = {
+			add_temporary_demand = {
+				type = demand:eng_lancasters_findings
+				months = 60
+			}
+		}
+
+		custom_tooltip = flavor_eng.155.tt1
+		custom_tooltip = flavor_eng.155.tt2
+		custom_tooltip = flavor_eng.155.tt3
+
+	}
+
+	option = {
+		name = flavor_eng.155.c
+
+		capital.market = {
+			add_temporary_demand = {
+				type = demand:eng_lancasters_findings
+				months = 60
+			}
+		}
+
+		hidden_effect = { kill_character_silently = scope:james_lancaster }
+
+		add_prestige = prestige_mild_bonus
+
+		custom_tooltip = flavor_eng.155.tt4
+
+	}
+
+	historical_info = flavor_eng.155.historical_info
+
+}

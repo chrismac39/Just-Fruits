@@ -1,0 +1,450 @@
+﻿can_extract_africa_orchard = {
+	positive = "gfx/interface/icons/modifier_types/africa_orchard_positive.dds"
+}
+ban_exports_of_africa_orchard = {
+	positive = "gfx/interface/icons/modifier_types/africa_orchard_negative.dds"
+}
+ban_imports_of_africa_orchard = {
+	positive = "gfx/interface/icons/modifier_types/africa_orchard_negative.dds"
+}
+local_africa_orchard_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/africa_orchard_positive.dds"
+}
+global_africa_orchard_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/africa_orchard_positive.dds"
+}
+global_africa_orchard_pop_demand = {
+	positive = "gfx/interface/icons/modifier_types/global_africa_orchard_pop_demand.dds"
+}
+africa_orchard_impacts_inflation = {
+	positive = "gfx/interface/icons/modifier_types/africa_orchard_impacts_inflation.dds"
+}
+africa_orchard_used_for_minting = {
+	positive = "gfx/interface/icons/modifier_types/africa_orchard_impacts_inflation.dds"
+}
+local_africa_orchard_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/africa_orchard_positive.dds"
+}
+global_africa_orchard_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/africa_orchard_positive.dds"
+}
+can_extract_america_temperate_orchard = {
+	positive = "gfx/interface/icons/modifier_types/america_temperate_orchard_positive.dds"
+}
+ban_exports_of_america_temperate_orchard = {
+	positive = "gfx/interface/icons/modifier_types/america_temperate_orchard_negative.dds"
+}
+ban_imports_of_america_temperate_orchard = {
+	positive = "gfx/interface/icons/modifier_types/america_temperate_orchard_negative.dds"
+}
+local_america_temperate_orchard_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/america_temperate_orchard_positive.dds"
+}
+global_america_temperate_orchard_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/america_temperate_orchard_positive.dds"
+}
+global_america_temperate_orchard_pop_demand = {
+	positive = "gfx/interface/icons/modifier_types/global_america_temperate_orchard_pop_demand.dds"
+}
+america_temperate_orchard_impacts_inflation = {
+	positive = "gfx/interface/icons/modifier_types/america_temperate_orchard_impacts_inflation.dds"
+}
+america_temperate_orchard_used_for_minting = {
+	positive = "gfx/interface/icons/modifier_types/america_temperate_orchard_impacts_inflation.dds"
+}
+local_america_temperate_orchard_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/america_temperate_orchard_positive.dds"
+}
+global_america_temperate_orchard_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/america_temperate_orchard_positive.dds"
+}
+can_extract_america_tropical_orchard = {
+	positive = "gfx/interface/icons/modifier_types/america_tropical_orchard_positive.dds"
+}
+ban_exports_of_america_tropical_orchard = {
+	positive = "gfx/interface/icons/modifier_types/america_tropical_orchard_negative.dds"
+}
+ban_imports_of_america_tropical_orchard = {
+	positive = "gfx/interface/icons/modifier_types/america_tropical_orchard_negative.dds"
+}
+local_america_tropical_orchard_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/america_tropical_orchard_positive.dds"
+}
+global_america_tropical_orchard_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/america_tropical_orchard_positive.dds"
+}
+global_america_tropical_orchard_pop_demand = {
+	positive = "gfx/interface/icons/modifier_types/global_america_tropical_orchard_pop_demand.dds"
+}
+america_tropical_orchard_impacts_inflation = {
+	positive = "gfx/interface/icons/modifier_types/america_tropical_orchard_impacts_inflation.dds"
+}
+america_tropical_orchard_used_for_minting = {
+	positive = "gfx/interface/icons/modifier_types/america_tropical_orchard_impacts_inflation.dds"
+}
+local_america_tropical_orchard_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/america_tropical_orchard_positive.dds"
+}
+global_america_tropical_orchard_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/america_tropical_orchard_positive.dds"
+}
+can_extract_asia_tropical_orchard = {
+	positive = "gfx/interface/icons/modifier_types/asia_tropical_orchard_positive.dds"
+}
+ban_exports_of_asia_tropical_orchard = {
+	positive = "gfx/interface/icons/modifier_types/asia_tropical_orchard_negative.dds"
+}
+ban_imports_of_asia_tropical_orchard = {
+	positive = "gfx/interface/icons/modifier_types/asia_tropical_orchard_negative.dds"
+}
+local_asia_tropical_orchard_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/asia_tropical_orchard_positive.dds"
+}
+global_asia_tropical_orchard_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/asia_tropical_orchard_positive.dds"
+}
+global_asia_tropical_orchard_pop_demand = {
+	positive = "gfx/interface/icons/modifier_types/global_asia_tropical_orchard_pop_demand.dds"
+}
+asia_tropical_orchard_impacts_inflation = {
+	positive = "gfx/interface/icons/modifier_types/asia_tropical_orchard_impacts_inflation.dds"
+}
+asia_tropical_orchard_used_for_minting = {
+	positive = "gfx/interface/icons/modifier_types/asia_tropical_orchard_impacts_inflation.dds"
+}
+local_asia_tropical_orchard_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/asia_tropical_orchard_positive.dds"
+}
+global_asia_tropical_orchard_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/asia_tropical_orchard_positive.dds"
+}
+can_extract_banana = {
+	positive = "gfx/interface/icons/modifier_types/banana_positive.dds"
+}
+ban_exports_of_banana = {
+	positive = "gfx/interface/icons/modifier_types/banana_negative.dds"
+}
+ban_imports_of_banana = {
+	positive = "gfx/interface/icons/modifier_types/banana_negative.dds"
+}
+local_banana_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/banana_positive.dds"
+}
+global_banana_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/banana_positive.dds"
+}
+global_banana_pop_demand = {
+	positive = "gfx/interface/icons/modifier_types/global_banana_pop_demand.dds"
+}
+banana_impacts_inflation = {
+	positive = "gfx/interface/icons/modifier_types/banana_impacts_inflation.dds"
+}
+banana_used_for_minting = {
+	positive = "gfx/interface/icons/modifier_types/banana_impacts_inflation.dds"
+}
+local_banana_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/banana_positive.dds"
+}
+global_banana_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/banana_positive.dds"
+}
+can_extract_citrus_orchard = {
+	positive = "gfx/interface/icons/modifier_types/citrus_orchard_positive.dds"
+}
+ban_exports_of_citrus_orchard = {
+	positive = "gfx/interface/icons/modifier_types/citrus_orchard_negative.dds"
+}
+ban_imports_of_citrus_orchard = {
+	positive = "gfx/interface/icons/modifier_types/citrus_orchard_negative.dds"
+}
+local_citrus_orchard_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/citrus_orchard_positive.dds"
+}
+global_citrus_orchard_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/citrus_orchard_positive.dds"
+}
+global_citrus_orchard_pop_demand = {
+	positive = "gfx/interface/icons/modifier_types/global_citrus_orchard_pop_demand.dds"
+}
+citrus_orchard_impacts_inflation = {
+	positive = "gfx/interface/icons/modifier_types/citrus_orchard_impacts_inflation.dds"
+}
+citrus_orchard_used_for_minting = {
+	positive = "gfx/interface/icons/modifier_types/citrus_orchard_impacts_inflation.dds"
+}
+local_citrus_orchard_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/citrus_orchard_positive.dds"
+}
+global_citrus_orchard_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/citrus_orchard_positive.dds"
+}
+can_extract_coconut = {
+	positive = "gfx/interface/icons/modifier_types/coconut_positive.dds"
+}
+ban_exports_of_coconut = {
+	positive = "gfx/interface/icons/modifier_types/coconut_negative.dds"
+}
+ban_imports_of_coconut = {
+	positive = "gfx/interface/icons/modifier_types/coconut_negative.dds"
+}
+local_coconut_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/coconut_positive.dds"
+}
+global_coconut_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/coconut_positive.dds"
+}
+global_coconut_pop_demand = {
+	positive = "gfx/interface/icons/modifier_types/global_coconut_pop_demand.dds"
+}
+coconut_impacts_inflation = {
+	positive = "gfx/interface/icons/modifier_types/coconut_impacts_inflation.dds"
+}
+coconut_used_for_minting = {
+	positive = "gfx/interface/icons/modifier_types/coconut_impacts_inflation.dds"
+}
+local_coconut_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/coconut_positive.dds"
+}
+global_coconut_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/coconut_positive.dds"
+}
+can_extract_datepalm = {
+	positive = "gfx/interface/icons/modifier_types/datepalm_positive.dds"
+}
+ban_exports_of_datepalm = {
+	positive = "gfx/interface/icons/modifier_types/datepalm_negative.dds"
+}
+ban_imports_of_datepalm = {
+	positive = "gfx/interface/icons/modifier_types/datepalm_negative.dds"
+}
+local_datepalm_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/datepalm_positive.dds"
+}
+global_datepalm_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/datepalm_positive.dds"
+}
+global_datepalm_pop_demand = {
+	positive = "gfx/interface/icons/modifier_types/global_datepalm_pop_demand.dds"
+}
+datepalm_impacts_inflation = {
+	positive = "gfx/interface/icons/modifier_types/datepalm_impacts_inflation.dds"
+}
+datepalm_used_for_minting = {
+	positive = "gfx/interface/icons/modifier_types/datepalm_impacts_inflation.dds"
+}
+local_datepalm_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/datepalm_positive.dds"
+}
+global_datepalm_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/datepalm_positive.dds"
+}
+can_extract_eurasia_stonefruit_orchard = {
+	positive = "gfx/interface/icons/modifier_types/eurasia_stonefruit_orchard_positive.dds"
+}
+ban_exports_of_eurasia_stonefruit_orchard = {
+	positive = "gfx/interface/icons/modifier_types/eurasia_stonefruit_orchard_negative.dds"
+}
+ban_imports_of_eurasia_stonefruit_orchard = {
+	positive = "gfx/interface/icons/modifier_types/eurasia_stonefruit_orchard_negative.dds"
+}
+local_eurasia_stonefruit_orchard_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/eurasia_stonefruit_orchard_positive.dds"
+}
+global_eurasia_stonefruit_orchard_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/eurasia_stonefruit_orchard_positive.dds"
+}
+global_eurasia_stonefruit_orchard_pop_demand = {
+	positive = "gfx/interface/icons/modifier_types/global_eurasia_stonefruit_orchard_pop_demand.dds"
+}
+eurasia_stonefruit_orchard_impacts_inflation = {
+	positive = "gfx/interface/icons/modifier_types/eurasia_stonefruit_orchard_impacts_inflation.dds"
+}
+eurasia_stonefruit_orchard_used_for_minting = {
+	positive = "gfx/interface/icons/modifier_types/eurasia_stonefruit_orchard_impacts_inflation.dds"
+}
+local_eurasia_stonefruit_orchard_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/eurasia_stonefruit_orchard_positive.dds"
+}
+global_eurasia_stonefruit_orchard_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/eurasia_stonefruit_orchard_positive.dds"
+}
+can_extract_eurasia_temperate_orchard = {
+	positive = "gfx/interface/icons/modifier_types/eurasia_temperate_orchard_positive.dds"
+}
+ban_exports_of_eurasia_temperate_orchard = {
+	positive = "gfx/interface/icons/modifier_types/eurasia_temperate_orchard_negative.dds"
+}
+ban_imports_of_eurasia_temperate_orchard = {
+	positive = "gfx/interface/icons/modifier_types/eurasia_temperate_orchard_negative.dds"
+}
+local_eurasia_temperate_orchard_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/eurasia_temperate_orchard_positive.dds"
+}
+global_eurasia_temperate_orchard_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/eurasia_temperate_orchard_positive.dds"
+}
+global_eurasia_temperate_orchard_pop_demand = {
+	positive = "gfx/interface/icons/modifier_types/global_eurasia_temperate_orchard_pop_demand.dds"
+}
+eurasia_temperate_orchard_impacts_inflation = {
+	positive = "gfx/interface/icons/modifier_types/eurasia_temperate_orchard_impacts_inflation.dds"
+}
+eurasia_temperate_orchard_used_for_minting = {
+	positive = "gfx/interface/icons/modifier_types/eurasia_temperate_orchard_impacts_inflation.dds"
+}
+local_eurasia_temperate_orchard_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/eurasia_temperate_orchard_positive.dds"
+}
+global_eurasia_temperate_orchard_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/eurasia_temperate_orchard_positive.dds"
+}
+can_extract_grapes = {
+	positive = "gfx/interface/icons/modifier_types/grapes_positive.dds"
+}
+ban_exports_of_grapes = {
+	positive = "gfx/interface/icons/modifier_types/grapes_negative.dds"
+}
+ban_imports_of_grapes = {
+	positive = "gfx/interface/icons/modifier_types/grapes_negative.dds"
+}
+local_grapes_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/grapes_positive.dds"
+}
+global_grapes_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/grapes_positive.dds"
+}
+global_grapes_pop_demand = {
+	positive = "gfx/interface/icons/modifier_types/global_grapes_pop_demand.dds"
+}
+grapes_impacts_inflation = {
+	positive = "gfx/interface/icons/modifier_types/grapes_impacts_inflation.dds"
+}
+grapes_used_for_minting = {
+	positive = "gfx/interface/icons/modifier_types/grapes_impacts_inflation.dds"
+}
+local_grapes_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/grapes_positive.dds"
+}
+global_grapes_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/grapes_positive.dds"
+}
+can_extract_mango = {
+	positive = "gfx/interface/icons/modifier_types/mango_positive.dds"
+}
+ban_exports_of_mango = {
+	positive = "gfx/interface/icons/modifier_types/mango_negative.dds"
+}
+ban_imports_of_mango = {
+	positive = "gfx/interface/icons/modifier_types/mango_negative.dds"
+}
+local_mango_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/mango_positive.dds"
+}
+global_mango_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/mango_positive.dds"
+}
+global_mango_pop_demand = {
+	positive = "gfx/interface/icons/modifier_types/global_mango_pop_demand.dds"
+}
+mango_impacts_inflation = {
+	positive = "gfx/interface/icons/modifier_types/mango_impacts_inflation.dds"
+}
+mango_used_for_minting = {
+	positive = "gfx/interface/icons/modifier_types/mango_impacts_inflation.dds"
+}
+local_mango_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/mango_positive.dds"
+}
+global_mango_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/mango_positive.dds"
+}
+can_extract_mediterranean_orchard = {
+	positive = "gfx/interface/icons/modifier_types/mediterranean_orchard_positive.dds"
+}
+ban_exports_of_mediterranean_orchard = {
+	positive = "gfx/interface/icons/modifier_types/mediterranean_orchard_negative.dds"
+}
+ban_imports_of_mediterranean_orchard = {
+	positive = "gfx/interface/icons/modifier_types/mediterranean_orchard_negative.dds"
+}
+local_mediterranean_orchard_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/mediterranean_orchard_positive.dds"
+}
+global_mediterranean_orchard_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/mediterranean_orchard_positive.dds"
+}
+global_mediterranean_orchard_pop_demand = {
+	positive = "gfx/interface/icons/modifier_types/global_mediterranean_orchard_pop_demand.dds"
+}
+mediterranean_orchard_impacts_inflation = {
+	positive = "gfx/interface/icons/modifier_types/mediterranean_orchard_impacts_inflation.dds"
+}
+mediterranean_orchard_used_for_minting = {
+	positive = "gfx/interface/icons/modifier_types/mediterranean_orchard_impacts_inflation.dds"
+}
+local_mediterranean_orchard_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/mediterranean_orchard_positive.dds"
+}
+global_mediterranean_orchard_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/mediterranean_orchard_positive.dds"
+}
+can_extract_pineapple = {
+	positive = "gfx/interface/icons/modifier_types/pineapple_positive.dds"
+}
+ban_exports_of_pineapple = {
+	positive = "gfx/interface/icons/modifier_types/pineapple_negative.dds"
+}
+ban_imports_of_pineapple = {
+	positive = "gfx/interface/icons/modifier_types/pineapple_negative.dds"
+}
+local_pineapple_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/pineapple_positive.dds"
+}
+global_pineapple_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/pineapple_positive.dds"
+}
+global_pineapple_pop_demand = {
+	positive = "gfx/interface/icons/modifier_types/global_pineapple_pop_demand.dds"
+}
+pineapple_impacts_inflation = {
+	positive = "gfx/interface/icons/modifier_types/pineapple_impacts_inflation.dds"
+}
+pineapple_used_for_minting = {
+	positive = "gfx/interface/icons/modifier_types/pineapple_impacts_inflation.dds"
+}
+local_pineapple_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/pineapple_positive.dds"
+}
+global_pineapple_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/pineapple_positive.dds"
+}
+can_extract_tamarind = {
+	positive = "gfx/interface/icons/modifier_types/tamarind_positive.dds"
+}
+ban_exports_of_tamarind = {
+	positive = "gfx/interface/icons/modifier_types/tamarind_negative.dds"
+}
+ban_imports_of_tamarind = {
+	positive = "gfx/interface/icons/modifier_types/tamarind_negative.dds"
+}
+local_tamarind_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/tamarind_positive.dds"
+}
+global_tamarind_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/tamarind_positive.dds"
+}
+global_tamarind_pop_demand = {
+	positive = "gfx/interface/icons/modifier_types/global_tamarind_pop_demand.dds"
+}
+tamarind_impacts_inflation = {
+	positive = "gfx/interface/icons/modifier_types/tamarind_impacts_inflation.dds"
+}
+tamarind_used_for_minting = {
+	positive = "gfx/interface/icons/modifier_types/tamarind_impacts_inflation.dds"
+}
+local_tamarind_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/tamarind_positive.dds"
+}
+global_tamarind_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/tamarind_positive.dds"
+}

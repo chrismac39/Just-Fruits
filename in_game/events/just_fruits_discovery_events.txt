@@ -1,0 +1,1007 @@
+﻿namespace = just_fruits_discovery
+
+just_fruits_discovery.101 = {
+	type = country_event
+	title = just_fruits_discovery.101.title
+	desc = just_fruits_discovery.101.desc
+	outcome = neutral
+	fire_only_once = yes
+	image = "gfx/interface/icons/trade_goods/illustrations/icon_goods_africa_orchard.dds"
+
+	trigger = {
+		hidden_trigger = {
+			at_war = no
+		}
+		OR = {
+			has_discovered_area = area:adamawa_area
+			has_discovered_area = area:bornu_area
+			has_discovered_area = area:central_africa_area
+			has_discovered_area = area:east_kongo_area
+			has_discovered_area = area:east_lunda_area
+			has_discovered_area = area:east_madagascar_area
+			has_discovered_area = area:goringhaikona_area
+			has_discovered_area = area:gur_area
+			has_discovered_area = area:kongo_area
+			has_discovered_area = area:lower_niger_area
+			has_discovered_area = area:malagasy_highlands_area
+			has_discovered_area = area:south_gabun_area
+			has_discovered_area = area:timbuktu_area
+			has_discovered_area = area:tzaneen_area
+			has_discovered_area = area:umgungundlovu_area
+			has_discovered_area = area:victoria_area
+			has_discovered_area = area:viye_area
+			has_discovered_area = area:west_kongo_area
+			has_discovered_area = area:west_madagascar_area
+			has_discovered_area = area:west_mossi_area
+		}
+	}
+
+	option = {
+		name = just_fruits_discovery.101.a
+		capital = {
+			market = {
+				add_temporary_demand = {
+					type = demand:just_fruits_africa_orchard_found
+					months = 36
+				}
+			}
+		}
+		ai_will_select = { value = 100 }
+	}
+}
+
+just_fruits_discovery.102 = {
+	type = country_event
+	title = just_fruits_discovery.102.title
+	desc = just_fruits_discovery.102.desc
+	outcome = neutral
+	fire_only_once = yes
+	image = "gfx/interface/icons/trade_goods/illustrations/icon_goods_america_temperate_orchard.dds"
+
+	trigger = {
+		hidden_trigger = {
+			at_war = no
+		}
+		OR = {
+			has_discovered_area = area:alabama_area
+			has_discovered_area = area:arkansas_area
+			has_discovered_area = area:california_area
+			has_discovered_area = area:cascadia_area
+			has_discovered_area = area:florida_area
+			has_discovered_area = area:georgia_us_area
+			has_discovered_area = area:haudenosaunee_area
+			has_discovered_area = area:hudson_area
+			has_discovered_area = area:illinois_area
+			has_discovered_area = area:indiana_area
+			has_discovered_area = area:iowa_area
+			has_discovered_area = area:kentucky_area
+			has_discovered_area = area:louisiana_area
+			has_discovered_area = area:mississippi_area
+			has_discovered_area = area:new_hampshire_area
+			has_discovered_area = area:north_carolina_area
+			has_discovered_area = area:ohio_area
+			has_discovered_area = area:pennsylvania_area
+			has_discovered_area = area:red_river_area
+			has_discovered_area = area:saskatchewan_area
+			has_discovered_area = area:southern_new_england_area
+			has_discovered_area = area:tennessee_area
+			has_discovered_area = area:virginia_area
+			has_discovered_area = area:westsylvania_area
+			has_discovered_area = area:wisconsin_area
+		}
+	}
+
+	option = {
+		name = just_fruits_discovery.102.a
+		capital = {
+			market = {
+				add_temporary_demand = {
+					type = demand:just_fruits_america_temperate_orchard_found
+					months = 36
+				}
+			}
+		}
+		ai_will_select = { value = 100 }
+	}
+}
+
+just_fruits_discovery.103 = {
+	type = country_event
+	title = just_fruits_discovery.103.title
+	desc = just_fruits_discovery.103.desc
+	outcome = neutral
+	fire_only_once = yes
+	image = "gfx/interface/icons/trade_goods/illustrations/icon_goods_america_tropical_orchard.dds"
+
+	trigger = {
+		hidden_trigger = {
+			at_war = no
+		}
+		OR = {
+			has_discovered_area = area:ayoreo_area
+			has_discovered_area = area:chilapan_area
+			has_discovered_area = area:cuba_area
+			has_discovered_area = area:guapore_area
+			has_discovered_area = area:guayana_area
+			has_discovered_area = area:hispaniola_area
+			has_discovered_area = area:huaxyacac_area
+			has_discovered_area = area:imabite_area
+			has_discovered_area = area:kuskatan_area
+			has_discovered_area = area:mato_grosso_area
+			has_discovered_area = area:mexihko_area
+			has_discovered_area = area:moqoit_area
+			has_discovered_area = area:nekokiaw_area
+			has_discovered_area = area:pampa_area
+			has_discovered_area = area:panama_area
+			has_discovered_area = area:parana_area
+			has_discovered_area = area:paranaiba_area
+			has_discovered_area = area:parapitinga_area
+			has_discovered_area = area:peten_area
+			has_discovered_area = area:pindorama_area
+			has_discovered_area = area:quitu_area
+			has_discovered_area = area:rupa_rupa_area
+			has_discovered_area = area:tocantins_area
+			has_discovered_area = area:yunga_area
+		}
+	}
+
+	option = {
+		name = just_fruits_discovery.103.a
+		capital = {
+			market = {
+				add_temporary_demand = {
+					type = demand:just_fruits_america_tropical_orchard_found
+					months = 36
+				}
+			}
+		}
+		ai_will_select = { value = 100 }
+	}
+}
+
+just_fruits_discovery.104 = {
+	type = country_event
+	title = just_fruits_discovery.104.title
+	desc = just_fruits_discovery.104.desc
+	outcome = neutral
+	fire_only_once = yes
+	image = "gfx/interface/icons/trade_goods/illustrations/icon_goods_asia_tropical_orchard.dds"
+
+	trigger = {
+		hidden_trigger = {
+			at_war = no
+		}
+		OR = {
+			has_discovered_area = area:anim_ha_area
+			has_discovered_area = area:arakhan_area
+			has_discovered_area = area:assam_area
+			has_discovered_area = area:bengal_area
+			has_discovered_area = area:bismarck_area
+			has_discovered_area = area:champa_area
+			has_discovered_area = area:fiji_area
+			has_discovered_area = area:fujian_area
+			has_discovered_area = area:guangdong_area
+			has_discovered_area = area:guangxi_area
+			has_discovered_area = area:haibei_hainan_area
+			has_discovered_area = area:hawaii_area
+			has_discovered_area = area:hill_area
+			has_discovered_area = area:huaixi_area
+			has_discovered_area = area:irrawady_area
+			has_discovered_area = area:java_area
+			has_discovered_area = area:jharkhand_area
+			has_discovered_area = area:kachin_area
+			has_discovered_area = area:kanaky_area
+			has_discovered_area = area:kerema_area
+			has_discovered_area = area:khorat_plateau_area
+			has_discovered_area = area:lesser_sunda_area
+			has_discovered_area = area:lower_mekong_area
+			has_discovered_area = area:malay_peninsula_area
+			has_discovered_area = area:marianas_area
+			has_discovered_area = area:milne_area
+			has_discovered_area = area:mindanao_area
+			has_discovered_area = area:moluccas_area
+			has_discovered_area = area:momase_area
+			has_discovered_area = area:north_borneo_area
+			has_discovered_area = area:north_island_area
+			has_discovered_area = area:orissa_area
+			has_discovered_area = area:papua_area
+			has_discovered_area = area:red_river_delta_area
+			has_discovered_area = area:south_borneo_area
+			has_discovered_area = area:south_island_area
+			has_discovered_area = area:south_sumatra_area
+			has_discovered_area = area:tinputz_area
+			has_discovered_area = area:vanuatu_area
+			has_discovered_area = area:wanin_area
+			has_discovered_area = area:yunnan_area
+		}
+	}
+
+	option = {
+		name = just_fruits_discovery.104.a
+		capital = {
+			market = {
+				add_temporary_demand = {
+					type = demand:just_fruits_asia_tropical_orchard_found
+					months = 36
+				}
+			}
+		}
+		ai_will_select = { value = 100 }
+	}
+}
+
+just_fruits_discovery.105 = {
+	type = country_event
+	title = just_fruits_discovery.105.title
+	desc = just_fruits_discovery.105.desc
+	outcome = neutral
+	fire_only_once = yes
+	image = "gfx/interface/icons/trade_goods/illustrations/icon_goods_banana.dds"
+
+	trigger = {
+		hidden_trigger = {
+			at_war = no
+		}
+		OR = {
+			has_discovered_area = area:anim_ha_area
+			has_discovered_area = area:bengal_area
+			has_discovered_area = area:bismarck_area
+			has_discovered_area = area:central_africa_area
+			has_discovered_area = area:fiji_area
+			has_discovered_area = area:gambia_area
+			has_discovered_area = area:karnakassala_area
+			has_discovered_area = area:lesser_sunda_area
+			has_discovered_area = area:luzon_area
+			has_discovered_area = area:milne_area
+			has_discovered_area = area:mindanao_area
+			has_discovered_area = area:mithila_area
+			has_discovered_area = area:north_borneo_area
+			has_discovered_area = area:north_gabun_area
+			has_discovered_area = area:papua_area
+			has_discovered_area = area:ruvuma_lurio_area
+			has_discovered_area = area:save_area
+			has_discovered_area = area:south_sumatra_area
+			has_discovered_area = area:southern_somalia_area
+			has_discovered_area = area:taiwan_area
+			has_discovered_area = area:tamil_land_area
+			has_discovered_area = area:tinputz_area
+			has_discovered_area = area:tonga_area
+			has_discovered_area = area:vanuatu_area
+			has_discovered_area = area:wanin_area
+			has_discovered_area = area:west_kongo_area
+			has_discovered_area = area:west_madagascar_area
+			has_discovered_area = area:yoruba_area
+		}
+	}
+
+	option = {
+		name = just_fruits_discovery.105.a
+		capital = {
+			market = {
+				add_temporary_demand = {
+					type = demand:just_fruits_banana_found
+					months = 36
+				}
+			}
+		}
+		ai_will_select = { value = 100 }
+	}
+}
+
+just_fruits_discovery.106 = {
+	type = country_event
+	title = just_fruits_discovery.106.title
+	desc = just_fruits_discovery.106.desc
+	outcome = neutral
+	fire_only_once = yes
+	image = "gfx/interface/icons/trade_goods/illustrations/icon_goods_citrus_orchard.dds"
+
+	trigger = {
+		hidden_trigger = {
+			at_war = no
+		}
+		OR = {
+			has_discovered_area = area:algiers_area
+			has_discovered_area = area:andalusia_area
+			has_discovered_area = area:assam_area
+			has_discovered_area = area:basilicata_area
+			has_discovered_area = area:campania_area
+			has_discovered_area = area:central_ethiopia_area
+			has_discovered_area = area:cilicia_area
+			has_discovered_area = area:cyrenaica_area
+			has_discovered_area = area:fars_area
+			has_discovered_area = area:granada_area
+			has_discovered_area = area:guangdong_area
+			has_discovered_area = area:iraq_ajam_area
+			has_discovered_area = area:irrawady_area
+			has_discovered_area = area:jiangnan_area
+			has_discovered_area = area:jiangxi_area
+			has_discovered_area = area:kerman_area
+			has_discovered_area = area:khuzestan_area
+			has_discovered_area = area:levant_area
+			has_discovered_area = area:liguria_area
+			has_discovered_area = area:lower_egypt_area
+			has_discovered_area = area:mazandaran_area
+			has_discovered_area = area:mindanao_area
+			has_discovered_area = area:najd_area
+			has_discovered_area = area:north_yemen_area
+			has_discovered_area = area:northern_greece_area
+			has_discovered_area = area:oman_area
+			has_discovered_area = area:punjab_area
+			has_discovered_area = area:ruvuma_lurio_area
+			has_discovered_area = area:saikaidou_area
+			has_discovered_area = area:save_area
+			has_discovered_area = area:sicily_area
+			has_discovered_area = area:sistan_area
+			has_discovered_area = area:south_portugal_area
+			has_discovered_area = area:tousandou_area
+			has_discovered_area = area:tunis_area
+			has_discovered_area = area:upper_indus_area
+			has_discovered_area = area:wami_area
+			has_discovered_area = area:west_madagascar_area
+			has_discovered_area = area:zhejiang_area
+		}
+	}
+
+	option = {
+		name = just_fruits_discovery.106.a
+		capital = {
+			market = {
+				add_temporary_demand = {
+					type = demand:just_fruits_citrus_orchard_found
+					months = 36
+				}
+			}
+		}
+		ai_will_select = { value = 100 }
+	}
+}
+
+just_fruits_discovery.107 = {
+	type = country_event
+	title = just_fruits_discovery.107.title
+	desc = just_fruits_discovery.107.desc
+	outcome = neutral
+	fire_only_once = yes
+	image = "gfx/interface/icons/trade_goods/illustrations/icon_goods_coconut.dds"
+
+	trigger = {
+		hidden_trigger = {
+			at_war = no
+		}
+		OR = {
+			has_discovered_area = area:andhra_area
+			has_discovered_area = area:anim_ha_area
+			has_discovered_area = area:assam_area
+			has_discovered_area = area:bismarck_area
+			has_discovered_area = area:bougainville_area
+			has_discovered_area = area:chuuk_area
+			has_discovered_area = area:east_madagascar_area
+			has_discovered_area = area:fiji_area
+			has_discovered_area = area:java_area
+			has_discovered_area = area:kanaky_area
+			has_discovered_area = area:lesser_sunda_area
+			has_discovered_area = area:limpopo_area
+			has_discovered_area = area:lower_mekong_area
+			has_discovered_area = area:malabar_area
+			has_discovered_area = area:mascarene_islands_area
+			has_discovered_area = area:milne_area
+			has_discovered_area = area:momase_area
+			has_discovered_area = area:orissa_area
+			has_discovered_area = area:palliser_area
+			has_discovered_area = area:raeffsky_area
+			has_discovered_area = area:ralik_area
+			has_discovered_area = area:ratak_area
+			has_discovered_area = area:sailan_area
+			has_discovered_area = area:south_sumatra_area
+			has_discovered_area = area:tinputz_area
+			has_discovered_area = area:tokelau_area
+			has_discovered_area = area:totaiete_ma_area
+			has_discovered_area = area:tuamotu_area
+			has_discovered_area = area:tungaru_area
+			has_discovered_area = area:vanuatu_area
+			has_discovered_area = area:wanin_area
+		}
+	}
+
+	option = {
+		name = just_fruits_discovery.107.a
+		capital = {
+			market = {
+				add_temporary_demand = {
+					type = demand:just_fruits_coconut_found
+					months = 36
+				}
+			}
+		}
+		ai_will_select = { value = 100 }
+	}
+}
+
+just_fruits_discovery.108 = {
+	type = country_event
+	title = just_fruits_discovery.108.title
+	desc = just_fruits_discovery.108.desc
+	outcome = neutral
+	fire_only_once = yes
+	image = "gfx/interface/icons/trade_goods/illustrations/icon_goods_datepalm.dds"
+
+	trigger = {
+		hidden_trigger = {
+			at_war = no
+		}
+		OR = {
+			has_discovered_area = area:atlas_high_plateau
+			has_discovered_area = area:bahrein_area
+			has_discovered_area = area:baluchistan_area
+			has_discovered_area = area:desert_area
+			has_discovered_area = area:hail_area
+			has_discovered_area = area:hedjaz_area
+			has_discovered_area = area:iraq_arabi_area
+			has_discovered_area = area:jazira_area
+			has_discovered_area = area:khuzestan_area
+			has_discovered_area = area:levant_area
+			has_discovered_area = area:najd_area
+			has_discovered_area = area:north_yemen_area
+			has_discovered_area = area:nubia_proper_area
+			has_discovered_area = area:oman_area
+			has_discovered_area = area:sindh_area
+			has_discovered_area = area:south_yemen_area
+			has_discovered_area = area:tripolitania_area
+			has_discovered_area = area:tunis_area
+			has_discovered_area = area:upper_egypt_area
+			has_discovered_area = area:western_sahara_area
+		}
+	}
+
+	option = {
+		name = just_fruits_discovery.108.a
+		capital = {
+			market = {
+				add_temporary_demand = {
+					type = demand:just_fruits_datepalm_found
+					months = 36
+				}
+			}
+		}
+		ai_will_select = { value = 100 }
+	}
+}
+
+just_fruits_discovery.109 = {
+	type = country_event
+	title = just_fruits_discovery.109.title
+	desc = just_fruits_discovery.109.desc
+	outcome = neutral
+	fire_only_once = yes
+	image = "gfx/interface/icons/trade_goods/illustrations/icon_goods_eurasia_stonefruit_orchard.dds"
+
+	trigger = {
+		hidden_trigger = {
+			at_war = no
+		}
+		OR = {
+			has_discovered_area = area:anjou_area
+			has_discovered_area = area:armenia_area
+			has_discovered_area = area:beiping_area
+			has_discovered_area = area:central_poland_area
+			has_discovered_area = area:central_switzerland_area
+			has_discovered_area = area:chuanxi_area
+			has_discovered_area = area:cilicia_area
+			has_discovered_area = area:croatia_area
+			has_discovered_area = area:doab_area
+			has_discovered_area = area:dzungaria_area
+			has_discovered_area = area:eastern_khorasan_area
+			has_discovered_area = area:emilia_area
+			has_discovered_area = area:france_region
+			has_discovered_area = area:guizhou_area
+			has_discovered_area = area:hebei_area
+			has_discovered_area = area:hedjaz_area
+			has_discovered_area = area:hexi_area
+			has_discovered_area = area:hoseo_area
+			has_discovered_area = area:hunan_area
+			has_discovered_area = area:iraq_ajam_area
+			has_discovered_area = area:jiangxi_area
+			has_discovered_area = area:languedoc_area
+			has_discovered_area = area:lazio_area
+			has_discovered_area = area:liaodong_area
+			has_discovered_area = area:lombardy_area
+			has_discovered_area = area:lower_saxony_area
+			has_discovered_area = area:lower_yik_area
+			has_discovered_area = area:marche_area
+			has_discovered_area = area:morocco_area
+			has_discovered_area = area:murcia_area
+			has_discovered_area = area:nankaidou_area
+			has_discovered_area = area:nepal_area
+			has_discovered_area = area:orleanais_area
+			has_discovered_area = area:piemonte_area
+			has_discovered_area = area:pontus_area
+			has_discovered_area = area:provence_area
+			has_discovered_area = area:punjab_area
+			has_discovered_area = area:rhineland_area
+			has_discovered_area = area:ryazan_area
+			has_discovered_area = area:sanyoudou_area
+			has_discovered_area = area:shandong_area
+			has_discovered_area = area:shanxi_area
+			has_discovered_area = area:silesia_area
+			has_discovered_area = area:sistan_area
+			has_discovered_area = area:slovakia_area
+			has_discovered_area = area:smolensk_area
+			has_discovered_area = area:tarim_area
+			has_discovered_area = area:thrace_area
+			has_discovered_area = area:toledo_area
+			has_discovered_area = area:wales_area
+			has_discovered_area = area:wallachia_area
+			has_discovered_area = area:western_khorasan_area
+			has_discovered_area = area:yannan_area
+			has_discovered_area = area:yunnan_area
+		}
+	}
+
+	option = {
+		name = just_fruits_discovery.109.a
+		capital = {
+			market = {
+				add_temporary_demand = {
+					type = demand:just_fruits_eurasia_stonefruit_orchard_found
+					months = 36
+				}
+			}
+		}
+		ai_will_select = { value = 100 }
+	}
+}
+
+just_fruits_discovery.110 = {
+	type = country_event
+	title = just_fruits_discovery.110.title
+	desc = just_fruits_discovery.110.desc
+	outcome = neutral
+	fire_only_once = yes
+	image = "gfx/interface/icons/trade_goods/illustrations/icon_goods_eurasia_temperate_orchard.dds"
+
+	trigger = {
+		hidden_trigger = {
+			at_war = no
+		}
+		OR = {
+			has_discovered_area = area:alsace_area
+			has_discovered_area = area:anjou_area
+			has_discovered_area = area:astrakhan_area
+			has_discovered_area = area:austria_area
+			has_discovered_area = area:auvergne_area
+			has_discovered_area = area:azerbaijan_area
+			has_discovered_area = area:baltic_area
+			has_discovered_area = area:bavaria_area
+			has_discovered_area = area:beiping_area
+			has_discovered_area = area:black_ruthenia_area
+			has_discovered_area = area:bosnia_area
+			has_discovered_area = area:brandenburg_area
+			has_discovered_area = area:burgundy_area
+			has_discovered_area = area:castile_area
+			has_discovered_area = area:central_poland_area
+			has_discovered_area = area:champagne_area
+			has_discovered_area = area:connaught_area
+			has_discovered_area = area:dzungaria_area
+			has_discovered_area = area:east_anglia_area
+			has_discovered_area = area:emilia_area
+			has_discovered_area = area:france_region
+			has_discovered_area = area:franconia_area
+			has_discovered_area = area:gotaland_area
+			has_discovered_area = area:greater_poland_area
+			has_discovered_area = area:guyenne_area
+			has_discovered_area = area:haiyou_area
+			has_discovered_area = area:hebei_area
+			has_discovered_area = area:henan_area
+			has_discovered_area = area:hesse_area
+			has_discovered_area = area:holland_area
+			has_discovered_area = area:home_counties_area
+			has_discovered_area = area:iraq_ajam_area
+			has_discovered_area = area:kordestan_area
+			has_discovered_area = area:languedoc_area
+			has_discovered_area = area:leinster_area
+			has_discovered_area = area:lithuania_area
+			has_discovered_area = area:lombardy_area
+			has_discovered_area = area:lower_saxony_area
+			has_discovered_area = area:lyonnais_area
+			has_discovered_area = area:moldavia_area
+			has_discovered_area = area:navarre_area
+			has_discovered_area = area:normandy_area
+			has_discovered_area = area:north_portugal_area
+			has_discovered_area = area:orleanais_area
+			has_discovered_area = area:ou_area
+			has_discovered_area = area:picardy_area
+			has_discovered_area = area:piemonte_area
+			has_discovered_area = area:polesia_area
+			has_discovered_area = area:prussia_area
+			has_discovered_area = area:red_ruthenia_area
+			has_discovered_area = area:rhineland_area
+			has_discovered_area = area:right_bank_ukraine_area
+			has_discovered_area = area:ryazan_area
+			has_discovered_area = area:samara_area
+			has_discovered_area = area:sanyoudou_area
+			has_discovered_area = area:savoy_area
+			has_discovered_area = area:scottish_lowlands_area
+			has_discovered_area = area:serbia_area
+			has_discovered_area = area:severia_area
+			has_discovered_area = area:shandong_area
+			has_discovered_area = area:shanxi_area
+			has_discovered_area = area:silesia_area
+			has_discovered_area = area:slovakia_area
+			has_discovered_area = area:smolensk_area
+			has_discovered_area = area:styria_area
+			has_discovered_area = area:swabia_area
+			has_discovered_area = area:syd_norge_area
+			has_discovered_area = area:toukaidou_area
+			has_discovered_area = area:transdanubia_area
+			has_discovered_area = area:transoxiana_area
+			has_discovered_area = area:ulster_area
+			has_discovered_area = area:upper_indus_area
+			has_discovered_area = area:upper_rhine_area
+			has_discovered_area = area:upper_saxony_area
+			has_discovered_area = area:upper_selenga_area
+			has_discovered_area = area:volhynia_area
+			has_discovered_area = area:west_country_area
+			has_discovered_area = area:western_khorasan_area
+			has_discovered_area = area:white_ruthenia_area
+			has_discovered_area = area:yannan_area
+		}
+	}
+
+	option = {
+		name = just_fruits_discovery.110.a
+		capital = {
+			market = {
+				add_temporary_demand = {
+					type = demand:just_fruits_eurasia_temperate_orchard_found
+					months = 36
+				}
+			}
+		}
+		ai_will_select = { value = 100 }
+	}
+}
+
+just_fruits_discovery.111 = {
+	type = country_event
+	title = just_fruits_discovery.111.title
+	desc = just_fruits_discovery.111.desc
+	outcome = neutral
+	fire_only_once = yes
+	image = "gfx/interface/icons/trade_goods/illustrations/icon_goods_grapes.dds"
+
+	trigger = {
+		hidden_trigger = {
+			at_war = no
+		}
+		OR = {
+			has_discovered_area = area:aegean_archipelago_area
+			has_discovered_area = area:albania_area
+			has_discovered_area = area:alsace_area
+			has_discovered_area = area:andalusia_area
+			has_discovered_area = area:anjou_area
+			has_discovered_area = area:apulia_area
+			has_discovered_area = area:aragon_area
+			has_discovered_area = area:armenia_area
+			has_discovered_area = area:armenian_highlands_area
+			has_discovered_area = area:austria_area
+			has_discovered_area = area:balearics_area
+			has_discovered_area = area:baluchistan_area
+			has_discovered_area = area:basilicata_area
+			has_discovered_area = area:bohemia_area
+			has_discovered_area = area:bosnia_area
+			has_discovered_area = area:brittany_area
+			has_discovered_area = area:bulgaria_area
+			has_discovered_area = area:burgundy_area
+			has_discovered_area = area:california_area
+			has_discovered_area = area:campania_area
+			has_discovered_area = area:cappadocia_area
+			has_discovered_area = area:castile_area
+			has_discovered_area = area:catalonia_area
+			has_discovered_area = area:central_anatolia_area
+			has_discovered_area = area:champagne_area
+			has_discovered_area = area:chuandong_area
+			has_discovered_area = area:chuannan_area
+			has_discovered_area = area:chuanxi_area
+			has_discovered_area = area:cilicia_area
+			has_discovered_area = area:crimea_area
+			has_discovered_area = area:croatia_area
+			has_discovered_area = area:eastern_khorasan_area
+			has_discovered_area = area:emilia_area
+			has_discovered_area = area:fars_area
+			has_discovered_area = area:france_region
+			has_discovered_area = area:franche_comte_area
+			has_discovered_area = area:franconia_area
+			has_discovered_area = area:galicia_area
+			has_discovered_area = area:gascony_area
+			has_discovered_area = area:georgia_area
+			has_discovered_area = area:guangxi_area
+			has_discovered_area = area:guyenne_area
+			has_discovered_area = area:hedjaz_area
+			has_discovered_area = area:henan_area
+			has_discovered_area = area:hesse_area
+			has_discovered_area = area:huaidong_area
+			has_discovered_area = area:huaixi_area
+			has_discovered_area = area:hubei_area
+			has_discovered_area = area:ile_de_france_area
+			has_discovered_area = area:iraq_ajam_area
+			has_discovered_area = area:iraq_arabi_area
+			has_discovered_area = area:jazira_area
+			has_discovered_area = area:khuzestan_area
+			has_discovered_area = area:kinai_area
+			has_discovered_area = area:kordestan_area
+			has_discovered_area = area:languedoc_area
+			has_discovered_area = area:lazio_area
+			has_discovered_area = area:leon_area
+			has_discovered_area = area:levant_area
+			has_discovered_area = area:liguria_area
+			has_discovered_area = area:lombardy_area
+			has_discovered_area = area:lorraine_area
+			has_discovered_area = area:lower_egypt_area
+			has_discovered_area = area:lyonnais_area
+			has_discovered_area = area:macedonia_area
+			has_discovered_area = area:marmara_area
+			has_discovered_area = area:moldavia_area
+			has_discovered_area = area:moravia_area
+			has_discovered_area = area:morea_area
+			has_discovered_area = area:morocco_area
+			has_discovered_area = area:murcia_area
+			has_discovered_area = area:najd_area
+			has_discovered_area = area:navarre_area
+			has_discovered_area = area:north_alfold_area
+			has_discovered_area = area:north_portugal_area
+			has_discovered_area = area:north_yemen_area
+			has_discovered_area = area:northern_greece_area
+			has_discovered_area = area:orleanais_area
+			has_discovered_area = area:piemonte_area
+			has_discovered_area = area:poitou_area
+			has_discovered_area = area:provence_area
+			has_discovered_area = area:quhestan_area
+			has_discovered_area = area:rhineland_area
+			has_discovered_area = area:sardinia_area
+			has_discovered_area = area:savoy_area
+			has_discovered_area = area:serbia_area
+			has_discovered_area = area:shirvan_area
+			has_discovered_area = area:sicily_area
+			has_discovered_area = area:silesia_area
+			has_discovered_area = area:sistan_area
+			has_discovered_area = area:slavonia_area
+			has_discovered_area = area:slovakia_area
+			has_discovered_area = area:slovenia_area
+			has_discovered_area = area:south_alfold_area
+			has_discovered_area = area:south_portugal_area
+			has_discovered_area = area:south_yemen_area
+			has_discovered_area = area:styria_area
+			has_discovered_area = area:swabia_area
+			has_discovered_area = area:tarim_area
+			has_discovered_area = area:thrace_area
+			has_discovered_area = area:toledo_area
+			has_discovered_area = area:transdanubia_area
+			has_discovered_area = area:transylvania_area
+			has_discovered_area = area:tuscany_area
+			has_discovered_area = area:upper_rhine_area
+			has_discovered_area = area:upper_saxony_area
+			has_discovered_area = area:valencia_area
+			has_discovered_area = area:veneto_area
+			has_discovered_area = area:wallachia_area
+			has_discovered_area = area:west_anatolia_area
+			has_discovered_area = area:western_khorasan_area
+			has_discovered_area = area:western_switzerland_area
+			has_discovered_area = area:yanbei_area
+			has_discovered_area = area:yedisan_area
+			has_discovered_area = area:zhejiang_area
+		}
+	}
+
+	option = {
+		name = just_fruits_discovery.111.a
+		capital = {
+			market = {
+				add_temporary_demand = {
+					type = demand:just_fruits_grapes_found
+					months = 36
+				}
+			}
+		}
+		ai_will_select = { value = 100 }
+	}
+}
+
+just_fruits_discovery.112 = {
+	type = country_event
+	title = just_fruits_discovery.112.title
+	desc = just_fruits_discovery.112.desc
+	outcome = neutral
+	fire_only_once = yes
+	image = "gfx/interface/icons/trade_goods/illustrations/icon_goods_mango.dds"
+
+	trigger = {
+		hidden_trigger = {
+			at_war = no
+		}
+		OR = {
+			has_discovered_area = area:andhra_area
+			has_discovered_area = area:anim_ha_area
+			has_discovered_area = area:assam_area
+			has_discovered_area = area:awadh_area
+			has_discovered_area = area:bengal_area
+			has_discovered_area = area:bhojpur_area
+			has_discovered_area = area:bismarck_area
+			has_discovered_area = area:east_madagascar_area
+			has_discovered_area = area:irrawady_area
+			has_discovered_area = area:karnakassala_area
+			has_discovered_area = area:konkan_area
+			has_discovered_area = area:liangjiang_area
+			has_discovered_area = area:milne_area
+			has_discovered_area = area:mindanao_area
+			has_discovered_area = area:mithila_area
+			has_discovered_area = area:mozambique_area
+			has_discovered_area = area:orissa_area
+			has_discovered_area = area:rajputana_area
+			has_discovered_area = area:rokhilkhand_area
+			has_discovered_area = area:sindh_area
+			has_discovered_area = area:south_borneo_area
+			has_discovered_area = area:tamil_land_area
+			has_discovered_area = area:vidarbha_area
+			has_discovered_area = area:wami_area
+		}
+	}
+
+	option = {
+		name = just_fruits_discovery.112.a
+		capital = {
+			market = {
+				add_temporary_demand = {
+					type = demand:just_fruits_mango_found
+					months = 36
+				}
+			}
+		}
+		ai_will_select = { value = 100 }
+	}
+}
+
+just_fruits_discovery.113 = {
+	type = country_event
+	title = just_fruits_discovery.113.title
+	desc = just_fruits_discovery.113.desc
+	outcome = neutral
+	fire_only_once = yes
+	image = "gfx/interface/icons/trade_goods/illustrations/icon_goods_mediterranean_orchard.dds"
+
+	trigger = {
+		hidden_trigger = {
+			at_war = no
+		}
+		OR = {
+			has_discovered_area = area:algiers_area
+			has_discovered_area = area:atlas_high_plateau
+			has_discovered_area = area:baluchistan_area
+			has_discovered_area = area:catalonia_area
+			has_discovered_area = area:cyrenaica_area
+			has_discovered_area = area:eastern_khorasan_area
+			has_discovered_area = area:fars_area
+			has_discovered_area = area:hedjaz_area
+			has_discovered_area = area:iraq_arabi_area
+			has_discovered_area = area:jazira_area
+			has_discovered_area = area:kerman_area
+			has_discovered_area = area:khwarazm_area
+			has_discovered_area = area:levant_area
+			has_discovered_area = area:lower_egypt_area
+			has_discovered_area = area:morocco_area
+			has_discovered_area = area:najd_area
+			has_discovered_area = area:north_yemen_area
+			has_discovered_area = area:nubia_proper_area
+			has_discovered_area = area:oman_area
+			has_discovered_area = area:sistan_area
+			has_discovered_area = area:south_yemen_area
+			has_discovered_area = area:sus_area
+			has_discovered_area = area:thrace_area
+			has_discovered_area = area:toledo_area
+			has_discovered_area = area:transoxiana_area
+			has_discovered_area = area:upper_egypt_area
+			has_discovered_area = area:valencia_area
+			has_discovered_area = area:west_anatolia_area
+			has_discovered_area = area:western_khorasan_area
+		}
+	}
+
+	option = {
+		name = just_fruits_discovery.113.a
+		capital = {
+			market = {
+				add_temporary_demand = {
+					type = demand:just_fruits_mediterranean_orchard_found
+					months = 36
+				}
+			}
+		}
+		ai_will_select = { value = 100 }
+	}
+}
+
+just_fruits_discovery.114 = {
+	type = country_event
+	title = just_fruits_discovery.114.title
+	desc = just_fruits_discovery.114.desc
+	outcome = neutral
+	fire_only_once = yes
+	image = "gfx/interface/icons/trade_goods/illustrations/icon_goods_pineapple.dds"
+
+	trigger = {
+		hidden_trigger = {
+			at_war = no
+		}
+		OR = {
+			has_discovered_area = area:amazon_area
+			has_discovered_area = area:caly_area
+			has_discovered_area = area:caracas_area
+			has_discovered_area = area:guayana_area
+			has_discovered_area = area:kuskatan_area
+			has_discovered_area = area:michoacan_area
+			has_discovered_area = area:moqoit_area
+			has_discovered_area = area:orinucu_area
+			has_discovered_area = area:pampa_area
+			has_discovered_area = area:panama_area
+			has_discovered_area = area:paraguay_area
+			has_discovered_area = area:parana_area
+			has_discovered_area = area:pindorama_area
+			has_discovered_area = area:puuk_area
+			has_discovered_area = area:quitu_area
+			has_discovered_area = area:sinu_area
+			has_discovered_area = area:suchiimma_area
+			has_discovered_area = area:tochtepec_area
+		}
+	}
+
+	option = {
+		name = just_fruits_discovery.114.a
+		capital = {
+			market = {
+				add_temporary_demand = {
+					type = demand:just_fruits_pineapple_found
+					months = 36
+				}
+			}
+		}
+		ai_will_select = { value = 100 }
+	}
+}
+
+just_fruits_discovery.115 = {
+	type = country_event
+	title = just_fruits_discovery.115.title
+	desc = just_fruits_discovery.115.desc
+	outcome = neutral
+	fire_only_once = yes
+	image = "gfx/interface/icons/trade_goods/illustrations/icon_goods_tamarind.dds"
+
+	trigger = {
+		hidden_trigger = {
+			at_war = no
+		}
+		OR = {
+			has_discovered_area = area:east_madagascar_area
+			has_discovered_area = area:mindanao_area
+			has_discovered_area = area:north_borneo_area
+			has_discovered_area = area:north_madagascar_area
+			has_discovered_area = area:north_sumatra_area
+			has_discovered_area = area:ruvuma_lurio_area
+			has_discovered_area = area:timbuktu_area
+			has_discovered_area = area:west_kongo_area
+		}
+	}
+
+	option = {
+		name = just_fruits_discovery.115.a
+		capital = {
+			market = {
+				add_temporary_demand = {
+					type = demand:just_fruits_tamarind_found
+					months = 36
+				}
+			}
+		}
+		ai_will_select = { value = 100 }
+	}
+}

@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "plannedRgos": [
+    {
+      "id": "africa_orchard",
+      "aliases": {
+        "en": ["safou", "african pear", "baobab", "marula", "african star apple"],
+        "fr": ["safou", "prune africaine", "baobab", "marula"],
+        "de": ["safou", "afrikanische birne", "baobab", "marula"],
+        "es": ["safú", "pera africana", "baobab", "marula"],
+        "pt": ["safú", "pera africana", "baobá", "marula"]
+      }
+    },
+    {
+      "id": "banana",
+      "aliases": {
+        "en": ["banana", "bananas", "plantain", "plantains"],
+        "fr": ["banane", "bananier", "plantain"],
+        "es": ["banana", "plátano", "guineo"],
+        "pt": ["banana", "banana-da-terra", "plátano"]
+      }
+    },
+    {
+      "id": "citrus_orchard",
+      "aliases": {
+        "en": ["citrus", "lemon", "lime", "orange", "mandarin", "tangerine"],
+        "fr": ["agrume", "citron", "orange", "mandarine"],
+        "de": ["zitrus", "zitrone", "orange", "mandarine"],
+        "es": ["cítrico", "limón", "naranja", "mandarina"],
+        "pt": ["cítrico", "limão", "laranja", "tangerina"]
+      }
+    },
+    {
+      "id": "coconut",
+      "aliases": {
+        "en": ["coconut", "coconut palm", "copra"],
+        "fr": ["coco", "cocotier"],
+        "de": ["kokosnuss", "kokospalme"],
+        "es": ["coco", "cocotero"],
+        "pt": ["coco", "coqueiro"]
+      }
+    },
+    {
+      "id": "datepalm",
+      "aliases": {
+        "en": ["date palm", "date palm tree", "dates"],
+        "fr": ["palmier dattier", "datte"],
+        "de": ["dattelpalme", "dattel"],
+        "es": ["palmera datilera", "dátil"],
+        "pt": ["tamareira", "tâmara"]
+      }
+    },
+    {
+      "id": "grapes",
+      "aliases": {
+        "en": ["grape", "grapes", "grape vine", "grapevine"],
+        "fr": ["raisin", "vigne"],
+        "de": ["traube", "weintraube", "weinrebe"],
+        "es": ["uva", "vid"],
+        "pt": ["uva", "videira"]
+      }
+    },
+    {
+      "id": "mango",
+      "aliases": {
+        "en": ["mango", "mangoes", "mango tree"],
+        "fr": ["mangue", "manguier"],
+        "de": ["mango"],
+        "es": ["mango"],
+        "pt": ["manga", "mangueira"]
+      }
+    },
+    {
+      "id": "mediterranean_orchard",
+      "aliases": {
+        "en": ["fig", "fig tree", "pomegranate"],
+        "fr": ["figue", "figuier", "grenade"],
+        "de": ["feige", "feigenbaum", "granatapfel"],
+        "es": ["higo", "higuera", "granada"],
+        "pt": ["figo", "figueira", "romã"]
+      }
+    },
+    {
+      "id": "america_tropical_orchard",
+      "aliases": {
+        "en": ["avocado", "guava", "sapote", "cherimoya"],
+        "fr": ["avocat", "goyave", "sapotille", "chérimole"],
+        "de": ["avocado", "guave", "sapote", "cherimoya"],
+        "es": ["aguacate", "guayaba", "zapote", "chirimoya"],
+        "pt": ["abacate", "goiaba", "sapoti", "cherimoia"]
+      }
+    },
+    {
+      "id": "america_temperate_orchard",
+      "aliases": {
+        "en": ["pawpaw", "american persimmon", "native plum", "crabapple", "hickory"],
+        "fr": ["asiminier", "plaqueminier de Virginie", "prunier indigène"],
+        "de": ["Pawpaw", "amerikanische Persimone", "Wildpflaume"],
+        "es": ["pawpaw", "caqui americano", "ciruela nativa"],
+        "pt": ["pawpaw", "caqui-americano", "ameixa nativa"]
+      }
+    },
+    {
+      "id": "asia_tropical_orchard",
+      "aliases": {
+        "en": ["jackfruit", "breadfruit", "durian", "rambutan", "mangosteen"],
+        "fr": ["jacquier", "fruit à pain", "durian", "ramboutan", "mangoustan"],
+        "de": ["jackfrucht", "brotfrucht", "durian", "rambutan", "mangostan"],
+        "es": ["yaca", "fruta del pan", "durian", "rambután", "mangostán"],
+        "pt": ["jaca", "fruta-pão", "durião", "rambutão", "mangostão"]
+      }
+    },
+    {
+      "id": "pineapple",
+      "aliases": {
+        "en": ["pineapple", "pineapples", "ananas"],
+        "fr": ["ananas"],
+        "de": ["ananas"],
+        "es": ["piña", "ananá"],
+        "pt": ["abacaxi", "ananás"]
+      }
+    },
+    {
+      "id": "eurasia_stonefruit_orchard",
+      "aliases": {
+        "en": ["plum", "peach", "cherry", "apricot"],
+        "fr": ["prune", "pêche", "cerise", "abricot"],
+        "de": ["pflaume", "pfirsich", "kirsche", "aprikose"],
+        "es": ["ciruela", "melocotón", "durazno", "cereza", "albaricoque"],
+        "pt": ["ameixa", "pêssego", "cereja", "damasco"]
+      }
+    },
+    {
+      "id": "tamarind",
+      "aliases": {
+        "en": ["tamarind", "tamarind tree"],
+        "fr": ["tamarin", "tamarinier"],
+        "de": ["tamarinde", "tamarindenbaum"],
+        "es": ["tamarindo"],
+        "pt": ["tamarindo", "tamarindeiro"]
+      }
+    },
+    {
+      "id": "eurasia_temperate_orchard",
+      "aliases": {
+        "en": ["apple", "pear", "quince"],
+        "fr": ["pomme", "poire", "coing"],
+        "de": ["apfel", "birne", "quitte"],
+        "es": ["manzana", "pera", "membrillo"],
+        "pt": ["maçã", "pera", "marmelo"]
+      }
+    }
+  ],
+  "availableRgoAliases": [
+    {
+      "id": "cocoa",
+      "aliases": {
+        "en": ["cacao", "cocoa"],
+        "fr": ["cacao"],
+        "es": ["cacao"],
+        "pt": ["cacau"]
+      }
+    },
+    {
+      "id": "chili",
+      "aliases": {
+        "en": ["chile", "chili pepper", "chilli"],
+        "fr": ["piment"],
+        "es": ["chile", "ají"],
+        "pt": ["pimenta"]
+      }
+    },
+    {
+      "id": "palmoil",
+      "aliases": {
+        "en": ["oil palm", "palm oil"],
+        "fr": ["palmier à huile"],
+        "es": ["palma aceitera", "aceite de palma"],
+        "pt": ["dendê", "óleo de palma"]
+      }
+    },
+    {
+      "id": "bisons",
+      "aliases": {
+        "en": ["bison", "american bison", "buffalo"],
+        "fr": ["bison d'amérique"],
+        "es": ["bisonte americano"],
+        "pt": ["bisão-americano"]
+      }
+    }
+  ]
+}

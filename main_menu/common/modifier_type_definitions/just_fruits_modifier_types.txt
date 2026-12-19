@@ -1,0 +1,1049 @@
+﻿can_extract_africa_orchard={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_exports_of_africa_orchard={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_imports_of_africa_orchard={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_africa_orchard_output_modifier={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_africa_orchard_output_modifier={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_africa_orchard_pop_demand={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+africa_orchard_impacts_inflation={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+africa_orchard_used_for_minting={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_africa_orchard_establishment_speed={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_africa_orchard_establishment_speed={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+can_extract_america_temperate_orchard={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_exports_of_america_temperate_orchard={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_imports_of_america_temperate_orchard={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_america_temperate_orchard_output_modifier={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_america_temperate_orchard_output_modifier={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_america_temperate_orchard_pop_demand={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+america_temperate_orchard_impacts_inflation={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+america_temperate_orchard_used_for_minting={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_america_temperate_orchard_establishment_speed={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_america_temperate_orchard_establishment_speed={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+can_extract_america_tropical_orchard={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_exports_of_america_tropical_orchard={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_imports_of_america_tropical_orchard={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_america_tropical_orchard_output_modifier={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_america_tropical_orchard_output_modifier={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_america_tropical_orchard_pop_demand={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+america_tropical_orchard_impacts_inflation={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+america_tropical_orchard_used_for_minting={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_america_tropical_orchard_establishment_speed={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_america_tropical_orchard_establishment_speed={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+can_extract_asia_tropical_orchard={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_exports_of_asia_tropical_orchard={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_imports_of_asia_tropical_orchard={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_asia_tropical_orchard_output_modifier={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_asia_tropical_orchard_output_modifier={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_asia_tropical_orchard_pop_demand={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+asia_tropical_orchard_impacts_inflation={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+asia_tropical_orchard_used_for_minting={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_asia_tropical_orchard_establishment_speed={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_asia_tropical_orchard_establishment_speed={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+can_extract_banana={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_exports_of_banana={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_imports_of_banana={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_banana_output_modifier={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_banana_output_modifier={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_banana_pop_demand={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+banana_impacts_inflation={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+banana_used_for_minting={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_banana_establishment_speed={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_banana_establishment_speed={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+can_extract_citrus_orchard={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_exports_of_citrus_orchard={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_imports_of_citrus_orchard={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_citrus_orchard_output_modifier={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_citrus_orchard_output_modifier={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_citrus_orchard_pop_demand={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+citrus_orchard_impacts_inflation={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+citrus_orchard_used_for_minting={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_citrus_orchard_establishment_speed={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_citrus_orchard_establishment_speed={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+can_extract_coconut={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_exports_of_coconut={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_imports_of_coconut={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_coconut_output_modifier={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_coconut_output_modifier={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_coconut_pop_demand={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+coconut_impacts_inflation={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+coconut_used_for_minting={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_coconut_establishment_speed={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_coconut_establishment_speed={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+can_extract_datepalm={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_exports_of_datepalm={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_imports_of_datepalm={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_datepalm_output_modifier={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_datepalm_output_modifier={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_datepalm_pop_demand={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+datepalm_impacts_inflation={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+datepalm_used_for_minting={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_datepalm_establishment_speed={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_datepalm_establishment_speed={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+can_extract_eurasia_stonefruit_orchard={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_exports_of_eurasia_stonefruit_orchard={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_imports_of_eurasia_stonefruit_orchard={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_eurasia_stonefruit_orchard_output_modifier={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_eurasia_stonefruit_orchard_output_modifier={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_eurasia_stonefruit_orchard_pop_demand={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+eurasia_stonefruit_orchard_impacts_inflation={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+eurasia_stonefruit_orchard_used_for_minting={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_eurasia_stonefruit_orchard_establishment_speed={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_eurasia_stonefruit_orchard_establishment_speed={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+can_extract_eurasia_temperate_orchard={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_exports_of_eurasia_temperate_orchard={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_imports_of_eurasia_temperate_orchard={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_eurasia_temperate_orchard_output_modifier={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_eurasia_temperate_orchard_output_modifier={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_eurasia_temperate_orchard_pop_demand={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+eurasia_temperate_orchard_impacts_inflation={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+eurasia_temperate_orchard_used_for_minting={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_eurasia_temperate_orchard_establishment_speed={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_eurasia_temperate_orchard_establishment_speed={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+can_extract_grapes={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_exports_of_grapes={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_imports_of_grapes={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_grapes_output_modifier={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_grapes_output_modifier={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_grapes_pop_demand={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+grapes_impacts_inflation={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+grapes_used_for_minting={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_grapes_establishment_speed={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_grapes_establishment_speed={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+can_extract_mango={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_exports_of_mango={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_imports_of_mango={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_mango_output_modifier={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_mango_output_modifier={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_mango_pop_demand={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+mango_impacts_inflation={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+mango_used_for_minting={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_mango_establishment_speed={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_mango_establishment_speed={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+can_extract_mediterranean_orchard={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_exports_of_mediterranean_orchard={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_imports_of_mediterranean_orchard={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_mediterranean_orchard_output_modifier={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_mediterranean_orchard_output_modifier={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_mediterranean_orchard_pop_demand={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+mediterranean_orchard_impacts_inflation={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+mediterranean_orchard_used_for_minting={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_mediterranean_orchard_establishment_speed={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_mediterranean_orchard_establishment_speed={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+can_extract_pineapple={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_exports_of_pineapple={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_imports_of_pineapple={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_pineapple_output_modifier={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_pineapple_output_modifier={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_pineapple_pop_demand={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+pineapple_impacts_inflation={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+pineapple_used_for_minting={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_pineapple_establishment_speed={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_pineapple_establishment_speed={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+can_extract_tamarind={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_exports_of_tamarind={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+ban_imports_of_tamarind={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_tamarind_output_modifier={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_tamarind_output_modifier={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_tamarind_pop_demand={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+tamarind_impacts_inflation={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+tamarind_used_for_minting={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_tamarind_establishment_speed={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_tamarind_establishment_speed={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
