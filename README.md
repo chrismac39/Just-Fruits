@@ -2,13 +2,13 @@
 
 This is the source repository for the EU5 mod **RGO Expansion - Fruits**.
 It contains synthesis-specific artwork, design notes, and Workshop materials.
-Phase 1 is implemented as a standalone RGO-placement overlay: it defines the
-approved fruit and orchard goods and applies 961 location assignments at game
-start: 759 reviewed assignments, 18 additional location overrides, and 184
-effective Wine-to-Grapes conversions. Three reviewed proposals are explicitly
-superseded by user-directed assignments. Phase 2's buildings, production
-methods, wineries, and economic balancing remain proposals and are not
-required for this playtest build. Vanilla `fruit` remains defined for
+Phase 1 is complete. The standalone RGO-placement overlay defines the approved
+fruit and orchard goods and applies 961 location assignments at game start:
+759 reviewed assignments, 18 additional location overrides, and 184 effective
+Wine-to-Grapes conversions. Its in-game behavior has been confirmed in a
+playtest. Three reviewed proposals are explicitly superseded by user-directed
+assignments. Phase 2's buildings, production methods, wineries, and economic
+balancing remain proposals and are not required for Phase 1. Vanilla `fruit` remains defined for
 compatibility, but its direct and population demand are disabled. The four
 vanilla event baskets replace generic Fruit with Just Fruits goods, and
 Lancaster's Madagascar production check recognizes the current Just Fruits
@@ -22,10 +22,10 @@ and production methods may represent cultivation and labor choices without
 proliferating individual fruit commodities. These mechanics are proposals
 requiring EU5 validation and phased design, not implemented features.
 
-The mod will be released in two phases. **Phase 1** is a straightforward RGO
-placement release. **Phase 2** will implement the broader agricultural system,
-including its buildings and production methods. Phase 2 mechanics are not
-required for the Phase 1 release.
+The mod is organized in two phases. **Phase 1**, the straightforward RGO
+placement release, is complete. **Phase 2** will implement the broader
+agricultural system, including its buildings and production methods; those
+mechanics remain separate from the completed Phase 1 release.
 
 The planned playset is more vanilla-friendly: vanilla EU5 remains the map
 baseline, with Historical RGOs - Global and Just Goods. For a fruit-free

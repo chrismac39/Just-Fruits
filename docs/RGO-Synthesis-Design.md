@@ -2,19 +2,24 @@
 
 ## Status and scope
 
-This document records the Phase 1 design currently described in the RGO
-Synthesis Workshop draft, together with implementation status and the
-remaining compatibility and production-chain questions. The approved Phase 1
-goods and location assignments are implemented in the standalone playtest
-overlay; runtime behavior and economic balance still require in-game testing.
+This document records the Phase 1 design described in the RGO Synthesis
+Workshop draft, its implementation status, and the remaining compatibility and
+production-chain questions. The approved Phase 1 goods and location
+assignments are implemented in the standalone overlay. The in-game playtest
+exposed a startup-order collision at Qalyub: Just Goods' Limestone setter ran
+after the regular Just Fruits Citrus assignment. The generated package now
+reapplies every Just Fruits RGO that conflicts with an installed Just Goods
+startup setter through a post-lobby finalizer. Verify this behavior in a fresh
+campaign before closing the runtime issue. Phase 1 implementation is complete;
+broader economic balancing remains outside its scope.
 
 ## Release phases
 
-The mod will be released in two phases:
+The mod is organized in two phases:
 
-1. **Phase 1 — Simple RGO placement.** Establish the planned RGO categories
-   and their geographic placement. This release is deliberately limited to
-   the RGO-placement work; it does not depend on the agricultural buildings,
+1. **Phase 1 — Simple RGO placement (complete).** Establish the planned RGO
+   categories and their geographic placement. This release is deliberately
+   limited to RGO placement; it does not depend on the agricultural buildings,
    production methods, or crop-development mechanics proposed below.
 2. **Phase 2 — Agricultural systems.** Implement the broader agricultural
    system, including buildings and production methods for development,
@@ -351,6 +356,7 @@ Just Fruits. The current build was checked against installed EU5 1.4.10,
 Historical RGOs - Global 1.4, and Just Goods 1.1.0 sources. Just Fruits uses
 startup overrides rather than replacing location templates and should load
 after Just Goods. Fresh-campaign behavior still needs a local EU5 playtest.
+The Phase 1 fresh-campaign behavior was confirmed in the in-game playtest.
 Just Fruits takes Fruits Expanded's place, and Fruits Expanded should not be
 required or included in this playset.
 

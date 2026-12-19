@@ -25,6 +25,7 @@ import {
   resolveMadagascarFruitGoods,
   resolveFruitDiscoveryAreas,
   resolveEffectiveRgoLocations,
+  resolvePostLobbyRgoOverrides,
 } from "../scripts/build-mod.js";
 
 const rootDirectory = path.resolve(
@@ -474,7 +475,7 @@ test("Nile Delta startup modifiers replace Fruit with Citrus and Xeric bonuses",
   const effects = renderNileDeltaModifierEffects();
   const onActions = renderOnActions([
     { locationId: "sample", good: "grapes" },
-  ]);
+  ], []);
   const locations = [
     ...effects.matchAll(/^\tlocation:([a-z0-9_]+) = \{/gm),
   ].map((match) => match[1]);
@@ -499,6 +500,40 @@ test("Nile Delta startup modifiers replace Fruit with Citrus and Xeric bonuses",
   assert.match(
     onActions,
     /just_fruits_replace_nile_delta_fruit_modifiers = yes/,
+  );
+});
+
+test("Just Goods RGO conflicts are finalized after startup callbacks", () => {
+  const assignments = [
+    { locationId: "qalyub", good: "citrus_orchard" },
+    { locationId: "sabu", good: "banana" },
+    { locationId: "unchanged", good: "grapes" },
+    { locationId: "no_upstream_setter", good: "mango" },
+  ];
+  const justGoodsAssignments = new Map([
+    ["qalyub", "limestone"],
+    ["sabu", "fish"],
+    ["unchanged", "grapes"],
+  ]);
+  const postLobbyOverrides = resolvePostLobbyRgoOverrides(
+    assignments,
+    justGoodsAssignments,
+  );
+
+  assert.deepEqual(postLobbyOverrides, [
+    { locationId: "qalyub", good: "citrus_orchard" },
+    { locationId: "sabu", good: "banana" },
+  ]);
+
+  const onActions = renderOnActions(assignments, postLobbyOverrides);
+
+  assert.match(
+    onActions,
+    /on_game_started_after_lobby = \{\s+on_actions = \{\s+just_fruits_finalize_startup_rgo_overrides/s,
+  );
+  assert.match(
+    onActions,
+    /just_fruits_finalize_startup_rgo_overrides = \{\s+effect = \{\s+location:qalyub = \{\s+change_raw_material = goods:citrus_orchard\s+\}\s+location:sabu = \{\s+change_raw_material = goods:banana/s,
   );
 });
 

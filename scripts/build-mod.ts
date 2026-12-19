@@ -45,6 +45,11 @@ interface CheeseBaseline {
   popDemandWeight: number;
 }
 
+interface RgoAssignment {
+  locationId: string;
+  good: string;
+}
+
 type AgeDemandCurve = [number, number, number, number, number, number];
 
 const ageIds = [
@@ -88,7 +93,8 @@ interface BuildInput {
   goods: PhaseOneGood[];
   localizationFiles: Map<string, string>;
   cheeseBaseline: CheeseBaseline;
-  assignments: Array<{ locationId: string; good: string }>;
+  assignments: RgoAssignment[];
+  postLobbyRgoOverrides: RgoAssignment[];
   fruitDiscoveryAreas: Map<string, string[]>;
   vanillaFruitBlock: string;
   lancasterEventOverride: string;
@@ -365,6 +371,23 @@ export function resolveEffectiveRgoLocations(
     .filter(([, assignedGood]) => assignedGood === good)
     .map(([locationId]) => locationId)
     .sort();
+}
+
+export function resolvePostLobbyRgoOverrides(
+  assignments: readonly RgoAssignment[],
+  justGoodsStartupAssignments: ReadonlyMap<string, string>,
+): RgoAssignment[] {
+  return assignments
+    .filter((assignment) => {
+      const justGoodsGood = justGoodsStartupAssignments.get(
+        assignment.locationId,
+      );
+      return justGoodsGood !== undefined && justGoodsGood !== assignment.good;
+    })
+    .map(({ locationId, good }) => ({ locationId, good }))
+    .sort((first, second) =>
+      first.locationId.localeCompare(second.locationId),
+    );
 }
 
 async function readTopLevelIdsFromDirectory(
@@ -1246,6 +1269,10 @@ async function loadBuildInput(): Promise<BuildInput> {
     justGoodsRgoAssignments,
     decisions.wineToGrapes.sourceGood,
   );
+  const postLobbyRgoOverrides = resolvePostLobbyRgoOverrides(
+    assignments,
+    justGoodsRgoAssignments,
+  );
   assertSameIds(
     decisions.wineToGrapes.locations,
     effectiveWineLocations,
@@ -1352,6 +1379,7 @@ async function loadBuildInput(): Promise<BuildInput> {
     localizationFiles,
     cheeseBaseline,
     assignments,
+    postLobbyRgoOverrides,
     fruitDiscoveryAreas,
     vanillaFruitBlock,
     lancasterEventOverride,
@@ -1719,19 +1747,42 @@ export function renderNileDeltaModifierEffects(): string {
 `;
 }
 
-export function renderOnActions(assignments: BuildInput["assignments"]): string {
+export function renderOnActions(
+  assignments: BuildInput["assignments"],
+  postLobbyRgoOverrides: BuildInput["postLobbyRgoOverrides"],
+): string {
   const effectCalls = [
     ...[...new Set(assignments.map((assignment) => assignment.good))]
       .sort()
       .map((good) => `\t\tjust_fruits_assign_${good} = yes`),
     "\t\tjust_fruits_replace_nile_delta_fruit_modifiers = yes",
   ].join("\n");
+  const postLobbyRgoFinalizer = postLobbyRgoOverrides.length > 0
+    ? [
+        "on_game_started_after_lobby = {",
+        "\ton_actions = {",
+        "\t\tjust_fruits_finalize_startup_rgo_overrides",
+        "\t}",
+        "}",
+        "",
+        "just_fruits_finalize_startup_rgo_overrides = {",
+        "\teffect = {",
+        ...postLobbyRgoOverrides.map(
+          ({ locationId, good }) =>
+            `\t\tlocation:${locationId} = {\n\t\t\tchange_raw_material = goods:${good}\n\t\t}`,
+        ),
+        "\t}",
+        "}",
+      ]
+    : [];
   return [
     "on_game_start = {",
     "\ton_actions = {",
     "\t\tjust_fruits_apply_starting_rgos",
     "\t}",
     "}",
+    "",
+    ...postLobbyRgoFinalizer,
     "",
     "just_fruits_apply_starting_rgos = {",
     "\teffect = {",
@@ -1790,7 +1841,7 @@ function generatedTextFiles(input: BuildInput): Map<string, string> {
     ],
     [
       "in_game/common/on_action/just_fruits_on_actions.txt",
-      renderOnActions(input.assignments),
+      renderOnActions(input.assignments, input.postLobbyRgoOverrides),
     ],
     [
       "in_game/common/scripted_effects/just_fruits_rgo_effects.txt",

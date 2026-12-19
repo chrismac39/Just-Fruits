@@ -4,6 +4,20 @@
 	}
 }
 
+on_game_started_after_lobby = {
+	on_actions = {
+		just_fruits_finalize_startup_rgo_overrides
+	}
+}
+
+just_fruits_finalize_startup_rgo_overrides = {
+	effect = {
+		location:qalyub = {
+			change_raw_material = goods:citrus_orchard
+		}
+	}
+}
+
 just_fruits_apply_starting_rgos = {
 	effect = {
 		just_fruits_assign_africa_orchard = yes

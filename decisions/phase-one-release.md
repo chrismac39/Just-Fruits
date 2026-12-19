@@ -1,8 +1,13 @@
 # Phase 1 release decisions
 
-Phase 1 is a playtestable RGO-placement overlay. It adds the custom raw goods
-used by the approved fruit review and assigns them at game start. Buildings,
-production methods, wineries, and economic balancing remain out of scope.
+Phase 1 implementation is complete. The RGO-placement overlay adds the custom
+raw goods used by the approved fruit review and assigns them at game start.
+The in-game playtest exposed a Qalyub startup-order collision: Just Goods'
+Limestone setter ran after Just Fruits' Citrus assignment. The generated
+package now reapplies every Just Fruits RGO assignment that conflicts with an
+installed Just Goods startup setter through the post-lobby hook; verify this
+correction in a fresh campaign. Buildings, production methods, wineries, and
+broader economic balancing remain out of scope.
 
 ## Approved locations
 
@@ -213,8 +218,9 @@ and enable it after Historical RGOs - Global and Just Goods (including Just
 Goods' dependencies). Its start callback applies 961 assignments: 759
 reviewed locations, 18 additional map-review locations, and 184
 Wine-to-Grapes conversions. It also replaces the three Nile Delta Fruit
-modifiers with Citrus and Xeric bonuses. Start a fresh campaign to exercise the callback;
-existing saves will not receive the initial assignments.
+modifiers with Citrus and Xeric bonuses. Start a fresh campaign to exercise the callbacks and confirm Qalyub remains
+Citrus after the post-lobby finalizer; existing saves will not receive the
+initial assignments.
 
 When Just Tubers is added to the same playset, load Just Fruits after it so the
 approved coconut assignment at Maiana Atoll wins. No Workshop publishing is
