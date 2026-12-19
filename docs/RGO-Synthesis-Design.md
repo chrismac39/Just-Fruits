@@ -9,9 +9,11 @@ assignments are implemented in the standalone overlay. The in-game playtest
 exposed a startup-order collision at Qalyub: Just Goods' Limestone setter ran
 after the regular Just Fruits Citrus assignment. The generated package now
 reapplies every Just Fruits RGO that conflicts with an installed Just Goods
-startup setter through a post-lobby finalizer. Verify this behavior in a fresh
-campaign before closing the runtime issue. Phase 1 implementation is complete;
-broader economic balancing remains outside its scope.
+startup setter through a post-lobby finalizer. A fresh-campaign playtest
+confirmed the fix: Qalyub shows the upstream Limestone on the country-selection
+screen, then switches to Citrus after the campaign starts. Phase 1
+implementation is complete; broader economic balancing remains outside its
+scope.
 
 ## Release phases
 
@@ -101,6 +103,15 @@ commodity. A standalone crop RGO remains appropriate only when its historical
 economic significance, cultivation requirements, or geographic diffusion
 cannot be adequately represented by a regional orchard, secondary cultivation,
 production method, or advance.
+
+### Selective location-specific RGO modifiers
+
+Just Goods provides precedent for adding location modifiers to selected RGO
+sites. A future Just Fruits flavor pass may do the same where historical,
+ecological, or gameplay evidence supports a distinct local advantage. These
+bonuses are optional and should not be added to every fruit location for
+parity; each should have a clear rationale and be balance-checked in game.
+The existing Nile Delta modifier remains the Phase 1 implementation.
 
 Distinctive crops such as mangoes, bananas, pineapples, coconuts, dates, and
 grapes remain candidates for standalone RGOs where supported by historical
@@ -355,8 +366,8 @@ requires Community Mod Framework, making CMF a transitive dependency of
 Just Fruits. The current build was checked against installed EU5 1.4.10,
 Historical RGOs - Global 1.4, and Just Goods 1.1.0 sources. Just Fruits uses
 startup overrides rather than replacing location templates and should load
-after Just Goods. Fresh-campaign behavior still needs a local EU5 playtest.
-The Phase 1 fresh-campaign behavior was confirmed in the in-game playtest.
+after Just Goods. Fresh-campaign behavior, including the post-lobby Qalyub
+override, was confirmed in the in-game playtest.
 Just Fruits takes Fruits Expanded's place, and Fruits Expanded should not be
 required or included in this playset.
 

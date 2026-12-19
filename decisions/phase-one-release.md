@@ -5,9 +5,11 @@ raw goods used by the approved fruit review and assigns them at game start.
 The in-game playtest exposed a Qalyub startup-order collision: Just Goods'
 Limestone setter ran after Just Fruits' Citrus assignment. The generated
 package now reapplies every Just Fruits RGO assignment that conflicts with an
-installed Just Goods startup setter through the post-lobby hook; verify this
-correction in a fresh campaign. Buildings, production methods, wineries, and
-broader economic balancing remain out of scope.
+installed Just Goods startup setter through the post-lobby hook. A fresh
+campaign confirmed the correction: Qalyub shows Limestone on the
+country-selection screen, then switches to Citrus after the campaign starts.
+Buildings, production methods, wineries, and broader economic balancing
+remain out of scope.
 
 ## Approved locations
 
@@ -51,7 +53,9 @@ Wine-to-Grapes conversions:
 
   Just Goods 1.1.0 has no startup setter for the 17 locations other than
   Qalyub. Qalyub's effective input is `limestone` from a Just Goods startup
-  setter; the Global map template's `beeswax` assignment is superseded.
+  setter; the Global map template's `beeswax` assignment is superseded. The
+  country-selection screen shows Limestone before the post-lobby finalizer
+  switches Qalyub to Citrus after the campaign starts.
 - Thirteen proposals inside the generated fruit inventory are replaced by
   explicit user decisions in the maintained configuration: Corfu changes
   from Grapes to Citrus, Kharibta from Date Palm to Citrus, El Alamein from
@@ -218,9 +222,10 @@ and enable it after Historical RGOs - Global and Just Goods (including Just
 Goods' dependencies). Its start callback applies 961 assignments: 759
 reviewed locations, 18 additional map-review locations, and 184
 Wine-to-Grapes conversions. It also replaces the three Nile Delta Fruit
-modifiers with Citrus and Xeric bonuses. Start a fresh campaign to exercise the callbacks and confirm Qalyub remains
-Citrus after the post-lobby finalizer; existing saves will not receive the
-initial assignments.
+modifiers with Citrus and Xeric bonuses. Start a fresh campaign to exercise
+the callbacks; the country-selection screen may show upstream Limestone at
+Qalyub, which should switch to Citrus after the campaign starts. Existing
+saves will not receive the initial assignments.
 
 When Just Tubers is added to the same playset, load Just Fruits after it so the
 approved coconut assignment at Maiana Atoll wins. No Workshop publishing is
