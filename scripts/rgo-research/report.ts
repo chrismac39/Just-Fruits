@@ -13,7 +13,7 @@ function markdownCell(value: string): string {
 
 function preferenceLabel(rank: number): string {
   if (rank === 1) {
-    return "Planned Just Fruits RGO";
+    return "Planned RGO Expansion fruit or tuber";
   }
   if (rank === 2) {
     return "Food-producing vanilla/Just Goods RGO";

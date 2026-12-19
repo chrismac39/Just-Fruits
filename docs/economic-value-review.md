@@ -1,13 +1,14 @@
-# Fruit Goods Economic-Value Review
+# Fruit and Tuber Goods Economic-Value Review
 
-This review compares food value, default market price, transport cost, and
-wealth-impact threshold in the installed EU5 vanilla definitions, installed
-Just Goods Cheese definition, and current Just Fruits generated goods.
+This review compares food value, default market price, transport cost, demand,
+market-availability gates, and wealth-impact thresholds in the installed EU5
+vanilla definitions, installed Just Goods Cheese definition, and current RGO
+Expansion goods.
 
 “Base price” below means `default_market_price` in the goods definition. The
 actual market price may vary. “Not specified” means the field is absent from
 that good's definition; this review does not infer a runtime default. “None”
-marks Just Fruits rows where the threshold is intentionally omitted.
+marks fruit and orchard rows where the threshold is intentionally omitted.
 
 | Good | Food value | Base price | Transport cost | Wealth threshold |
 |---|---:|---:|---:|---:|
@@ -21,17 +22,17 @@ marks Just Fruits rows where the threshold is intentionally omitted.
 | Just Goods Cheese | 4 | 2.5 | 1 | 0.75 |
 | Just Goods Cinnamon | Not specified | 5 | 0.5 | 1.1 |
 | Afrotropic | 4 | 1 | 1 | None |
-| Nearctic | 4 | 1 | 2 | None |
-| Neotropic | 4 | 3 | 2 | 0.75 |
-| Paleotropic | 4 | 3 | 2 | 0.75 |
-| Banana | 4 | 3 | 2 | 0.75 |
-| Citrus | 4 | 4 | 2 | 0.75 |
+| Nearctic | 4 | 1 | 1 | None |
+| Neotropic | 4 | 3 | 1 | 0.75 |
+| Paleotropic | 4 | 3 | 1 | 0.75 |
+| Banana | 4 | 3 | 1 | 0.75 |
+| Citrus | 4 | 4 | 1 | 0.75 |
 | Coconut | 4 | 2 | 1 | None |
-| Dates | 4 | 3 | 2 | 0.75 |
-| Drupes | 4 | 1 | 2 | None |
-| Palearctic | 4 | 1 | 2 | None |
+| Dates | 4 | 3 | 1 | 0.75 |
+| Drupes | 4 | 1 | 1 | None |
+| Palearctic | 4 | 1 | 1 | None |
 | Grapes | 4 | 2 | 1 | None |
-| Mango | 4 | 4 | 2 | 0.75 |
+| Mango | 4 | 4 | 1 | 0.75 |
 | Xeric | 4 | 3 | 1 | 0.75 |
 | Pineapple | 4 | 4 | 1 | 0.75 |
 | Tamarind | 4 | 3 | 1 | 0.75 |
@@ -39,14 +40,12 @@ marks Just Fruits rows where the threshold is intentionally omitted.
 
 ## Findings
 
-- All 15 Just Fruits goods match Cheese on food value. Each has an explicit
+- All 15 RGO Expansion fruit and orchard goods match Cheese on food value. Each has an explicit
   crop-specific base price; none remains at Cheese's base price of 2.5.
 - The nine goods priced at 3 or higher have wealth-impact threshold 0.75.
   The six goods priced below 3 omit the wealth-impact threshold entirely.
-- Neotropic, Paleotropic, Nearctic, Palearctic, Drupes, Banana, Citrus, Dates,
-  and Mango use transport cost 2, matching vanilla Fruit.
-- Afrotropic, Coconut, Grapes, Xeric, Pineapple, and
-  Tamarind use transport cost 1.
+- All 15 RGO Expansion fruit and orchard goods use transport cost 1, matching
+  the Just Goods Cheese baseline. Vanilla Fruit remains at transport cost 2.
 - Afrotropic, Nearctic, Palearctic, and Drupes use a base price of 1, matching
   vanilla Fruit.
 - Coconut and Grapes use a base price of 2.
@@ -75,10 +74,41 @@ marks Just Fruits rows where the threshold is intentionally omitted.
   produce goods such as beer or wine. The name does not indicate a second
   Honey output.
 
+## Tuber baseline comparison
+
+“Sturdy Grains” is the vanilla `millet` good. “All demand” reports the good's
+`demand_add = { all = ... }`; “Not specified” means the field is absent rather
+than assuming a zero runtime value.
+
+| Good | Food value | Base price | Transport cost | All demand | Upper demand multiplier | Wealth threshold | Market gate |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Vanilla Wheat | 8 | 1 | Not specified | 0.001 | 2.5 | Not specified | Not specified |
+| Vanilla Sturdy Grains (`millet`) | 5 | 1 | Not specified | 0.002 | 2 | Not specified | Yes |
+| Vanilla Legumes | 5 | 1 | 2 | 0.001 | 2 | Not specified | Yes |
+| Vanilla Potato | 8 | 1 | Not specified | 0.001 | 2 | Not specified | Not specified |
+| Cassava | 8 | 1 | Not specified | 0.001 | 2 | Not specified | Yes |
+| Sweet Potato | 8 | 1 | Not specified | 0.001 | 2 | Not specified | Yes |
+| Taro | 8 | 1 | Not specified | 0.001 | 2 | Not specified | Yes |
+
+Wheat also adds demand for peasants (0.002), laborers (0.0015), and soldiers
+(0.0015), and has Europe and climate demand modifiers. Sturdy Grains suppresses
+tribesmen demand and has a South Asia demand modifier of 1.2; Legumes
+suppresses tribesmen demand. The three tubers follow Potato's food, price, and
+base demand, but add a market-availability gate that vanilla Potato does not
+specify. None of these seven goods defines a wealth-impact threshold.
+
+The tubers currently inherit Potato's location-potential block as well as its
+economic baseline. That block excludes tropical climates; review it separately
+from these economic values before treating tropical tuber locations as
+production-capable.
+
 ## Sources
 
 - Installed EU5 vanilla: `game/in_game/common/goods/03_food.txt`
-  (Wheat, Legumes, Fruit, and Beeswax definitions).
+  (Wheat, Sturdy Grains/`millet`, Legumes, Potato, Fruit, and Beeswax
+  definitions).
+- Installed EU5 vanilla localization:
+  `game/main_menu/localization/english/goods_l_english.yml` (`millet` name).
 - Installed EU5 vanilla: `game/in_game/common/goods/01_plantation_goods.txt`
   (Tobacco definition).
 - Installed EU5 vanilla: `game/in_game/common/goods/00_raw_materials.txt`
@@ -87,9 +117,10 @@ marks Just Fruits rows where the threshold is intentionally omitted.
   `in_game/common/goods/just_cheese_produced_goods.txt`.
 - Installed Just Goods, Workshop item `3785316314`:
   `in_game/common/goods/just_spices_produced_goods.txt` (Cinnamon definition).
-- Current Just Fruits output:
-  `dist/just_fruits/in_game/common/goods/just_fruits_goods.txt`; source
-  inventory: `config/phase-one-rgo-goods.json`.
+- Current RGO Expansion output:
+  `dist/rgo_expansion/in_game/common/goods/just_fruits_goods.txt`; source
+  inventory: `config/phase-one-rgo-goods.json` (tuber rows use the Potato
+  baseline).
 - Installed EU5 vanilla:
   `game/in_game/common/building_types/production_beer.txt` and
   `production_wine.txt` (building production methods and outputs).

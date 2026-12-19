@@ -1,5 +1,5 @@
 {
-  "name": "just-fruits",
+  "name": "rgo-expansion",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -8,7 +8,9 @@
     "rgo:research": "tsx scripts/rgo-research/cli.ts",
     "rgo:research:index": "tsx scripts/rgo-research/build-admin-scale-index.ts",
     "build:mod": "tsx scripts/build-mod.ts",
+    "build:mod:tuber-preview": "tsx scripts/build-mod.ts --preview-tuber-handoffs",
     "validate:mod": "tsx scripts/build-mod.ts --check",
+    "validate:mod:tuber-preview": "tsx scripts/build-mod.ts --check --preview-tuber-handoffs",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts"
   },

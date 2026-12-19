@@ -13,6 +13,7 @@ import { addGrokipediaEvidence } from "../scripts/rgo-research/grokipedia.js";
 import {
   parseFruitReviewDecisions,
   parseFruitReviewLocations,
+  parseTuberReviewLocations,
   parseLocationInput,
   parseResolutionReviewCsv,
   parseResolutionFile,
@@ -105,6 +106,32 @@ test("Just Fruits inventory parser reads all 769 unique fruit locations", async 
   assert.equal(new Set(locations.map((location) => location.id)).size, 769);
   assert.ok(locations.every((location) => location.englishName.length > 0));
   assert.ok(locations[0].context.includes("EU5 start date: 1337"));
+});
+
+test("tuber inventory parser reads all eleven provisional locations", async () => {
+  const markdown = await readFile(
+    path.join(rootDirectory, "decisions", "tuber-location-review.md"),
+    "utf8",
+  );
+  const locations = parseTuberReviewLocations(markdown);
+  assert.deepEqual(
+    locations.map((location) => location.id),
+    [
+      "biobio",
+      "sachchaa_mukku",
+      "lages",
+      "parnagua",
+      "biak",
+      "ghari",
+      "beqa_lagoon",
+      "maiana_atoll",
+      "uvea_atoll",
+      "savaii",
+      "vauvau",
+    ],
+  );
+  assert.ok(locations.every((location) => location.englishName.length > 0));
+  assert.ok(locations.every((location) => location.context.includes("pre-1337")));
 });
 
 test("refreshed review decisions cover 759 Just Fruits assignments", async () => {
@@ -292,6 +319,8 @@ test("catalog validates configured goods and matches localized crop aliases", as
     assert.equal(catalog.has("fruit"), false);
     assert.equal(catalog.has("banana"), true);
     assert.equal(catalog.get("vanilla_food")?.sources.has("vanilla"), true);
+    assert.equal(catalog.get("cassava")?.sources.has("just-tubers"), true);
+    assert.equal(catalog.get("banana")?.sources.has("just-fruits"), true);
     assert.equal(
       catalog.get("just_goods_food")?.sources.has("just-goods"),
       true,
@@ -311,6 +340,10 @@ test("catalog validates configured goods and matches localized crop aliases", as
       ],
     );
     assert.equal(matches[0].source, "just-fruits");
+    const tuberMatch = matchRgoGoods("manioc", "en", catalog)[0];
+    assert.equal(tuberMatch.goodId, "cassava");
+    assert.equal(tuberMatch.source, "just-tubers");
+    assert.equal(tuberMatch.preferenceRank, 1);
     assert.equal(matches[2].foodOutput, 0.3);
     assert.ok(
       matches.some(

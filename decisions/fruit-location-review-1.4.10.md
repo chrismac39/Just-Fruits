@@ -115,13 +115,13 @@ Current fingerprints, manifests, versions, and localization hashes are recorded 
 
 | Location | Province | Area | Climate | Vegetation | Vanilla RGO | Global Historical RGO | Just Goods startup | Effective start | Proposed RGO | Review notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Biobio (`biobio`) | Pikunmapu (`pikunmapu_province`) | Ngulumapu (`ngulumapu_area`) | `oceanic` | `forest` | `fruit` | `fruit` | none | `fruit` |  | Cassava proposal transferred to Just Tubers for review. |
+| Biobio (`biobio`) | Pikunmapu (`pikunmapu_province`) | Ngulumapu (`ngulumapu_area`) | `oceanic` | `forest` | `fruit` | `fruit` | none | `fruit` |  | Cassava proposal moved to the provisional tuber review. |
 | Manta (`manta`) | Guancavilca (`guancavilca_province`) | Quitu (`quitu_area`) | `arid` | `woods` | `fruit` | `fruit` | none | `fruit` | `america_tropical_orchard` |  |
 | Tsachila (`tsachila`) | Quitu (`quitu_province`) | Quitu (`quitu_area`) | `tropical` | `jungle` | `fruit` | `fruit` | none | `fruit` | `america_tropical_orchard` |  |
 | Chatuza (`chatuza`) | Cocamas (`cocamas_province`) | Rupa Rupa (`rupa_rupa_area`) | `tropical` | `jungle` | `fruit` | `fruit` | none | `fruit` | `america_tropical_orchard` |  |
 | Utkhupampa (`utkhupampa`) | Ingatambo (`ingatambo_province`) | Rupa Rupa (`rupa_rupa_area`) | `tropical` | `jungle` | `fruit` | `fruit` | none | `fruit` | `america_tropical_orchard` |  |
 | Panatahuas (`panatahuas`) | Rupa Rupa (`rupa_rupa_province`) | Rupa Rupa (`rupa_rupa_area`) | `oceanic` | `jungle` | `fruit` | `fruit` | none | `fruit` | `america_tropical_orchard` |  |
-| Sachchaa Mukku (`sachchaa_mukku`) | Chuwi (`chuwi_province`) | Yunga (`yunga_area`) | `continental` | `woods` | `fruit` | `fruit` | none | `fruit` |  | Cassava proposal transferred to Just Tubers for review. |
+| Sachchaa Mukku (`sachchaa_mukku`) | Chuwi (`chuwi_province`) | Yunga (`yunga_area`) | `continental` | `woods` | `fruit` | `fruit` | none | `fruit` |  | Cassava proposal moved to the provisional tuber review. |
 | Guanay (`guanay`) | Yunga (`yunga_province`) | Yunga (`yunga_area`) | `tropical` | `jungle` | `fruit` | `fruit` | none | `fruit` | `america_tropical_orchard` |  |
 
 ### Arabia (`arabia_region`) - 58 locations
@@ -288,12 +288,12 @@ Current fingerprints, manifests, versions, and localization hashes are recorded 
 | Moxos (`moxos`) | Mamore (`mamore_province`) | Guapore (`guapore_area`) | `tropical` | `jungle` | `fruit` | `fruit` | none | `fruit` | `america_tropical_orchard` |  |
 | Kajabi (`kajabi`) | Upper Tapajos (`upper_tapajos_province`) | Mato Grosso (`mato_grosso_area`) | `tropical` | `jungle` | `fruit` | `fruit` | none | `fruit` | `america_tropical_orchard` |  |
 | Imbau (`imbau`) | Imbau (`imbau_province`) | Parana (`parana_area`) | `oceanic` | `forest` | `fruit` | `fruit` | none | `fruit` | `america_tropical_orchard` |  |
-| Lages (`lages`) | Lages (`lages_province`) | Parana (`parana_area`) | `oceanic` | `forest` | `fruit` | `fruit` | none | `fruit` |  | Cassava decision transferred to Just Tubers. |
+| Lages (`lages`) | Lages (`lages_province`) | Parana (`parana_area`) | `oceanic` | `forest` | `fruit` | `fruit` | none | `fruit` |  | Cassava decision deferred to the provisional tuber review. |
 | São José dos Pinhais (`sao_jose_pinhais`) | Paranagua (`paranagua_province`) | Parana (`parana_area`) | `oceanic` | `forest` | `fruit` | `fruit` | none | `fruit` | `pineapple` |  |
 | Porto Tibiriça (`porto_tibirica`) | Piquiri (`piquiri_province`) | Parana (`parana_area`) | `tropical` | `forest` | `fruit` | `fruit` | none | `fruit` | `america_tropical_orchard` |  |
 | Piracicaba (`piracicaba`) | Piracicaba (`piracicaba_province`) | Parana (`parana_area`) | `subtropical` | `forest` | `fruit` | `fruit` | none | `fruit` | `america_tropical_orchard` |  |
 | Sapukaia (`sapukaia`) | Sapukaia (`sapukaia_province`) | Parana (`parana_area`) | `subtropical` | `forest` | `fruit` | `fruit` | none | `fruit` | `america_tropical_orchard` |  |
-| Parnagua (`parnagua`) | Gurgueia (`gurgueia_province`) | Paranaiba (`paranaiba_area`) | `tropical` | `forest` | `fruit` | `fruit` | none | `fruit` |  | Cassava decision transferred to Just Tubers. |
+| Parnagua (`parnagua`) | Gurgueia (`gurgueia_province`) | Paranaiba (`paranaiba_area`) | `tropical` | `forest` | `fruit` | `fruit` | none | `fruit` |  | Cassava decision deferred to the provisional tuber review. |
 | Aroas (`aroas`) | Paranaiba (`paranaiba_province`) | Paranaiba (`paranaiba_area`) | `tropical` | `forest` | `fruit` | `fruit` | none | `fruit` | `america_tropical_orchard` |  |
 | Montes Claros (`montes_claros`) | Paracatu (`paracatu_province`) | Parapĩtinga (`parapitinga_area`) | `tropical` | `woods` | `fruit` | `fruit` | none | `fruit` | `america_tropical_orchard` |  |
 | Goianas (`goianas`) | Sabarabucu (`sabarabucu_province`) | Parapĩtinga (`parapitinga_area`) | `tropical` | `grasslands` | `fruit` | `fruit` | none | `fruit` | `america_tropical_orchard` |  |
@@ -862,10 +862,10 @@ Current fingerprints, manifests, versions, and localization hashes are recorded 
 | Angoram (`angoram`) | Banaro (`banaro_province`) | Momase (`momase_area`) | `tropical` | `jungle` | `fruit` | `fruit` | none | `fruit` | `asia_tropical_orchard` |  |
 | Rawa (`rawa_papua`) | Kate (`kate_province`) | Momase (`momase_area`) | `tropical` | `woods` | `fruit` | `fruit` | none | `fruit` | `asia_tropical_orchard` |  |
 | Umboi (`umboi`) | Kate (`kate_province`) | Momase (`momase_area`) | `tropical` | `jungle` | `fruit` | `fruit` | none | `fruit` | `coconut` |  |
-| Biak (`biak`) | Biak (`biak_province`) | Papua (`papua_area`) | `tropical` | `jungle` | `fruit` | `fruit` | none | `fruit` |  | Taro proposal recorded in Just Tubers' review. |
+| Biak (`biak`) | Biak (`biak_province`) | Papua (`papua_area`) | `tropical` | `jungle` | `fruit` | `fruit` | none | `fruit` |  | Taro proposal recorded in the provisional tuber review. |
 | Awyi (`awyi`) | Maia (`maia_province`) | Papua (`papua_area`) | `tropical` | `jungle` | `fruit` | `fruit` | none | `fruit` | `banana` |  |
 | Nisa (`nisa`) | Waropen (`waropen_province`) | Papua (`papua_area`) | `tropical` | `jungle` | `fruit` | `fruit` | none | `fruit` | `asia_tropical_orchard` |  |
-| Ghari (`ghari`) | Isatabu (`isatabu_province`) | Tinputz (`tinputz_area`) | `tropical` | `jungle` | `fruit` | `fruit` | none | `fruit` |  | Taro proposal recorded in Just Tubers' review. |
+| Ghari (`ghari`) | Isatabu (`isatabu_province`) | Tinputz (`tinputz_area`) | `tropical` | `jungle` | `fruit` | `fruit` | none | `fruit` |  | Taro proposal recorded in the provisional tuber review. |
 | Makira (`makira`) | Makira (`makira_province`) | Tinputz (`tinputz_area`) | `tropical` | `jungle` | `fruit` | `fruit` | none | `fruit` | `asia_tropical_orchard` |  |
 | Saa (`saa`) | Malaita (`malaita_province`) | Tinputz (`tinputz_area`) | `tropical` | `jungle` | `fruit` | `fruit` | none | `fruit` | `asia_tropical_orchard` |  |
 | Roviana (`roviana`) | Roviana (`roviana_province`) | Tinputz (`tinputz_area`) | `tropical` | `jungle` | `fruit` | `fruit` | none | `fruit` | `asia_tropical_orchard` |  |

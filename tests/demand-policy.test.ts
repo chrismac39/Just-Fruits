@@ -22,6 +22,7 @@ import {
   renderFruitSpecialDemands,
   renderFruitDiscoveryEvents,
   renderFruitDiscoveryOnActions,
+  includeTuberHandoffPreview,
   resolveMadagascarFruitGoods,
   resolveFruitDiscoveryAreas,
   resolveEffectiveRgoLocations,
@@ -62,6 +63,22 @@ const vanillaFruit = `fruit = {
 }
 `.trimEnd();
 
+const vanillaPotato = `potato = {
+\tmethod = farming
+\tcategory = raw_material
+\tcolor = goods_potato
+\tfood = 8
+\tdefault_market_price = 1
+\tdemand_add = {
+\t\tall = 0.001
+\t}
+\tdemand_multiply = {
+\t\tupper = 2
+\t}
+\torigin_in_new_world = yes
+\tcustom_tags = { new_world_goods }
+}`;
+
 const cheeseGoodBlock = `cheese = {
 \tcategory = produced
 \tfood = 4
@@ -101,7 +118,13 @@ const cheeseBaseline = parseCheeseBaseline(
 
 test("fruits use approved per-good prices with Cheese's other baseline values", async () => {
   const goods = await loadGoods();
-  const rendered = renderGoods(goods, vanillaFruit, cheeseBaseline);
+  const fruits = goods.filter((good) => good.baseline === "cheese");
+  const rendered = renderGoods(
+    goods,
+    vanillaFruit,
+    cheeseBaseline,
+    vanillaPotato,
+  );
   const popDemand = renderPopDemand(goods, cheeseBaseline);
   const priceOverrides = new Map([
     ["africa_orchard", 1],
@@ -120,21 +143,9 @@ test("fruits use approved per-good prices with Cheese's other baseline values", 
     ["mango", 4],
     ["pineapple", 4],
   ]);
-  const transportCostOverrides = new Map([
-    ["america_temperate_orchard", 2],
-    ["america_tropical_orchard", 2],
-    ["asia_tropical_orchard", 2],
-    ["banana", 2],
-    ["citrus_orchard", 2],
-    ["datepalm", 2],
-    ["eurasia_stonefruit_orchard", 2],
-    ["eurasia_temperate_orchard", 2],
-    ["mango", 2],
-  ]);
-
-  assert.equal(goods.length, 15);
-  assert.equal(priceOverrides.size, goods.length);
-  assert.equal(transportCostOverrides.size, 9);
+  assert.equal(fruits.length, 15);
+  assert.equal(priceOverrides.size, fruits.length);
+  assert.ok(fruits.every((good) => good.transportCost === 1));
   assert.equal(
     [...rendered.matchAll(/no_demand_if_no_market_availability = yes/g)].length,
     goods.length,
@@ -148,6 +159,9 @@ test("fruits use approved per-good prices with Cheese's other baseline values", 
       new RegExp(`^${good.id} = \\{([\\s\\S]*?)^\\}`, "m"),
     )?.[1];
     assert.ok(block, `Expected generated definition for ${good.id}`);
+    if (good.baseline === "potato") {
+      continue;
+    }
     const expectedPrice =
       priceOverrides.get(good.id) ?? cheeseBaseline.defaultMarketPrice;
     assert.match(
@@ -164,27 +178,22 @@ test("fruits use approved per-good prices with Cheese's other baseline values", 
     if (expectedPrice >= 3) {
       assert.match(block, /wealth_impact_threshold = \{\n\t\tall = 0\.75/);
     }
-    const expectedTransportCost =
-      transportCostOverrides.get(good.id) ?? cheeseBaseline.transportCost;
-    assert.match(
-      block,
-      new RegExp(`^\\ttransport_cost = ${expectedTransportCost}$`, "m"),
-    );
+    assert.match(block, /^\ttransport_cost = 1$/m);
   }
   assert.equal(
     [...rendered.matchAll(/transport_cost = 1/g)].length,
-    goods.length - transportCostOverrides.size,
+    fruits.length,
   );
-  assert.equal(
-    [...rendered.matchAll(/transport_cost = 2/g)].length,
-    transportCostOverrides.size,
-  );
+  assert.equal([...rendered.matchAll(/transport_cost = 2/g)].length, 0);
   assert.equal(
     [...rendered.matchAll(/wealth_impact_threshold = \{\n\t\tall = 0\.75/g)]
       .length,
     9,
   );
-  assert.equal([...rendered.matchAll(/demand_multiply = \{/g)].length, 0);
+  assert.equal(
+    [...rendered.matchAll(/demand_multiply = \{/g)].length,
+    goods.filter((good) => good.baseline === "potato").length,
+  );
   assert.match(rendered, /INJECT:fruit = \{\n\tdemand_add = \{\n\t\tall = 0/);
   assert.ok(rendered.includes("category = raw_material"));
   assert.ok(rendered.includes("method = farming"));
@@ -208,12 +217,71 @@ test("fruits use approved per-good prices with Cheese's other baseline values", 
   assert.ok(rendered.includes("climate_demand_modifier = {"));
 });
 
+test("tuber goods retain the vanilla potato food baseline without map assignments", async () => {
+  const tubers = (await loadGoods()).filter(
+    (good) => good.baseline === "potato",
+  );
+  const rendered = renderGoods(
+    tubers,
+    vanillaFruit,
+    cheeseBaseline,
+    vanillaPotato,
+  );
+
+  assert.deepEqual(
+    tubers.map((good) => good.id),
+    ["cassava", "sweetpotato", "taro"],
+  );
+  for (const good of tubers) {
+    const block = rendered.match(
+      new RegExp(`^${good.id} = \\{([\\s\\S]*?)^\\}`, "m"),
+    )?.[1];
+    assert.ok(block, `Expected generated definition for ${good.id}`);
+    assert.match(block, /^\tfood = 8$/m);
+    assert.match(block, /^\tdefault_market_price = 1$/m);
+    assert.match(block, /\tdemand_add = \{\n\t\tall = 0\.001/);
+    assert.match(block, /\tdemand_multiply = \{\n\t\tupper = 2/);
+    assert.match(block, /no_demand_if_no_market_availability = yes/);
+    assert.doesNotMatch(block, /^\ttransport_cost = /m);
+  }
+  assert.match(
+    rendered,
+    /cassava = \{[\s\S]*?origin_in_new_world = yes[\s\S]*?custom_tags = \{ american_origin_goods new_world_goods \}/,
+  );
+  assert.match(
+    rendered,
+    /sweetpotato = \{[\s\S]*?origin_in_new_world = yes[\s\S]*?custom_tags = \{ american_origin_goods new_world_goods \}/,
+  );
+  const taro = rendered.match(/^taro = \{([\s\S]*?)^\}/m)?.[1] ?? "";
+  assert.match(taro, /custom_tags = \{ asian_origin_goods old_world_goods \}/);
+  assert.doesNotMatch(taro, /origin_in_new_world/u);
+});
+
+test("the optional tuber preview appends only the supplied handoffs", () => {
+  const fruitAssignments = [
+    { locationId: "fruit_location", good: "citrus_orchard" },
+  ];
+  const tuberHandoffs = [
+    { locationId: "cassava_location", good: "cassava" },
+    { locationId: "taro_location", good: "taro" },
+  ];
+
+  assert.deepEqual(
+    includeTuberHandoffPreview(fruitAssignments, tuberHandoffs, false),
+    fruitAssignments,
+  );
+  assert.deepEqual(
+    includeTuberHandoffPreview(fruitAssignments, tuberHandoffs, true),
+    [...fruitAssignments, ...tuberHandoffs],
+  );
+});
+
 test("custom goods register their dynamic modifier definitions and icons", async () => {
   const goods = await loadGoods();
   const modifierTypes = renderModifierTypeDefinitions(goods);
   const modifierIcons = renderModifierIcons(goods);
-  assert.equal([...modifierTypes.matchAll(/^[a-z0-9_]+=\{/gm)].length, 150);
-  assert.equal([...modifierIcons.matchAll(/^[a-z0-9_]+ = \{/gm)].length, 150);
+  assert.equal([...modifierTypes.matchAll(/^[a-z0-9_]+=\{/gm)].length, 180);
+  assert.equal([...modifierIcons.matchAll(/^[a-z0-9_]+ = \{/gm)].length, 180);
   assert.match(
     modifierTypes,
     /global_banana_pop_demand=\{\n\tpercent=yes\n\tgame_data=\{\n\t\tcategory=country/,
@@ -267,13 +335,15 @@ test("fruit event special demands match the Just Goods demand-block layout", asy
   const rendered = renderFruitSpecialDemands(goods);
 
   assert.equal(
-    [...rendered.matchAll(/^just_fruits_[a-z0-9_]+_found = \{$/gm)].length,
+    [...rendered.matchAll(/^just_(?:fruits|tubers)_[a-z0-9_]+_found = \{$/gm)].length,
     goods.length,
   );
   for (const good of goods) {
+    const projectPrefix =
+      good.baseline === "potato" ? "just_tubers" : "just_fruits";
     assert.ok(
       rendered.includes(
-        `just_fruits_${good.id}_found = {\n\t${good.id} = 5\n\n\thidden = no\n\tcategory = special_demands\n}`,
+        `${projectPrefix}_${good.id}_found = {\n\t${good.id} = 5\n\n\thidden = no\n\tcategory = special_demands\n}`,
       ),
       `Expected a visible special-demand block for ${good.id}`,
     );
@@ -309,7 +379,9 @@ test("fruit discovery areas follow assigned locations in installed-style map def
 });
 
 test("fruit discovery events apply each one-time demand from its assigned area", async () => {
-  const goods = await loadGoods();
+  const goods = (await loadGoods()).filter(
+    (good) => good.baseline === "cheese",
+  );
   const areas = new Map(
     goods.map((good) => [good.id, [`${good.id}_area`]]),
   );

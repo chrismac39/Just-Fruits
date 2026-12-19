@@ -3,8 +3,8 @@
 Phase 1 implementation is complete. The RGO-placement overlay adds the custom
 raw goods used by the approved fruit review and assigns them at game start.
 The in-game playtest exposed a Qalyub startup-order collision: Just Goods'
-Limestone setter ran after Just Fruits' Citrus assignment. The generated
-package now reapplies every Just Fruits RGO assignment that conflicts with an
+Limestone setter ran after RGO Expansion's Citrus assignment. The generated
+package now reapplies every fruit and orchard assignment that conflicts with an
 installed Just Goods startup setter through the post-lobby hook. A fresh
 campaign confirmed the correction: Qalyub shows Limestone on the
 country-selection screen, then switches to Citrus after the campaign starts.
@@ -16,15 +16,18 @@ remain out of scope.
 The reviewed source of assignments is the [refreshed EU5 1.4.10 inventory](./fruit-location-review-1.4.10.md),
 built from EU5 1.4.10, Historical RGOs - Global 1.4, and Just Goods 1.1.0.
 The inventory has 769 effective vanilla-fruit locations and 760 populated
-proposals. The approved Just Fruits overlay contains 961 assignments: 759
+proposals. RGO Expansion's fruit and orchard assignment set contains 961 assignments: 759
 reviewed assignments, 18 additional location overrides, and 184 effective
 Wine-to-Grapes conversions:
 
-- The nine rows without a fruit proposal are handed to Just Tubers.
-- Fifinda's taro proposal is handed to Just Tubers.
-- All other populated proposals are implemented by Just Fruits.
-- Maiana Atoll is coconut in Just Fruits, superseding Just Tubers' taro
-  proposal when both mods are active.
+- The nine rows without a fruit proposal and Fifinda's taro proposal remain
+  unassigned pending the incomplete tuber location review. Tuber goods are
+  included in RGO Expansion, but this release makes no tuber starting
+  assignments.
+- All other populated proposals are implemented by RGO Expansion's fruit and
+  orchard system.
+- Maiana Atoll remains coconut under the approved fruit and orchard review.
+  Its provisional taro proposal is not an approved location assignment.
 - Eighteen locations outside the effective vanilla-fruit inventory receive
   explicit user-selected RGOs, replacing their effective input resources from
   the installed vanilla, Historical RGOs - Global, and Just Goods source
@@ -75,24 +78,31 @@ Wine-to-Grapes conversions:
   startup setters.
 - The three Nile Delta locations carrying vanilla's `nile_delta_fruit_base`
   modifier (Kharibta, Tarrana, and Ushmum-Tannah) have that modifier removed
-  at game start. Each receives a Just Fruits modifier granting +25% local
+  at game start. Each receives an RGO Expansion modifier granting +25% local
   Citrus output and +25% local Xeric (`mediterranean_orchard`) output.
 
 The handoff list, map-review overrides, and overlay counts are recorded in
 [`phase-one-rgo-decisions.json`](../config/phase-one-rgo-decisions.json).
-Until Just Tubers implements its assignments, a Just-Fruits-only game leaves
-the ten handoff locations at their vanilla starting RGO. The recommended
-fruit-free playset includes Just Tubers; load Just Fruits after it so the
-approved coconut assignment at Maiana Atoll wins.
+The ten locations set aside during early tuber planning remain at their effective
+vanilla or upstream RGO until a complete tuber location review approves
+assignments. RGO Expansion is a single mod; there is no separate tuber
+dependency or load-order requirement.
+The optional `build:mod:tuber-preview` package is a local visual-review build
+only; its provisional handoffs are not approved release assignments.
 
 ## Goods and playtest economics
 
-The overlay introduces these 15 goods:
+The release assigns these 15 fruit and orchard goods:
 
 `africa_orchard`, `america_temperate_orchard`, `america_tropical_orchard`,
 `asia_tropical_orchard`, `banana`, `citrus_orchard`, `coconut`, `datepalm`,
 `eurasia_stonefruit_orchard`, `eurasia_temperate_orchard`, `grapes`, `mango`,
 `mediterranean_orchard`, `pineapple`, and `tamarind`.
+
+The same mod also defines three tuber goods: `cassava`, `taro`, and
+`sweetpotato`. Their raw-material, demand, modifier, icon, and localization
+support is included, but they receive no location assignments until the tuber
+review is complete.
 
 ## English display names
 
@@ -132,11 +142,13 @@ editing. The economic baseline adapts the installed Just Goods Cheese
 definition while retaining the fruit goods' farming method, raw-material
 category, and per-good colors:
 
-- Food 4 for all 15 goods. Transport cost is 2 for American and Asian
-  Tropical Orchards, both Temperate Orchards, Eurasian Stone-Fruit Orchard,
-  Banana, Citrus Orchard, Date Palm, and Mango (matching vanilla Fruit).
-  African Orchard, Coconut, Grapes, Mediterranean Orchard, Pineapple, and
-  Tamarind have transport cost 1. All goods have explicit crop-specific
+- The 15 fruit and orchard goods use Cheese's food, demand, and market-price
+  baselines, with fruit-specific prices described below. The three tuber goods
+  use vanilla Potato's food output (8), market price (1), and population
+  demand baseline. All three are farming raw materials and require market
+  availability before generating pop demand.
+- Food 4 and transport cost 1 for all 15 fruit and orchard goods, matching
+  the Cheese transport baseline. All goods have explicit crop-specific
   default market prices: 1 for African Orchard, American
   Temperate Orchard, Eurasian Temperate Orchard, and Eurasian Stone-Fruit
   Orchard; 2 for Coconut and Grapes; 3 for American and Asian Tropical
@@ -150,7 +162,7 @@ category, and per-good colors:
 - Vanilla `fruit` is retained for existing vanilla references, but its direct
   population demand and special `pop_demand` weight are set to zero. All four
   vanilla event special demands stop requesting generic `fruit` and substitute
-  the agreed Just Fruits goods at the vanilla Fruit weight:
+  the agreed RGO Expansion fruit and orchard goods at the vanilla Fruit weight:
   - Lancaster's findings: Citrus Orchard 10.
   - Frost Fair: Eurasia Temperate Orchard 3.
   - The Experienced English Housekeeper: Eurasia Temperate Orchard, America
@@ -158,7 +170,8 @@ category, and per-good colors:
     applies to Blackburn and any eligible colonial subject capital market, so
     the anglosphere-focused basket is available in both.
   - Cahokia's new traders: America Temperate Orchard 2.5.
-- The event-demand file also defines a visible `just_fruits_<good>_found`
+- The event-demand file also defines a visible legacy-named
+  `just_fruits_<good>_found`
   special-demand basket of 5 for each of the 15 fruit goods, following Just
   Goods' special-demand block structure. A yearly country pulse can trigger
   one event per fruit and country after the country has discovered an area
@@ -167,11 +180,11 @@ category, and per-good colors:
 - Lancaster's option B still requires a discovered Madagascar location whose
   market produces a fruit good. The build reads the installed EU5
   `in_game/events/DHE/flavor_ENG.txt` and `in_game/map_data/definitions.txt`,
-  derives the distinct Just Fruits goods assigned in `madagascar_region`, and
+  derives the distinct RGO Expansion goods assigned in `madagascar_region`, and
   generates `in_game/events/0000_just_fruits_lancaster.txt` in the local package.
   This early-loaded event definition preserves vanilla `flavor_eng.155` and
   changes only its market-production check from vanilla `fruit` to an OR of
-  those Just Fruits goods (currently African Orchard, Banana, Citrus Orchard,
+  those fruit and orchard goods (currently African Orchard, Banana, Citrus Orchard,
   Coconut, Mango, and Tamarind). The build fails if the installed event no
   longer has the expected single check or a Madagascar location lacks an
   approved assignment. EU5 event files do not support database-entry `INJECT`
@@ -187,7 +200,7 @@ market availability before generating pop demand. The Cheese category
 (`produced`) is intentionally not copied because these goods must remain
 RGO-eligible raw materials.
 
-Just Fruits also defines the goods' standard modifier types and icons, following
+RGO Expansion also defines the goods' standard modifier types and icons, following
 the installed Just Goods definitions. This registers dynamic demand modifiers
 used by the age-specific demand curves.
 
@@ -216,8 +229,8 @@ playtest assumptions, not a balance decision.
 
 ## Playtest setup
 
-Build the standalone package with `npm run build:mod`; the validated output is
-written to `dist/just_fruits`. Copy that folder into the EU5 local mod directory
+Build the single mod with `npm run build:mod`; the validated output is
+written to `dist/rgo_expansion`. Copy that folder into the EU5 local mod directory
 and enable it after Historical RGOs - Global and Just Goods (including Just
 Goods' dependencies). Its start callback applies 961 assignments: 759
 reviewed locations, 18 additional map-review locations, and 184
@@ -227,6 +240,6 @@ the callbacks; the country-selection screen may show upstream Limestone at
 Qalyub, which should switch to Citrus after the campaign starts. Existing
 saves will not receive the initial assignments.
 
-When Just Tubers is added to the same playset, load Just Fruits after it so the
-approved coconut assignment at Maiana Atoll wins. No Workshop publishing is
-performed by build or validation.
+RGO Expansion contains both fruit and tuber goods. No tuber starting RGO
+assignments are emitted until location review is complete. No Workshop
+publishing is performed by build or validation.

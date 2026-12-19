@@ -6,6 +6,7 @@ import {
   parseLocationInput,
   parseResolutionReviewCsv,
   parseResolutionFile,
+  parseTuberReviewLocations,
   readFruitReviewLocations,
 } from "./inventory.js";
 import { loadRgoGoodsCatalog } from "./crops.js";
@@ -71,11 +72,12 @@ async function readLocalConfig(rootDirectory: string): Promise<LocalConfig> {
 function usage(): string {
   return [
     "Usage:",
-    "  npm run rgo:research -- resolve [--input locations.json] [--output report.json] [--game-path GAME_DIR]",
+    "  npm run rgo:research -- resolve [--input locations.json|tuber-review.md] [--output report.json] [--game-path GAME_DIR]",
     "  npm run rgo:research -- discover [--resolution report.json] [--review report.csv] [--output report.json]",
     "  npm run rgo:research -- research [--discovery report.json] [--output report.json] [--just-goods-goods-path GOODS_DIR]",
     "",
     "The default resolve input is the Just Fruits 769-location fruit inventory.",
+    "Use --input decisions/tuber-location-review.md to research provisional tuber locations.",
     "Only Wikidata entities classified as geographic locations are included.",
     "EU5 region, area, and province context are read from map_data/definitions.txt.",
     "Review the resolution CSV and set correct=TRUE for one confirmed candidate per location before research.",
@@ -172,14 +174,16 @@ async function main(): Promise<void> {
     }
     const inputPath = options.get("--input");
     const inputLocations = inputPath
-      ? parseLocationInput(
-          JSON.parse(
+      ? inputPath.toLowerCase().endsWith(".md")
+        ? parseTuberReviewLocations(
             await readFile(path.resolve(rootDirectory, inputPath), "utf8"),
-          ),
-        )
-      : await readFruitReviewLocations(
-          path.join(rootDirectory, defaultInventory),
-        );
+          )
+        : parseLocationInput(
+            JSON.parse(
+              await readFile(path.resolve(rootDirectory, inputPath), "utf8"),
+            ),
+          )
+      : await readFruitReviewLocations(path.join(rootDirectory, defaultInventory));
     const locations = addEu5Provinces(inputLocations, provinceMap);
     const inputSource = inputPath
       ? path.relative(rootDirectory, path.resolve(rootDirectory, inputPath))

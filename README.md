@@ -1,98 +1,76 @@
-# RGO Expansion - Fruits
+# RGO Expansion
 
-This is the source repository for the EU5 mod **RGO Expansion - Fruits**.
-It contains synthesis-specific artwork, design notes, and Workshop materials.
-Phase 1 is complete. The standalone RGO-placement overlay defines the approved
-fruit and orchard goods and applies 961 location assignments at game start:
+RGO Expansion is the source repository for a single EU5 mod combining fruit,
+orchard, and tuber goods. It defines 18 custom raw-material goods: 15 fruit and
+orchard goods plus cassava, taro, and sweet potato.
+
+The current fruit and orchard release applies 961 starting RGO assignments:
 759 reviewed assignments, 18 additional location overrides, and 184 effective
-Wine-to-Grapes conversions. Its in-game behavior has been confirmed in a
-playtest. Three reviewed proposals are explicitly superseded by user-directed
-assignments. Phase 2's buildings, production methods, wineries, and economic
-balancing remain proposals and are not required for Phase 1. Vanilla `fruit` remains defined for
-compatibility, but its direct and population demand are disabled. The four
-vanilla event baskets replace generic Fruit with Just Fruits goods, and
-Lancaster's Madagascar production check recognizes the current Just Fruits
-fruit RGOs. Ten handoff locations still require Just Tubers to remove generic
-Fruit from a combined playset.
+Wine-to-Grapes conversions. Tubers are integrated as goods with their own
+food, demand, modifier, icon, and localization support, but have no starting
+location assignments yet. Their provisional location review is incomplete;
+do not treat its proposals as approved map changes. Buildings, production
+methods, wineries, and broader agricultural balancing remain out of scope.
 
-The design is expanding beyond RGO geography toward agricultural development,
-secondary crop cultivation, and deliberate specialization over the campaign.
-Regional orchard RGOs remain meaningful long-term systems; advances, buildings,
-and production methods may represent cultivation and labor choices without
-proliferating individual fruit commodities. These mechanics are proposals
-requiring EU5 validation and phased design, not implemented features.
+See the [synthesis design](docs/RGO-Synthesis-Design.md),
+[tuber design](docs/RGO-Tubers-Design.md),
+[tuber location review](decisions/tuber-location-review.md),
+[asset workflow](docs/assets.md), and
+[research workflow](docs/rgo-research.md) before changing these materials.
+The Workshop page and change notes describe the combined mod. Publishing is
+never performed by repository, build, validation, or version operations.
 
-The mod is organized in two phases. **Phase 1**, the straightforward RGO
-placement release, is complete. **Phase 2** will implement the broader
-agricultural system, including its buildings and production methods; those
-mechanics remain separate from the completed Phase 1 release.
+## Dependencies and load order
 
-The planned playset is more vanilla-friendly: vanilla EU5 remains the map
-baseline, with Historical RGOs - Global and Just Goods. For a fruit-free
-starting map, enable Just Tubers as a recommended companion: ten locations are
-intentionally handed off to it and otherwise retain vanilla Fruit. Just Tubers
-is not a hard dependency because tuber crops remain outside this mod's roster.
-Just Goods requires Community Mod Framework, so CMF is an indirect dependency.
-More Locations is intentionally out of scope for this version.
+The mod is designed for a vanilla EU5 map with Historical RGOs - Global and
+Just Goods. Just Goods requires Community Mod Framework (CMF). There is no
+separate Just Tubers dependency; all three tuber goods are part of this mod.
+Load RGO Expansion after Historical RGOs - Global and Just Goods.
 
-The art files are stored under `main_menu/gfx/` in EU5's game-content layout.
-The Workshop description and thumbnail are under `workshop/`. See
-[the design notes](docs/RGO-Synthesis-Design.md) and
-[asset workflow](docs/assets.md) before changing these materials.
+## Build and validate
 
-Localization source files are tracked under `main_menu/localization/`. Each
-supported locale currently uses the English strings with its matching
-`l_<locale>:` header. The build discovers locales from vanilla goods
-localizations, validates the source files, and writes generated discovery-event
-and modifier strings to a companion tracked localization file for each locale.
+The repository tracks source definitions, decisions, localization, original
+artwork and game-ready DDS files, Workshop materials, and game-content files.
+The build refreshes generated source and assembles the complete package under
+ignored `dist/rgo_expansion/`. The vanilla-derived Lancaster event override is
+generated only in that package. No upstream source snapshots are bundled.
 
-The repository tracks the mod sources and release collateral needed to
-assemble the Workshop package: metadata, goods and RGO decisions, localization,
-all game-ready DDS assets and their editable artwork, the Workshop page,
-thumbnail, change notes, and game-content files under `in_game/` and
-`main_menu/`. `npm run build:mod` refreshes these tracked game-content files
-and assembles the complete local package in `dist/`, which remains generated
-and ignored. The full vanilla-derived Lancaster event override is generated
-only in `dist/` and is not mirrored into tracked source. A clean checkout still
-requires an installed EU5 copy and the installed Historical RGOs - Global and
-Just Goods sources; upstream source files are not bundled. Copy
+A clean checkout needs an installed EU5 copy and installed Historical RGOs -
+Global and Just Goods sources. Copy
 `config/rgo-research.local.example.json` to the ignored
 `.local/rgo-research.json` and set the local paths before building.
-
-Build and validate the final assembled mod with:
 
 ```sh
 npm run build:mod
 npm run validate:mod
+npm test
+npm run typecheck
 ```
 
-The build requires the installed-source paths in the ignored
-`.local/rgo-research.json` configuration and writes to `dist/just_fruits`.
-Copy that folder to the EU5 local mod directory, enable it after Historical
-RGOs - Global and Just Goods (including Just Goods' dependencies), and start a
-fresh campaign. For a fruit-free playset, enable Just Tubers alongside Just
-Fruits and load Just Fruits after it so the approved coconut assignment at
-Maiana Atoll wins. If Just Tubers is omitted, its ten handoff locations remain
-vanilla Fruit. See the
-[Phase 1 release decisions](decisions/phase-one-release.md).
+Install the assembled `dist/rgo_expansion` folder as one mod and enable it
+after its required dependencies. Start a fresh campaign to apply the reviewed
+fruit and orchard assignments. Tuber goods remain unassigned until the location
+review and subsequent decisions are complete.
 
-The repository also includes a two-stage RGO research workflow for the
-769-location fruit inventory. It creates place-resolution candidates and
-historical evidence reports for human review; it does not change game
-assignments. See [the research workflow](docs/rgo-research.md) for setup and
-usage.
+For in-game inspection before the full tuber review, build the explicit
+provisional preview. It adds the ten saved tuber handoffs (four Cassava and six
+Taro) without changing the approved decision file; Maiana Atoll remains
+Coconut. This overwrites `dist/rgo_expansion` with preview assignments. Rebuild
+with the default command to return to the unassigned-tuber package.
 
-Cassava, taro, and sweet potato are tracked separately in the sibling
-Just Tubers project; they are not part of this fruit mod's roster.
+```sh
+npm run build:mod:tuber-preview
+npm run validate:mod:tuber-preview
+```
 
-The earlier Concordia profile used a shared RGO Harmony compatibility map.
-That shared map and Concordia's package snapshots are intentionally not
-included here; compatibility work must be separately reviewed and its source
-permissions documented before distribution.
+## Research and contribution
 
-## Contributing
+The RGO research workflow supports the 769-location fruit inventory and the
+separate provisional tuber location review. It creates place-resolution and
+historical-evidence reports for human review; it does not change game
+assignments. See [the research workflow](docs/rgo-research.md).
 
-Use the installed EU5 files as the source of truth for game syntax and
-definitions. Treat vanilla files as read-only, follow `.editorconfig` for
-game-content encoding, and validate the final assembled mod before release.
-No Workshop upload is performed by repository or build operations.
+Use installed EU5 files as the source of truth for game syntax and definitions.
+Treat vanilla files as read-only, follow `.editorconfig` for game-content
+encoding, document location decisions, and validate the final assembled mod
+before release.

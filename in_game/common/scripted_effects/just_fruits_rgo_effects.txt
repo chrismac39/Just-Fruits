@@ -673,6 +673,21 @@ just_fruits_assign_banana = {
 	}
 }
 
+just_fruits_assign_cassava = {
+	location:biobio = {
+		change_raw_material = goods:cassava
+	}
+	location:sachchaa_mukku = {
+		change_raw_material = goods:cassava
+	}
+	location:lages = {
+		change_raw_material = goods:cassava
+	}
+	location:parnagua = {
+		change_raw_material = goods:cassava
+	}
+}
+
 just_fruits_assign_citrus_orchard = {
 	location:iskenderun = {
 		change_raw_material = goods:citrus_orchard
@@ -2932,6 +2947,27 @@ just_fruits_assign_tamarind = {
 	}
 	location:somana = {
 		change_raw_material = goods:tamarind
+	}
+}
+
+just_fruits_assign_taro = {
+	location:biak = {
+		change_raw_material = goods:taro
+	}
+	location:ghari = {
+		change_raw_material = goods:taro
+	}
+	location:uvea_atoll = {
+		change_raw_material = goods:taro
+	}
+	location:savaii = {
+		change_raw_material = goods:taro
+	}
+	location:vauvau = {
+		change_raw_material = goods:taro
+	}
+	location:fifinda = {
+		change_raw_material = goods:taro
 	}
 }
 

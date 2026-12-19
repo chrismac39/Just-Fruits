@@ -37,7 +37,7 @@ america_temperate_orchard = {
 	food = 4
 	default_market_price = 1
 
-	transport_cost = 2
+	transport_cost = 1
 
 	demand_add = {
 		peasants = 0.001
@@ -68,7 +68,7 @@ america_tropical_orchard = {
 	food = 4
 	default_market_price = 3
 
-	transport_cost = 2
+	transport_cost = 1
 
 	demand_add = {
 		peasants = 0.001
@@ -102,7 +102,7 @@ asia_tropical_orchard = {
 	food = 4
 	default_market_price = 3
 
-	transport_cost = 2
+	transport_cost = 1
 
 	demand_add = {
 		peasants = 0.001
@@ -136,7 +136,7 @@ banana = {
 	food = 4
 	default_market_price = 3
 
-	transport_cost = 2
+	transport_cost = 1
 
 	demand_add = {
 		peasants = 0.001
@@ -170,7 +170,7 @@ citrus_orchard = {
 	food = 4
 	default_market_price = 4
 
-	transport_cost = 2
+	transport_cost = 1
 
 	demand_add = {
 		peasants = 0.001
@@ -235,7 +235,7 @@ datepalm = {
 	food = 4
 	default_market_price = 3
 
-	transport_cost = 2
+	transport_cost = 1
 
 	demand_add = {
 		peasants = 0.001
@@ -269,7 +269,7 @@ eurasia_stonefruit_orchard = {
 	food = 4
 	default_market_price = 1
 
-	transport_cost = 2
+	transport_cost = 1
 
 	demand_add = {
 		peasants = 0.001
@@ -300,7 +300,7 @@ eurasia_temperate_orchard = {
 	food = 4
 	default_market_price = 1
 
-	transport_cost = 2
+	transport_cost = 1
 
 	demand_add = {
 		peasants = 0.001
@@ -362,7 +362,7 @@ mango = {
 	food = 4
 	default_market_price = 4
 
-	transport_cost = 2
+	transport_cost = 1
 
 	demand_add = {
 		peasants = 0.001
@@ -489,6 +489,116 @@ tamarind = {
 	no_demand_if_no_market_availability = yes
 	custom_tags = { african_origin_goods asian_origin_goods old_world_goods }
 }
+
+cassava = {
+	method = farming
+	category = raw_material
+	color = goods_cassava
+	
+	food = 8
+	default_market_price = 1
+	
+	location_potential = {
+		NOT = {
+			vegetation = desert
+		}
+		area = {
+			is_area_sea = no
+		}
+		NOR = {
+			climate = tropical
+			climate = arid
+			climate = cold_arid
+			climate = arctic
+		}
+	}
+
+	demand_add = {
+		all = 0.001
+	}
+
+	demand_multiply = {
+		upper = 2
+	}
+
+	origin_in_new_world = yes
+custom_tags = { american_origin_goods new_world_goods }
+	no_demand_if_no_market_availability = yes
+}
+
+
+sweetpotato = {
+	method = farming
+	category = raw_material
+	color = goods_sweetpotato
+	
+	food = 8
+	default_market_price = 1
+	
+	location_potential = {
+		NOT = {
+			vegetation = desert
+		}
+		area = {
+			is_area_sea = no
+		}
+		NOR = {
+			climate = tropical
+			climate = arid
+			climate = cold_arid
+			climate = arctic
+		}
+	}
+
+	demand_add = {
+		all = 0.001
+	}
+
+	demand_multiply = {
+		upper = 2
+	}
+
+	origin_in_new_world = yes
+custom_tags = { american_origin_goods new_world_goods }
+	no_demand_if_no_market_availability = yes
+}
+
+
+taro = {
+	method = farming
+	category = raw_material
+	color = goods_taro
+	
+	food = 8
+	default_market_price = 1
+	
+	location_potential = {
+		NOT = {
+			vegetation = desert
+		}
+		area = {
+			is_area_sea = no
+		}
+		NOR = {
+			climate = tropical
+			climate = arid
+			climate = cold_arid
+			climate = arctic
+		}
+	}
+
+	demand_add = {
+		all = 0.001
+	}
+
+	demand_multiply = {
+		upper = 2
+	}
+
+custom_tags = { asian_origin_goods old_world_goods }
+	no_demand_if_no_market_availability = yes
+}
+
 
 INJECT:fruit = {
 	demand_add = {

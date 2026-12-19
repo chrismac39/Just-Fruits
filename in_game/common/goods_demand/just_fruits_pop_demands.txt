@@ -18,4 +18,7 @@ TRY_INJECT:pop_demand = {
 	mediterranean_orchard = 1
 	pineapple = 1
 	tamarind = 1
+	cassava = 1
+	sweetpotato = 1
+	taro = 1
 }

@@ -5,6 +5,7 @@
       "id": "africa_orchard",
       "customTags": ["african_origin_goods", "old_world_goods"],
       "defaultMarketPrice": 1,
+      "transportCost": 1,
       "rgb": [111, 121, 55],
       "demand": {
         "marketAvailability": true,
@@ -15,7 +16,7 @@
       "id": "america_temperate_orchard",
       "customTags": ["american_origin_goods", "new_world_goods"],
       "defaultMarketPrice": 1,
-      "transportCost": 2,
+      "transportCost": 1,
       "rgb": [132, 91, 56],
       "demand": {
         "marketAvailability": true,
@@ -26,7 +27,7 @@
       "id": "america_tropical_orchard",
       "customTags": ["american_origin_goods", "new_world_goods"],
       "defaultMarketPrice": 3,
-      "transportCost": 2,
+      "transportCost": 1,
       "rgb": [69, 139, 58],
       "demand": {
         "marketAvailability": true,
@@ -37,7 +38,7 @@
       "id": "asia_tropical_orchard",
       "customTags": ["asian_origin_goods", "old_world_goods"],
       "defaultMarketPrice": 3,
-      "transportCost": 2,
+      "transportCost": 1,
       "rgb": [42, 153, 117],
       "demand": {
         "marketAvailability": true,
@@ -48,7 +49,7 @@
       "id": "banana",
       "customTags": ["african_origin_goods", "asian_origin_goods", "old_world_goods"],
       "defaultMarketPrice": 3,
-      "transportCost": 2,
+      "transportCost": 1,
       "rgb": [234, 198, 61],
       "demand": {
         "marketAvailability": true,
@@ -59,7 +60,7 @@
       "id": "citrus_orchard",
       "customTags": ["asian_origin_goods", "old_world_goods"],
       "defaultMarketPrice": 4,
-      "transportCost": 2,
+      "transportCost": 1,
       "rgb": [239, 138, 42],
       "demand": {
         "marketAvailability": true,
@@ -70,6 +71,7 @@
       "id": "coconut",
       "customTags": ["asian_origin_goods", "old_world_goods"],
       "defaultMarketPrice": 2,
+      "transportCost": 1,
       "rgb": [122, 90, 55],
       "demand": {
         "marketAvailability": true,
@@ -80,7 +82,7 @@
       "id": "datepalm",
       "customTags": ["african_origin_goods", "asian_origin_goods", "old_world_goods"],
       "defaultMarketPrice": 3,
-      "transportCost": 2,
+      "transportCost": 1,
       "rgb": [163, 103, 43],
       "demand": {
         "marketAvailability": true,
@@ -91,7 +93,7 @@
       "id": "eurasia_stonefruit_orchard",
       "customTags": ["eurasian_origin_goods", "old_world_goods"],
       "defaultMarketPrice": 1,
-      "transportCost": 2,
+      "transportCost": 1,
       "rgb": [173, 79, 99],
       "demand": {
         "marketAvailability": true,
@@ -102,7 +104,7 @@
       "id": "eurasia_temperate_orchard",
       "customTags": ["eurasian_origin_goods", "old_world_goods"],
       "defaultMarketPrice": 1,
-      "transportCost": 2,
+      "transportCost": 1,
       "rgb": [196, 61, 61],
       "demand": {
         "marketAvailability": true,
@@ -113,6 +115,7 @@
       "id": "grapes",
       "customTags": ["eurasian_origin_goods", "old_world_goods"],
       "defaultMarketPrice": 2,
+      "transportCost": 1,
       "rgb": [99, 57, 115],
       "demand": {
         "marketAvailability": true,
@@ -123,7 +126,7 @@
       "id": "mango",
       "customTags": ["asian_origin_goods", "old_world_goods"],
       "defaultMarketPrice": 4,
-      "transportCost": 2,
+      "transportCost": 1,
       "rgb": [239, 113, 37],
       "demand": {
         "marketAvailability": true,
@@ -134,6 +137,7 @@
       "id": "mediterranean_orchard",
       "customTags": ["african_origin_goods", "eurasian_origin_goods", "old_world_goods"],
       "defaultMarketPrice": 3,
+      "transportCost": 1,
       "rgb": [188, 87, 67],
       "demand": {
         "marketAvailability": true,
@@ -144,6 +148,7 @@
       "id": "pineapple",
       "customTags": ["american_origin_goods", "new_world_goods"],
       "defaultMarketPrice": 4,
+      "transportCost": 1,
       "rgb": [215, 164, 40],
       "demand": {
         "marketAvailability": true,
@@ -154,10 +159,41 @@
       "id": "tamarind",
       "customTags": ["african_origin_goods", "asian_origin_goods", "old_world_goods"],
       "defaultMarketPrice": 3,
+      "transportCost": 1,
       "rgb": [99, 86, 51],
       "demand": {
         "marketAvailability": true,
         "ageModifiers": [-0.75, -0.75, -0.25, 0.5, 1, 1.5]
+      }
+    },
+    {
+      "id": "cassava",
+      "baseline": "potato",
+      "customTags": ["american_origin_goods", "new_world_goods"],
+      "rgb": [190, 155, 94],
+      "demand": {
+        "marketAvailability": true,
+        "ageModifiers": null
+      }
+    },
+    {
+      "id": "sweetpotato",
+      "baseline": "potato",
+      "customTags": ["american_origin_goods", "new_world_goods"],
+      "rgb": [196, 91, 69],
+      "demand": {
+        "marketAvailability": true,
+        "ageModifiers": null
+      }
+    },
+    {
+      "id": "taro",
+      "baseline": "potato",
+      "customTags": ["asian_origin_goods", "old_world_goods"],
+      "rgb": [137, 88, 135],
+      "demand": {
+        "marketAvailability": true,
+        "ageModifiers": null
       }
     }
   ]

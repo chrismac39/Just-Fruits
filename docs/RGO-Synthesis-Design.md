@@ -4,11 +4,13 @@
 
 This document records the Phase 1 design described in the RGO Synthesis
 Workshop draft, its implementation status, and the remaining compatibility and
-production-chain questions. The approved Phase 1 goods and location
-assignments are implemented in the standalone overlay. The in-game playtest
-exposed a startup-order collision at Qalyub: Just Goods' Limestone setter ran
-after the regular Just Fruits Citrus assignment. The generated package now
-reapplies every Just Fruits RGO that conflicts with an installed Just Goods
+production-chain questions. The approved fruit and orchard goods and location
+assignments are implemented in RGO Expansion. Cassava, taro, and sweet potato
+are integrated as raw-material goods; their location assignments remain
+pending the tuber location review. The in-game playtest exposed a startup-order
+collision at Qalyub: Just Goods' Limestone setter ran after the regular RGO
+Expansion Citrus assignment. The generated package now reapplies every fruit
+and orchard assignment that conflicts with an installed Just Goods
 startup setter through a post-lobby finalizer. A fresh-campaign playtest
 confirmed the fix: Qalyub shows the upstream Limestone on the country-selection
 screen, then switches to Citrus after the campaign starts. Phase 1
@@ -39,11 +41,11 @@ validated Phase 1 raw goods and starting RGO placement.
 
 The former Concordia `rgo-synthesis` profile targeted EU5 1.4.5 and reused
 RGO Harmony's compatibility payload unchanged. This standalone repository
-now defines 15 custom raw goods and 961 game-start RGO assignments (759
+now defines 18 custom raw goods and 961 fruit and orchard game-start RGO assignments (759
 reviewed assignments, 18 additional location overrides, and 184 effective
 Wine-to-Grapes conversions); it does not import that compatibility payload.
 Buildings, production methods, consolidation rules, and production changes
-remain out of scope. Just Fruits is intended to replace Fruits Expanded
+remain out of scope. RGO Expansion is intended to replace Fruits Expanded
 integration in the playset; Fruits Expanded is not a dependency.
 
 ## Objective and design rationale
@@ -72,8 +74,10 @@ The design also responds to Fruits Expanded's species-level granularity:
   such as separate apple and pear varieties and separate plums, peaches, and
   cherries.
 
-Tuber goods are outside this fruit-focused project's scope; cassava, taro, and
-sweet potato are tracked separately in Just Tubers.
+Cassava, taro, and sweet potato are integrated into this mod as separate goods.
+Their starting location assignments and later diffusion remain pending
+historical review; see the [tuber design](./RGO-Tubers-Design.md) and
+[provisional tuber locations](../decisions/tuber-location-review.md).
 
 Synthesis therefore groups related fruit crops into economically meaningful
 categories while separately representing distinctive fruit crops and Old
@@ -107,7 +111,7 @@ production method, or advance.
 ### Selective location-specific RGO modifiers
 
 Just Goods provides precedent for adding location modifiers to selected RGO
-sites. A future Just Fruits flavor pass may do the same where historical,
+sites. A future RGO Expansion flavor pass may do the same where historical,
 ecological, or gameplay evidence supports a distinct local advantage. These
 bonuses are optional and should not be added to every fruit location for
 parity; each should have a clear rationale and be balance-checked in game.
@@ -280,8 +284,8 @@ meaningful agricultural categories:
 - America temperate orchards for appropriate Indigenous North American
   fruit, nut-tree, forest-garden, and managed-grove production.
 - Date palms and coconuts as distinctive agricultural systems.
-- Tuber crops are outside this project's scope; see Just Tubers for cassava,
-  taro, and sweet potato.
+- Cassava, taro, and sweet potato are separate tuber goods whose location
+  assignments remain pending historical review.
 - Mango as a standalone Old World crop in historically supported regions.
 - Tamarind as a standalone high-value crop with its origin and diffusion
   modeled explicitly.
@@ -359,22 +363,22 @@ and load order are:
 1. Community Mod Framework (required by Just Goods)
 2. Historical RGOs - Global
 3. Just Goods
-4. Just Fruits (Phase 1 overlay)
+4. RGO Expansion
 
-Just Goods 1.1 and EU5 1.4.5 are the current design targets. Just Goods
-requires Community Mod Framework, making CMF a transitive dependency of
-Just Fruits. The current build was checked against installed EU5 1.4.10,
-Historical RGOs - Global 1.4, and Just Goods 1.1.0 sources. Just Fruits uses
+The initial design targeted Just Goods 1.1 and EU5 1.4.5. The current build was
+checked against installed EU5 1.4.10, Historical RGOs - Global 1.4, and Just
+Goods 1.1.0 sources. Just Goods requires Community Mod Framework, making CMF a
+transitive dependency of RGO Expansion. RGO Expansion uses
 startup overrides rather than replacing location templates and should load
 after Just Goods. Fresh-campaign behavior, including the post-lobby Qalyub
 override, was confirmed in the in-game playtest.
-Just Fruits takes Fruits Expanded's place, and Fruits Expanded should not be
+RGO Expansion takes Fruits Expanded's place, and Fruits Expanded should not be
 required or included in this playset.
 
 ## Production-chain decision: grapes and wine
 
 Vanilla EU5 has `wine` as a directly extracted RGO, while Fruits Expanded
-adds grapes as a separate agricultural good. Just Fruits will use:
+adds grapes as a separate agricultural good. RGO Expansion uses:
 
 `Grape RGO → Winery Building → Wine Good`
 

@@ -124,3 +124,24 @@ just_fruits_tamarind_found = {
 	hidden = no
 	category = special_demands
 }
+
+just_tubers_cassava_found = {
+	cassava = 5
+
+	hidden = no
+	category = special_demands
+}
+
+just_tubers_sweetpotato_found = {
+	sweetpotato = 5
+
+	hidden = no
+	category = special_demands
+}
+
+just_tubers_taro_found = {
+	taro = 5
+
+	hidden = no
+	category = special_demands
+}

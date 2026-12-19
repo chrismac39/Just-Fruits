@@ -108,9 +108,10 @@ and API cache data remain under ignored `.local/`.
 Use `--output path.json` to select another report name. The resolution
 `discover` command accepts `--resolution path.json` and `--review path.csv`;
 `research` accepts `--discovery path.json`. Paths are resolved from the
-repository root. To work on a custom subset, pass `--input locations.json` to
-`resolve`; provide an array of objects with stable `id`, `englishName`, and
-`context` strings.
+repository root. To resolve the provisional tuber review, pass
+`--input decisions/tuber-location-review.md`. For another custom subset, pass
+`--input locations.json` to `resolve`; provide an array of objects with stable
+`id`, `englishName`, and `context` strings.
 
 ## Candidate goods and preference
 
@@ -118,17 +119,18 @@ Selectable candidates are only:
 
 - Raw-material goods defined by installed vanilla EU5.
 - Raw-material goods defined by the local Just Goods source.
-- The fourteen planned Just Fruits goods configured in
+- The planned RGO Expansion goods configured in
   `config/rgo-research-crops.json`: Africa orchard, America tropical orchard,
   Asia tropical orchard, banana, citrus orchard, coconut, date palm, Eurasia
   stone-fruit orchard, Eurasia temperate orchard, grapes, mango,
-  Mediterranean orchard, pineapple, and tamarind. Tuber crops are researched
-  separately in Just Tubers.
+  Mediterranean orchard, pineapple, tamarind, cassava, taro, and sweet potato.
+  The tuber inventory remains provisional and does not approve starting
+  assignments.
 
 Generic `fruit` is always excluded. Historical RGOs - Global, RGO Harmony, and
 other mods are not candidate sources. The candidate preference order is:
 
-1. Planned Just Fruits RGO.
+1. Planned RGO Expansion fruit or tuber good.
 2. Existing vanilla or Just Goods raw material with a positive EU5 `food`
    output.
 3. Any other available vanilla or Just Goods raw material.

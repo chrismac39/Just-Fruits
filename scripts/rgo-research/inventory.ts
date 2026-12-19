@@ -38,6 +38,7 @@ function splitMarkdownTableRow(line: string): string[] {
 function parseReviewLabel(
   value: string,
   fieldName: string,
+  reviewType = "Fruit",
 ): { id: string; name: string } {
   const localized = value.match(/^(.*?)\s+\(`([^`]+)`\)$/);
   if (localized) {
@@ -50,7 +51,7 @@ function parseReviewLabel(
   if (idOnly) {
     return { id: idOnly[1], name: idOnly[1] };
   }
-  throw new Error(`Fruit review ${fieldName} cell has no stable ID: ${value}`);
+  throw new Error(`${reviewType} review ${fieldName} cell has no stable ID: ${value}`);
 }
 
 function uncodeCell(value: string): string {
@@ -194,6 +195,96 @@ export async function readFruitReviewLocations(
   inventoryPath: string,
 ): Promise<LocationInput[]> {
   return parseFruitReviewLocations(await readFile(inventoryPath, "utf8"));
+}
+
+export function parseTuberReviewLocations(markdown: string): LocationInput[] {
+  const heading = "## Location inventory";
+  const headingIndex = markdown.indexOf(heading);
+  if (headingIndex < 0) {
+    throw new Error(`Could not find the tuber location inventory section: ${heading}`);
+  }
+  const section = markdown.slice(headingIndex + heading.length);
+  const regionPattern = /^### (.+?) \(`([^`]+)`\)\s+(?:[–—-]|\?)\s+\d+ locations$/;
+  const expectedHeaders = [
+    "Location",
+    "Province",
+    "Area",
+    "Climate",
+    "Vegetation",
+    "Vanilla RGO",
+    "Global Historical RGO",
+    "Just Goods startup",
+    "Effective start",
+    "Proposed RGO",
+    "Review notes",
+  ];
+  const locations: LocationInput[] = [];
+  let currentRegion: { id: string; name: string } | undefined;
+
+  for (const [lineIndex, line] of section.split(/\r?\n/).entries()) {
+    const regionMatch = line.match(regionPattern);
+    if (regionMatch) {
+      currentRegion = { id: regionMatch[2], name: regionMatch[1] };
+      continue;
+    }
+    if (!line.startsWith("|")) {
+      continue;
+    }
+
+    const cells = splitMarkdownTableRow(line);
+    if (cells[0] === "Location") {
+      if (cells.join("\u0000") !== expectedHeaders.join("\u0000")) {
+        throw new Error(`Tuber review table header changed at line ${lineIndex + 1}`);
+      }
+      continue;
+    }
+    if (cells.every((cell) => /^:?-{3,}:?$/.test(cell))) {
+      continue;
+    }
+    if (cells.length !== expectedHeaders.length) {
+      throw new Error(
+        `Tuber review row at line ${lineIndex + 1} has ${cells.length} cells; expected ${expectedHeaders.length}`,
+      );
+    }
+    if (!currentRegion) {
+      throw new Error(`Tuber review row at line ${lineIndex + 1} has no region heading`);
+    }
+
+    const location = parseReviewLabel(cells[0], "location", "Tuber");
+    const province = parseReviewLabel(cells[1], "province", "Tuber");
+    const area = parseReviewLabel(cells[2], "area", "Tuber");
+    const context = [
+      "EU5 start date: 1337",
+      `Region: ${currentRegion.name} (${currentRegion.id})`,
+      `Area: ${area.name} (${area.id})`,
+      `Province: ${province.name} (${province.id})`,
+      `Climate: ${uncodeCell(cells[3])}`,
+      `Vegetation: ${uncodeCell(cells[4])}`,
+      `Vanilla RGO: ${uncodeCell(cells[5])}`,
+      `Historical RGOs - Global RGO: ${uncodeCell(cells[6])}`,
+      `Just Goods startup override: ${uncodeCell(cells[7])}`,
+      "Research historically appropriate tuber cultivation; distinguish pre-1337 cultivation from later diffusion.",
+    ].join("; ");
+    locations.push({
+      id: location.id,
+      englishName: location.name,
+      context,
+      eu5Province: province.name,
+      eu5ProvinceId: province.id,
+      eu5Area: area.name,
+      eu5AreaId: area.id,
+      eu5Region: currentRegion.name,
+      eu5RegionId: currentRegion.id,
+    });
+  }
+
+  if (locations.length === 0) {
+    throw new Error("Tuber review inventory contains no candidate rows");
+  }
+  if (new Set(locations.map((location) => location.id)).size !== locations.length) {
+    throw new Error("The tuber review table contains duplicate location IDs");
+  }
+  return locations;
 }
 
 export function parseLocationInput(value: unknown): LocationInput[] {

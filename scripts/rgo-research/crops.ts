@@ -2,7 +2,8 @@ import { readdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
 import type { CropMatch } from "./model.js";
 
-type RgoSource = "vanilla" | "just-goods" | "just-fruits";
+type RgoSource = "vanilla" | "just-goods" | "just-fruits" | "just-tubers";
+type ProjectRgoSource = Extract<RgoSource, "just-fruits" | "just-tubers">;
 
 export interface RgoGood {
   id: string;
@@ -14,6 +15,7 @@ export interface RgoGood {
 
 interface AliasEntry {
   id: string;
+  source?: ProjectRgoSource;
   aliases: Record<string, string[]>;
 }
 
@@ -45,6 +47,9 @@ function parseAliasEntries(value: unknown, key: string): AliasEntry[] {
       entry === null ||
       !("id" in entry) ||
       typeof entry.id !== "string" ||
+      ("source" in entry &&
+        entry.source !== "just-fruits" &&
+        entry.source !== "just-tubers") ||
       !("aliases" in entry) ||
       typeof entry.aliases !== "object" ||
       entry.aliases === null ||
@@ -60,7 +65,11 @@ function parseAliasEntries(value: unknown, key: string): AliasEntry[] {
       }
       aliases[language] = terms;
     }
-    return { id: entry.id, aliases };
+    return {
+      id: entry.id,
+      ...(typeof entry.source === "string" ? { source: entry.source } : {}),
+      aliases,
+    };
   });
 }
 
@@ -220,11 +229,12 @@ export async function loadRgoGoodsCatalog(
       !/^[a-z][a-z0-9_]*$/.test(entry.id) ||
       catalog.has(entry.id)
     ) {
-      throw new Error(`Invalid or duplicate planned Just Fruits RGO: ${entry.id}`);
+      throw new Error(`Invalid or duplicate planned RGO: ${entry.id}`);
     }
+    const source = entry.source ?? "just-fruits";
     catalog.set(entry.id, {
       id: entry.id,
-      sources: new Set(["just-fruits"]),
+      sources: new Set([source]),
       foodOutput: null,
       preferenceRank: 1,
       aliasesByLanguage: new Map(),
@@ -235,7 +245,11 @@ export async function loadRgoGoodsCatalog(
   const seenAliases = new Set<string>();
   for (const entry of config.availableRgoAliases) {
     const good = catalog.get(entry.id);
-    if (!good || good.sources.has("just-fruits")) {
+    if (
+      !good ||
+      good.sources.has("just-fruits") ||
+      good.sources.has("just-tubers")
+    ) {
       throw new Error(
         `Alias entry ${entry.id} must refer to a vanilla or Just Goods raw material`,
       );

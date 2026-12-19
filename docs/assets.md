@@ -1,16 +1,18 @@
 # Image assets
 
-The synthesis artwork is stored in this repository under
+The fruit, orchard, and tuber artwork is stored in this repository under
 `main_menu/gfx/interface/icons/`. The `trade_goods` and `modifier_types`
 directories contain the base goods icons and their modifier variants;
 `trade_goods/illustrations` contains the larger goods illustrations.
+Tuber icons are `cassava`, `sweetpotato`, and `taro`; their PNG sources and
+game-ready DDS files are checked into the same directories as the fruit art.
 
 The compositor, vanilla-icon importer, and DDS converter are maintained in
 the sibling [EU5 Image Tools](https://github.com/chrismac39/eu5-image-tools)
 repository. From that repository, set `$modRoot` to this checkout and use:
 
 ```powershell
-$modRoot = "C:\path\to\Just-Fruits"
+$modRoot = "C:\path\to\RGO-Expansion"
 $graphics = Join-Path $modRoot "main_menu\gfx"
 $goods = Join-Path $graphics "interface\icons\trade_goods"
 $modifierTypes = Join-Path $graphics "interface\icons\modifier_types"

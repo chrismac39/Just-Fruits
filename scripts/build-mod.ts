@@ -15,7 +15,7 @@ const rootDirectory = path.resolve(
   "..",
 );
 const localConfigPath = ".local/rgo-research.json";
-const outputDirectory = path.join(rootDirectory, "dist", "just_fruits");
+const outputDirectory = path.join(rootDirectory, "dist", "rgo_expansion");
 const utf8Bom = "\uFEFF";
 const vanillaDerivedEventPath =
   "in_game/events/0000_just_fruits_lancaster.txt";
@@ -28,6 +28,7 @@ interface LocalConfig {
 
 interface PhaseOneGood {
   id: string;
+  baseline: "cheese" | "potato";
   defaultMarketPrice?: number;
   transportCost?: number;
   rgb: [number, number, number];
@@ -97,9 +98,18 @@ interface BuildInput {
   postLobbyRgoOverrides: RgoAssignment[];
   fruitDiscoveryAreas: Map<string, string[]>;
   vanillaFruitBlock: string;
+  vanillaPotatoBlock: string;
   lancasterEventOverride: string;
   artworkFiles: Map<string, Buffer>;
   metadata: string;
+}
+
+export function includeTuberHandoffPreview(
+  assignments: RgoAssignment[],
+  tuberHandoffs: RgoAssignment[],
+  includePreview: boolean,
+): RgoAssignment[] {
+  return includePreview ? [...assignments, ...tuberHandoffs] : assignments;
 }
 
 function isRgbTuple(value: unknown): value is [number, number, number] {
@@ -842,6 +852,58 @@ function transformVanillaFruitBlock(
   return `${transformed.slice(0, -2)}\n\t${additions}\n}`;
 }
 
+function transformVanillaPotatoBlock(
+  vanillaPotatoBlock: string,
+  good: PhaseOneGood,
+): string {
+  if (
+    /^[ \t]*no_demand_if_no_market_availability[ \t]*=/m.test(
+      vanillaPotatoBlock,
+    )
+  ) {
+    throw new Error(
+      "The vanilla potato definition unexpectedly has a market-availability gate",
+    );
+  }
+  let transformed = vanillaPotatoBlock.replace(/^potato(?=[ \t]*=)/m, good.id);
+  let colorReplacements = 0;
+  transformed = transformed.replace(
+    /^([ \t]*color[ \t]*=[ \t]*)goods_potato([ \t]*)$/gm,
+    (_line, prefix: string, suffix: string) => {
+      colorReplacements += 1;
+      return `${prefix}goods_${good.id}${suffix}`;
+    },
+  );
+  if (
+    !transformed.startsWith(`${good.id} = {`) ||
+    colorReplacements !== 1
+  ) {
+    throw new Error(
+      `Could not safely specialize the vanilla potato definition for ${good.id}`,
+    );
+  }
+  transformed = replaceTopLevelBlock(
+    transformed,
+    "custom_tags",
+    `custom_tags = { ${good.customTags.join(" ")} }`,
+  );
+
+  const originPattern = /^[ \t]*origin_in_new_world[ \t]*=[ \t]*yes[ \t]*\r?\n?/gm;
+  const originMatches = [...transformed.matchAll(originPattern)];
+  const isNewWorldGood = good.customTags.includes("new_world_goods");
+  if (originMatches.length !== 1) {
+    throw new Error(
+      `Vanilla potato origin flag does not match the expected baseline for ${good.id}`,
+    );
+  }
+  if (!isNewWorldGood) {
+    transformed = transformed.replace(originPattern, "");
+  }
+  const definition = transformed.trimEnd();
+  const definitionWithoutClosingBrace = definition.slice(0, -1).trimEnd();
+  return `${definitionWithoutClosingBrace}\n\tno_demand_if_no_market_availability = yes\n}\n`;
+}
+
 export function parseGoodsConfig(value: unknown): PhaseOneGood[] {
   const record = requireRecord(value, "config/phase-one-rgo-goods.json");
   if (record.version !== 1 || !Array.isArray(record.goods)) {
@@ -855,6 +917,10 @@ export function parseGoodsConfig(value: unknown): PhaseOneGood[] {
       !isRgbTuple(good.rgb)
     ) {
       throw new Error(`Phase 1 good ${id} has an invalid ID or RGB color`);
+    }
+    const baseline = good.baseline ?? "cheese";
+    if (baseline !== "cheese" && baseline !== "potato") {
+      throw new Error(`Phase 1 good ${id} has an unsupported baseline`);
     }
     if (
       !Array.isArray(good.customTags) ||
@@ -904,6 +970,7 @@ export function parseGoodsConfig(value: unknown): PhaseOneGood[] {
     }
     return {
       id,
+      baseline,
       defaultMarketPrice,
       transportCost,
       rgb: good.rgb,
@@ -1051,7 +1118,9 @@ function assertSameIds(
   }
 }
 
-async function loadBuildInput(): Promise<BuildInput> {
+async function loadBuildInput(
+  includeTuberPreview = false,
+): Promise<BuildInput> {
   const localConfig = await readLocalConfig();
   const gamePath = path.resolve(rootDirectory, localConfig.gamePath);
   const localizationLanguages = await discoverSupportedLanguages(gamePath);
@@ -1192,15 +1261,24 @@ async function loadBuildInput(): Promise<BuildInput> {
       good: decisions.wineToGrapes.targetGood,
     })),
   );
+  const assignmentsWithTuberPreview = includeTuberHandoffPreview(
+    assignments,
+    decisions.tuberHandoffs,
+    includeTuberPreview,
+  );
   if (
-    new Set(assignments.map((assignment) => assignment.locationId)).size !==
-    assignments.length
+    new Set(
+      assignmentsWithTuberPreview.map((assignment) => assignment.locationId),
+    ).size !== assignmentsWithTuberPreview.length
   ) {
     throw new Error("Phase 1 RGO decision sources contain duplicate locations");
   }
-  if (assignments.length !== decisions.assignmentCount) {
+  const expectedAssignmentCount =
+    decisions.assignmentCount +
+    (includeTuberPreview ? decisions.tuberHandoffs.length : 0);
+  if (assignmentsWithTuberPreview.length !== expectedAssignmentCount) {
     throw new Error(
-      `Approved assignment count is ${assignments.length}; expected ${decisions.assignmentCount}`,
+      `Starting assignment count is ${assignmentsWithTuberPreview.length}; expected ${expectedAssignmentCount}`,
     );
   }
 
@@ -1238,17 +1316,22 @@ async function loadBuildInput(): Promise<BuildInput> {
     path.join(gamePath, "in_game", "map_data", "definitions.txt"),
     "utf8",
   );
+  const fruitGoodIds = new Set(
+    goods
+      .filter((good) => good.baseline === "cheese")
+      .map((good) => good.id),
+  );
   const madagascarFruitGoods = resolveMadagascarFruitGoods(
-    assignments,
+    assignmentsWithTuberPreview,
     vanillaMapDefinitions,
     vanillaLocationIds,
-    new Set(goods.map((good) => good.id)),
+    fruitGoodIds,
   );
   const fruitDiscoveryAreas = resolveFruitDiscoveryAreas(
     assignments,
     vanillaMapDefinitions,
     vanillaLocationIds,
-    new Set(goods.map((good) => good.id)),
+    fruitGoodIds,
   );
   const vanillaLancasterEventFile = await readFile(
     path.join(gamePath, "in_game", "events", "DHE", "flavor_ENG.txt"),
@@ -1270,7 +1353,7 @@ async function loadBuildInput(): Promise<BuildInput> {
     decisions.wineToGrapes.sourceGood,
   );
   const postLobbyRgoOverrides = resolvePostLobbyRgoOverrides(
-    assignments,
+    assignmentsWithTuberPreview,
     justGoodsRgoAssignments,
   );
   assertSameIds(
@@ -1278,7 +1361,7 @@ async function loadBuildInput(): Promise<BuildInput> {
     effectiveWineLocations,
     "Approved Wine-to-Grapes locations and effective installed Wine RGOs",
   );
-  for (const assignment of assignments) {
+  for (const assignment of assignmentsWithTuberPreview) {
     if (
       !vanillaLocationIds.has(assignment.locationId) ||
       !globalLocationIds.has(assignment.locationId)
@@ -1313,7 +1396,10 @@ async function loadBuildInput(): Promise<BuildInput> {
     }
   }
   for (const good of goods) {
-    if (!assignments.some((assignment) => assignment.good === good.id)) {
+    if (
+      good.baseline === "cheese" &&
+      !assignments.some((assignment) => assignment.good === good.id)
+    ) {
       throw new Error(`Planned good ${good.id} has no approved assignments`);
     }
   }
@@ -1325,6 +1411,10 @@ async function loadBuildInput(): Promise<BuildInput> {
   const vanillaFruitBlock = extractTopLevelBlock(
     vanillaFood.replace(/^\uFEFF/, "").replace(/\r\n/g, "\n"),
     "fruit",
+  );
+  const vanillaPotatoBlock = extractTopLevelBlock(
+    vanillaFood.replace(/^\uFEFF/, "").replace(/\r\n/g, "\n"),
+    "potato",
   );
   const cheeseGoodFile = await readFile(
     path.join(justGoodsGoodsDirectory, "just_cheese_produced_goods.txt"),
@@ -1367,7 +1457,7 @@ async function loadBuildInput(): Promise<BuildInput> {
     ".metadata/metadata.json",
   );
   if (
-    parsedMetadata.id !== "just_fruits" ||
+    parsedMetadata.id !== "rgo_expansion" ||
     parsedMetadata.game_id !== "eu5" ||
     parsedMetadata.supported_game_version !== "1.4.*"
   ) {
@@ -1378,10 +1468,11 @@ async function loadBuildInput(): Promise<BuildInput> {
     goods,
     localizationFiles,
     cheeseBaseline,
-    assignments,
+    assignments: assignmentsWithTuberPreview,
     postLobbyRgoOverrides,
     fruitDiscoveryAreas,
     vanillaFruitBlock,
+    vanillaPotatoBlock,
     lancasterEventOverride,
     artworkFiles,
     metadata,
@@ -1392,11 +1483,18 @@ export function renderGoods(
   goods: PhaseOneGood[],
   vanillaFruitBlock: string,
   baseline: CheeseBaseline,
+  vanillaPotatoBlock = "",
 ): string {
   const fruitGoods = goods
-    .map((good) =>
-      transformVanillaFruitBlock(vanillaFruitBlock, good, baseline),
-    )
+    .map((good) => {
+      if (good.baseline === "potato") {
+        if (!vanillaPotatoBlock) {
+          throw new Error(`Missing vanilla potato template for ${good.id}`);
+        }
+        return transformVanillaPotatoBlock(vanillaPotatoBlock, good);
+      }
+      return transformVanillaFruitBlock(vanillaFruitBlock, good, baseline);
+    })
     .join("\n\n");
   return `${fruitGoods}\n\n${renderLegacyFruitDemandPatch()}`;
 }
@@ -1436,7 +1534,7 @@ export function renderLegacyFruitEventDemandPatch(): string {
 export function renderFruitSpecialDemands(goods: PhaseOneGood[]): string {
   return `${goods
     .map(
-      (good) => `just_fruits_${good.id}_found = {
+      (good) => `${good.baseline === "potato" ? "just_tubers" : "just_fruits"}_${good.id}_found = {
 \t${good.id} = 5
 
 \thidden = no
@@ -1801,6 +1899,7 @@ function generatedTextFiles(input: BuildInput): Map<string, string> {
         input.goods,
         input.vanillaFruitBlock,
         input.cheeseBaseline,
+        input.vanillaPotatoBlock,
       ),
     ],
     [
@@ -1813,11 +1912,16 @@ function generatedTextFiles(input: BuildInput): Map<string, string> {
     ],
     [
       "in_game/common/on_action/just_fruits_discovery_on_actions.txt",
-      renderFruitDiscoveryOnActions(input.goods),
+      renderFruitDiscoveryOnActions(
+        input.goods.filter((good) => good.baseline === "cheese"),
+      ),
     ],
     [
       "in_game/events/just_fruits_discovery_events.txt",
-      renderFruitDiscoveryEvents(input.goods, input.fruitDiscoveryAreas),
+      renderFruitDiscoveryEvents(
+        input.goods.filter((good) => good.baseline === "cheese"),
+        input.fruitDiscoveryAreas,
+      ),
     ],
     [
       "in_game/events/0000_just_fruits_lancaster.txt",
@@ -1914,7 +2018,10 @@ async function loadLocalizationFiles(
       `main_menu/localization/${language}/just_fruits_generated_l_${language}.yml`;
     const generatedLocalization = [
       `l_${language}:`,
-      ...renderFruitDiscoveryLocalizationEntries(goods, goodsNames),
+      ...renderFruitDiscoveryLocalizationEntries(
+        goods.filter((good) => good.baseline === "cheese"),
+        goodsNames,
+      ),
       ...renderModifierLocalizationEntries(goods),
       "",
     ].join("\n");
@@ -2111,19 +2218,30 @@ async function buildOutput(input: BuildInput): Promise<void> {
 
 async function main(): Promise<void> {
   const args = process.argv.slice(2);
-  const validateOnly = args.length === 1 && args[0] === "--check";
-  if (args.length > 0 && !validateOnly) {
-    throw new Error("Usage: npm run build:mod [-- --check]");
+  const allowedArgs = new Set(["--check", "--preview-tuber-handoffs"]);
+  if (
+    args.some((arg) => !allowedArgs.has(arg)) ||
+    new Set(args).size !== args.length
+  ) {
+    throw new Error(
+      "Usage: npm run build:mod [-- --check] [--preview-tuber-handoffs]",
+    );
   }
-  const input = await loadBuildInput();
+  const validateOnly = args.includes("--check");
+  const includeTuberPreview = args.includes("--preview-tuber-handoffs");
+  const input = await loadBuildInput(includeTuberPreview);
   if (validateOnly) {
     await validateOutput(input);
-    console.log("Validated dist/just_fruits against the approved inventory and installed sources.");
+    console.log(
+      includeTuberPreview
+        ? "Validated dist/rgo_expansion with provisional tuber handoffs against installed sources."
+        : "Validated dist/rgo_expansion against the approved inventory and installed sources.",
+    );
     return;
   }
   await buildOutput(input);
   console.log(
-    `Built and validated dist/just_fruits with ${input.assignments.length} starting RGO assignments and ${input.artworkFiles.size} DDS artwork files.`,
+    `Built and validated dist/rgo_expansion with ${input.assignments.length} starting RGO assignments${includeTuberPreview ? " (including 10 provisional tuber handoffs)" : ""} and ${input.artworkFiles.size} DDS artwork files.`,
   );
 }
 

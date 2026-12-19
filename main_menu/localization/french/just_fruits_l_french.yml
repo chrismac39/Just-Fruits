@@ -1,4 +1,10 @@
 ﻿l_french:
+ cassava: "Cassava"
+ cassava_desc: "Cassava, also known as manioc or yuca, is a starchy root crop cultivated for its edible tubers."
+ sweetpotato: "Sweet Potato"
+ sweetpotato_desc: "Sweet potatoes are starchy underground crops cultivated for food across tropical and subtropical regions."
+ taro: "Taro"
+ taro_desc: "Taro is a starchy root crop cultivated across tropical regions for its edible corms."
  africa_orchard: "Afrotropic"
  africa_orchard_desc: "African orchard and agroforestry systems yield a wide range of fruit and nut crops, including safou, baobab, marula, and African star apple."
  america_temperate_orchard: "Nearctic"

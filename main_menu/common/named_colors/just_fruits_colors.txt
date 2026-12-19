@@ -14,4 +14,7 @@
 	goods_mediterranean_orchard = rgb { 188 87 67 }
 	goods_pineapple = rgb { 215 164 40 }
 	goods_tamarind = rgb { 99 86 51 }
+	goods_cassava = rgb { 190 155 94 }
+	goods_sweetpotato = rgb { 196 91 69 }
+	goods_taro = rgb { 137 88 135 }
 }
