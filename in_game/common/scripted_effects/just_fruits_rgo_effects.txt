@@ -1,0 +1,2978 @@
+﻿just_fruits_assign_africa_orchard = {
+	location:poli = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:dungu = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:bria = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:sanaga = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:mai_ndombe = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:isinguro = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:moana_kassongo = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:kaiama = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:nupeko = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:chibango = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:kilemba = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:lubudi = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:popocabaca = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:bacuma = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:luquemba = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:andranosoa = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:ihosy = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:kavitaha = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:mahabo = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:yo = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:dia = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:sanzana = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:agulhas = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:chariguriqua = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:cochoqua = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:damasonqua = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:goringhaikona = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:paarl = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:gydo = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:kaditshwene = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:umhlanga = {
+		change_raw_material = goods:africa_orchard
+	}
+	location:umngazi = {
+		change_raw_material = goods:africa_orchard
+	}
+}
+
+just_fruits_assign_america_temperate_orchard = {
+	location:koasati = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:atahachi = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:casiste = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:guazoco = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:capachequi = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:mikasuki = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:kawenote = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:oronia = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:tsikahiotsisto = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:cattaraugus = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:esquatak = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:ambraw = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:micewehudehik = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:tywhapita = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:capino = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:koroa = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:nashua = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:nooherooka = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:pamticough = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:joara = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:waxhaw = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:mahoning_oh = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:mineami = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:tohickon = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:attaock = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:scatacook = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:hatchie = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:pelisipi = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:satapo = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:weyanock = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:mowhemencho = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:susquehannock = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:muhwaosipi = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:mendota = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:ayays = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:palisema = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:aguacay = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:owatonna = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:maanaagi_iixodagish = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:ruhptare = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:kisatchie = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:sihabi = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:tewaukon = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:kisiskaciwani_sipiy = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:minichinas = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:river_nomlaki = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:suisin = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:chawchila = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:ukomno_om = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+	location:umatilla = {
+		change_raw_material = goods:america_temperate_orchard
+	}
+}
+
+just_fruits_assign_america_tropical_orchard = {
+	location:manta = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:tsachila = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:chatuza = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:utkhupampa = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:panatahuas = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:guanay = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:surui_paiter = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:moxos = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:kajabi = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:imbau = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:porto_tibirica = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:piracicaba = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:sapukaia = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:aroas = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:montes_claros = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:goianas = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:rio_pomba = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:ita_atiaia = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:taubate = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:borun = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:auwe = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:itya_mahadu = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:eleuthera = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:jumento = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:macaca = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:habana = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:jagua = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:ayamaco = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:yuma = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:haniguayagua = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:nagarando = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:nacaome = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:coctu = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:escoria = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:terbi = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:ceibal = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:totobiegosode = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:tunupegosode = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:enxet = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:nenlhet = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:tapiete = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:qom_caia = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:cuareim = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:pairindi = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:uruguay = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:qollaxalec = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:ndyuka = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:palikur = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:patos = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:tatahuitalpan = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:tututepec = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:cihuatlan = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+	location:tlapacoya = {
+		change_raw_material = goods:america_tropical_orchard
+	}
+}
+
+just_fruits_assign_asia_tropical_orchard = {
+	location:kokrajhar = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:muktagacha = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:mara_india = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:chai = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:kulada = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:pinghe = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:zhaoxin = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:kaptai = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:bang_keng = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:thandaunggyi = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:mongyang = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:phanom_rung = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:angkor_borei = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:beruas = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:prasong = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:hong_chau = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:chi_la = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:sindangkasih = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:babar = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:kupang = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:caraga = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:sanana = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:lahad_datu = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:hulu_jelai = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:prabumulih = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:sipura = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:kamoro = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:siar = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:kandavu = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:cemuhi = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:gogodala = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:binandere = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:angoram = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:rawa_papua = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:nisa = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:makira = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:saa = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:roviana = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:gaua = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:akei = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:baham = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:guahan = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:whangarei = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:patea = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:kaiapoi = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:kohala = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:kaua_i = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:zhengcheng = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:yangshuo = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:lehui = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+	location:yot_ou = {
+		change_raw_material = goods:asia_tropical_orchard
+	}
+}
+
+just_fruits_assign_banana = {
+	location:raipur_bengal = {
+		change_raw_material = goods:banana
+	}
+	location:hajipur = {
+		change_raw_material = goods:banana
+	}
+	location:gbabiri = {
+		change_raw_material = goods:banana
+	}
+	location:seke_gabun = {
+		change_raw_material = goods:banana
+	}
+	location:ngume = {
+		change_raw_material = goods:banana
+	}
+	location:hanagal = {
+		change_raw_material = goods:banana
+	}
+	location:tirukoilur = {
+		change_raw_material = goods:banana
+	}
+	location:kavalan = {
+		change_raw_material = goods:banana
+	}
+	location:kaabu = {
+		change_raw_material = goods:banana
+	}
+	location:epe = {
+		change_raw_material = goods:banana
+	}
+	location:sangliat_dol = {
+		change_raw_material = goods:banana
+	}
+	location:tutuala = {
+		change_raw_material = goods:banana
+	}
+	location:casiguran = {
+		change_raw_material = goods:banana
+	}
+	location:tagloc = {
+		change_raw_material = goods:banana
+	}
+	location:padas = {
+		change_raw_material = goods:banana
+	}
+	location:tungkal = {
+		change_raw_material = goods:banana
+	}
+	location:cabinda_kongo = {
+		change_raw_material = goods:banana
+	}
+	location:karia = {
+		change_raw_material = goods:banana
+	}
+	location:beanka = {
+		change_raw_material = goods:banana
+	}
+	location:kanum = {
+		change_raw_material = goods:banana
+	}
+	location:kaulong = {
+		change_raw_material = goods:banana
+	}
+	location:taveuni = {
+		change_raw_material = goods:banana
+	}
+	location:suau = {
+		change_raw_material = goods:banana
+	}
+	location:awyi = {
+		change_raw_material = goods:banana
+	}
+	location:bannoni = {
+		change_raw_material = goods:banana
+	}
+	location:ambrym = {
+		change_raw_material = goods:banana
+	}
+	location:moskona = {
+		change_raw_material = goods:banana
+	}
+	location:haapai = {
+		change_raw_material = goods:banana
+	}
+	location:mareeg = {
+		change_raw_material = goods:banana
+	}
+	location:jilib = {
+		change_raw_material = goods:banana
+	}
+	location:galkayo = {
+		change_raw_material = goods:banana
+	}
+	location:nacala = {
+		change_raw_material = goods:banana
+	}
+	location:chiluane = {
+		change_raw_material = goods:banana
+	}
+	location:sabu = {
+		change_raw_material = goods:banana
+	}
+}
+
+just_fruits_assign_citrus_orchard = {
+	location:iskenderun = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:al_aythamah = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:muhayil = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:al_haqu = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:shinas = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:corfu = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:arta = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:jaintiapur = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:jaffa = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:dangtu = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:ruijin = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:huangyan = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:al_bayda = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:kharibta = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:manadeley = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:osuna = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:velez_rubio = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:silves = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:amyint = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:panaon = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:mistretta = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:yatsushiro_higo = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:kawachi = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:soalara = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:ksar_ibn_senane = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:jahrom = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:ramsheh = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:narmashir = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:manujan = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:masjed_soleyman = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:astarabad = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:duanxi = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:ibo = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:zanzibar = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:chikwanda = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:cefalu = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:cosenza = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:scalea = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:reggiocal = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:syracuse = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:salerno = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:savona = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:ventimiglia = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:nabeul = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:qalyub = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:sabt_bani_bishr = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:jalalabad = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:asadabad_kunar = {
+		change_raw_material = goods:citrus_orchard
+	}
+	location:khost = {
+		change_raw_material = goods:citrus_orchard
+	}
+}
+
+just_fruits_assign_coconut = {
+	location:dhansiri = {
+		change_raw_material = goods:coconut
+	}
+	location:ratnagiri = {
+		change_raw_material = goods:coconut
+	}
+	location:visakhapatnam = {
+		change_raw_material = goods:coconut
+	}
+	location:kochi = {
+		change_raw_material = goods:coconut
+	}
+	location:sitavaka = {
+		change_raw_material = goods:coconut
+	}
+	location:kracheh = {
+		change_raw_material = goods:coconut
+	}
+	location:bawean = {
+		change_raw_material = goods:coconut
+	}
+	location:damar = {
+		change_raw_material = goods:coconut
+	}
+	location:simeulue = {
+		change_raw_material = goods:coconut
+	}
+	location:manabondro = {
+		change_raw_material = goods:coconut
+	}
+	location:antalaha = {
+		change_raw_material = goods:coconut
+	}
+	location:rodrigues = {
+		change_raw_material = goods:coconut
+	}
+	location:kaweinag = {
+		change_raw_material = goods:coconut
+	}
+	location:mussau = {
+		change_raw_material = goods:coconut
+	}
+	location:carteret_atoll = {
+		change_raw_material = goods:coconut
+	}
+	location:kabara_atoll = {
+		change_raw_material = goods:coconut
+	}
+	location:beqa_lagoon = {
+		change_raw_material = goods:coconut
+	}
+	location:nengone = {
+		change_raw_material = goods:coconut
+	}
+	location:ouvea_atoll = {
+		change_raw_material = goods:coconut
+	}
+	location:nidula = {
+		change_raw_material = goods:coconut
+	}
+	location:muyua = {
+		change_raw_material = goods:coconut
+	}
+	location:umboi = {
+		change_raw_material = goods:coconut
+	}
+	location:vangunu = {
+		change_raw_material = goods:coconut
+	}
+	location:ambae = {
+		change_raw_material = goods:coconut
+	}
+	location:abun = {
+		change_raw_material = goods:coconut
+	}
+	location:chuuk = {
+		change_raw_material = goods:coconut
+	}
+	location:satawan_atoll = {
+		change_raw_material = goods:coconut
+	}
+	location:pulusuk_atoll = {
+		change_raw_material = goods:coconut
+	}
+	location:ailinglaplap_atoll = {
+		change_raw_material = goods:coconut
+	}
+	location:bikini_atoll = {
+		change_raw_material = goods:coconut
+	}
+	location:arno_atoll = {
+		change_raw_material = goods:coconut
+	}
+	location:taka_atoll = {
+		change_raw_material = goods:coconut
+	}
+	location:wotje_atoll = {
+		change_raw_material = goods:coconut
+	}
+	location:maiana_atoll = {
+		change_raw_material = goods:coconut
+	}
+	location:tabiteuea_atoll = {
+		change_raw_material = goods:coconut
+	}
+	location:aratika_atoll = {
+		change_raw_material = goods:coconut
+	}
+	location:toau_atoll = {
+		change_raw_material = goods:coconut
+	}
+	location:tikehau_atoll = {
+		change_raw_material = goods:coconut
+	}
+	location:motutunga_atoll = {
+		change_raw_material = goods:coconut
+	}
+	location:nganaa_nui_atoll = {
+		change_raw_material = goods:coconut
+	}
+	location:raroia_atoll = {
+		change_raw_material = goods:coconut
+	}
+	location:taenga_atoll = {
+		change_raw_material = goods:coconut
+	}
+	location:nukunonu_atoll = {
+		change_raw_material = goods:coconut
+	}
+	location:manuae_atoll = {
+		change_raw_material = goods:coconut
+	}
+	location:manihi_atoll = {
+		change_raw_material = goods:coconut
+	}
+	location:acteon = {
+		change_raw_material = goods:coconut
+	}
+	location:chibuene = {
+		change_raw_material = goods:coconut
+	}
+}
+
+just_fruits_assign_coffee = {
+	location:rijal_almaa = {
+		change_raw_material = goods:coffee
+	}
+	location:hudaida = {
+		change_raw_material = goods:coffee
+	}
+}
+
+just_fruits_assign_cotton = {
+	location:firuzabad_bahraich = {
+		change_raw_material = goods:cotton
+	}
+}
+
+just_fruits_assign_datepalm = {
+	location:al_bidda = {
+		change_raw_material = goods:datepalm
+	}
+	location:ash_shuaybah_hail = {
+		change_raw_material = goods:datepalm
+	}
+	location:an_nasifah = {
+		change_raw_material = goods:datepalm
+	}
+	location:al_thulayma = {
+		change_raw_material = goods:datepalm
+	}
+	location:khaybar = {
+		change_raw_material = goods:datepalm
+	}
+	location:al_muwaylih = {
+		change_raw_material = goods:datepalm
+	}
+	location:yalamlam = {
+		change_raw_material = goods:datepalm
+	}
+	location:medina = {
+		change_raw_material = goods:datepalm
+	}
+	location:al_hawra = {
+		change_raw_material = goods:datepalm
+	}
+	location:yanbu_an_nakhil = {
+		change_raw_material = goods:datepalm
+	}
+	location:habiyah = {
+		change_raw_material = goods:datepalm
+	}
+	location:buraydah = {
+		change_raw_material = goods:datepalm
+	}
+	location:al_huwayyit = {
+		change_raw_material = goods:datepalm
+	}
+	location:fadak = {
+		change_raw_material = goods:datepalm
+	}
+	location:al_qaiyah = {
+		change_raw_material = goods:datepalm
+	}
+	location:al_ghat = {
+		change_raw_material = goods:datepalm
+	}
+	location:az_zilfi = {
+		change_raw_material = goods:datepalm
+	}
+	location:al_yamamah = {
+		change_raw_material = goods:datepalm
+	}
+	location:ash_shaqiqah = {
+		change_raw_material = goods:datepalm
+	}
+	location:qalat_bishah = {
+		change_raw_material = goods:datepalm
+	}
+	location:khaybar_janoub = {
+		change_raw_material = goods:datepalm
+	}
+	location:turbah = {
+		change_raw_material = goods:datepalm
+	}
+	location:nakhal = {
+		change_raw_material = goods:datepalm
+	}
+	location:al_kamil_wal_wafi = {
+		change_raw_material = goods:datepalm
+	}
+	location:as_salafiyah = {
+		change_raw_material = goods:datepalm
+	}
+	location:abdas = {
+		change_raw_material = goods:datepalm
+	}
+	location:karbala = {
+		change_raw_material = goods:datepalm
+	}
+	location:anah = {
+		change_raw_material = goods:datepalm
+	}
+	location:qaryatayn = {
+		change_raw_material = goods:datepalm
+	}
+	location:el_balyana = {
+		change_raw_material = goods:datepalm
+	}
+	location:siwa = {
+		change_raw_material = goods:datepalm
+	}
+	location:tolga = {
+		change_raw_material = goods:datepalm
+	}
+	location:djanet = {
+		change_raw_material = goods:datepalm
+	}
+	location:ghadames = {
+		change_raw_material = goods:datepalm
+	}
+	location:al_jawf = {
+		change_raw_material = goods:datepalm
+	}
+	location:maradah = {
+		change_raw_material = goods:datepalm
+	}
+	location:brak = {
+		change_raw_material = goods:datepalm
+	}
+	location:murzuk = {
+		change_raw_material = goods:datepalm
+	}
+	location:adrar = {
+		change_raw_material = goods:datepalm
+	}
+	location:el_guerrara = {
+		change_raw_material = goods:datepalm
+	}
+	location:el_golea = {
+		change_raw_material = goods:datepalm
+	}
+	location:bechar = {
+		change_raw_material = goods:datepalm
+	}
+	location:igli = {
+		change_raw_material = goods:datepalm
+	}
+	location:tabelbala = {
+		change_raw_material = goods:datepalm
+	}
+	location:ajim = {
+		change_raw_material = goods:datepalm
+	}
+	location:zuwarah = {
+		change_raw_material = goods:datepalm
+	}
+	location:tawurgha = {
+		change_raw_material = goods:datepalm
+	}
+	location:ngaous = {
+		change_raw_material = goods:datepalm
+	}
+	location:gafsa = {
+		change_raw_material = goods:datepalm
+	}
+	location:nefta = {
+		change_raw_material = goods:datepalm
+	}
+	location:laayoune = {
+		change_raw_material = goods:datepalm
+	}
+	location:selima = {
+		change_raw_material = goods:datepalm
+	}
+	location:berber = {
+		change_raw_material = goods:datepalm
+	}
+	location:dongola = {
+		change_raw_material = goods:datepalm
+	}
+	location:washuk = {
+		change_raw_material = goods:datepalm
+	}
+	location:quban = {
+		change_raw_material = goods:datepalm
+	}
+	location:sukkur = {
+		change_raw_material = goods:datepalm
+	}
+}
+
+just_fruits_assign_eurasia_stonefruit_orchard = {
+	location:malatya = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:mudurnu = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:amasra = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:gerze = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:sufaynah = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:buzet = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:novigrad = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:strelcha = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:kowal = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:brzeg = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:monmouth = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:gemer = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:nitra = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:targoviste = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:kumayri = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:suxi = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:liuyang = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:dongxiang = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:bauge = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:mirepoix = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:issoudun = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:apt = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:brignoles = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:hapur = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:rudrapur_kumaon = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:pakpattan = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:dunga_bunga = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:albacete = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:talavera_de_la_reina = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:ficarolo = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:orte = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:palazzolo = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:camerino = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:saluzzo = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:ochi = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:kuga = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:sheberghan = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:barkdiz = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:bam_esfarayen = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:mashhad = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:meyami = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:gongju = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:tednest = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:zhuanghe = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:laoting = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:xinxiang = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:laoling = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:yangxin = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:pinglu = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:qingchi = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:pingji = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:stade = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:ebstorf = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:mayen = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:qorveh_darjazin = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:savojbolagh = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:ghazni = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:ryn = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:shilovo = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:izyaslavl = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:dingnan_anshun = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:longli = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:shizong = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:xisha = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:wolhusen = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:anyue = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:qingjian = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:turpan = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+	location:dashahai = {
+		change_raw_material = goods:eurasia_stonefruit_orchard
+	}
+}
+
+just_fruits_assign_eurasia_temperate_orchard = {
+	location:kozara = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:jagodina = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:arilje = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:tukums = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:uniejow = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:wschowa = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:chodziez = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:kaunas = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:morag = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:gora = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:royston = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:norwich = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:winchester = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:rochester = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:dundee = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:cheltenham = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:taunton = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:tecuci = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:dorohoi = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:targu_lapusnei = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:nograd = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:kalocsa = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:beaupreau = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:mauriac = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:chalon_sur_saone = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:chateau_thierry = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:sens = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:riberac = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:privas = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:villars = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:gex = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:coutances = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:blois = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:chartres = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:corbie = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:saint_marceilin = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:kalam_swat = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:oropesa = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:medina_del_campo = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:vitoria = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:sabugal = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:athlone = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:ardagh = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:longford = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:carrickfergus = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:armagh = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:fiorenzuola = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:modigliana = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:varese = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:acqui = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:hiyama = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:tsudaka = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:tama = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:bukhara = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:quchan = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:manzushir = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:pinggu = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:luxian = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:jimo = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:neihuang = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:fugou = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:yexian = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:wudi = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:zhanhua = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:baode = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:linxian = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:ruicheng = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:shilou = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:gaoping = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:anping = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:stendal = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:marburg = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:melsungen = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:oppenheim = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:lauterbach = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:amersfoort = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:gifhorn = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:buckeburg = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:saarburg = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:merseburg = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:mardanaqom = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:qarahziaoddin = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:mahabad = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:karaj_abi_dulaf = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:nahavand = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:ikryanoye = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:skopin = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:khvorostyanka = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:izdeshkovo = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:kalinkavichy = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:wlodawa = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:davyd_haradok = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:przemysl = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:zdvizhen = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:ropsk = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:krasnystaw = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:peremyl = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:usvyaty = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:sevede = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:ullensvang = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:ferrette = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:mulhouse = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:amstetten = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:mistelbach = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:passau = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:griesbach = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:erding = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:backnang = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:ptuj = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:horb = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:ravensburg = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:heilbronn = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:germersheim = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:offenburg = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+	location:hami = {
+		change_raw_material = goods:eurasia_temperate_orchard
+	}
+}
+
+just_fruits_assign_fish = {
+	location:mara = {
+		change_raw_material = goods:fish
+	}
+	location:wuthathi = {
+		change_raw_material = goods:fish
+	}
+	location:geelong = {
+		change_raw_material = goods:fish
+	}
+	location:djiralay = {
+		change_raw_material = goods:fish
+	}
+}
+
+just_fruits_assign_grapes = {
+	location:al_ukhaydir = {
+		change_raw_material = goods:grapes
+	}
+	location:tabuk_arabia = {
+		change_raw_material = goods:grapes
+	}
+	location:umm_al_ghiran = {
+		change_raw_material = goods:grapes
+	}
+	location:uyun_al_jiwa = {
+		change_raw_material = goods:grapes
+	}
+	location:tabalah = {
+		change_raw_material = goods:grapes
+	}
+	location:shaharah = {
+		change_raw_material = goods:grapes
+	}
+	location:najran = {
+		change_raw_material = goods:grapes
+	}
+	location:al_qara = {
+		change_raw_material = goods:grapes
+	}
+	location:musaymir = {
+		change_raw_material = goods:grapes
+	}
+	location:pakrac = {
+		change_raw_material = goods:grapes
+	}
+	location:ormenio = {
+		change_raw_material = goods:grapes
+	}
+	location:stary_tekov = {
+		change_raw_material = goods:grapes
+	}
+	location:lipova = {
+		change_raw_material = goods:grapes
+	}
+	location:zalaegerszeg = {
+		change_raw_material = goods:grapes
+	}
+	location:hizan = {
+		change_raw_material = goods:grapes
+	}
+	location:tsalenjikha = {
+		change_raw_material = goods:grapes
+	}
+	location:ardahan = {
+		change_raw_material = goods:grapes
+	}
+	location:ukbara = {
+		change_raw_material = goods:grapes
+	}
+	location:baalbek = {
+		change_raw_material = goods:grapes
+	}
+	location:ushmum_tannah = {
+		change_raw_material = goods:grapes
+	}
+	location:brienne = {
+		change_raw_material = goods:grapes
+	}
+	location:epernay = {
+		change_raw_material = goods:grapes
+	}
+	location:orthez = {
+		change_raw_material = goods:grapes
+	}
+	location:bazas = {
+		change_raw_material = goods:grapes
+	}
+	location:mantes = {
+		change_raw_material = goods:grapes
+	}
+	location:beziers = {
+		change_raw_material = goods:grapes
+	}
+	location:amboise = {
+		change_raw_material = goods:grapes
+	}
+	location:chinon = {
+		change_raw_material = goods:grapes
+	}
+	location:calatrava = {
+		change_raw_material = goods:grapes
+	}
+	location:llucena = {
+		change_raw_material = goods:grapes
+	}
+	location:takaichi = {
+		change_raw_material = goods:grapes
+	}
+	location:pushang = {
+		change_raw_material = goods:grapes
+	}
+	location:durun = {
+		change_raw_material = goods:grapes
+	}
+	location:echemmaia = {
+		change_raw_material = goods:grapes
+	}
+	location:liebenwerda = {
+		change_raw_material = goods:grapes
+	}
+	location:paroom = {
+		change_raw_material = goods:grapes
+	}
+	location:gamrun = {
+		change_raw_material = goods:grapes
+	}
+	location:shiraz = {
+		change_raw_material = goods:grapes
+	}
+	location:ahel = {
+		change_raw_material = goods:grapes
+	}
+	location:abhar = {
+		change_raw_material = goods:grapes
+	}
+	location:mazhan = {
+		change_raw_material = goods:grapes
+	}
+	location:abiz = {
+		change_raw_material = goods:grapes
+	}
+	location:bost = {
+		change_raw_material = goods:grapes
+	}
+	location:lash_joveyn = {
+		change_raw_material = goods:grapes
+	}
+	location:kabul = {
+		change_raw_material = goods:grapes
+	}
+	location:shusef = {
+		change_raw_material = goods:grapes
+	}
+	location:vosporo = {
+		change_raw_material = goods:grapes
+	}
+	location:lusta = {
+		change_raw_material = goods:grapes
+	}
+	location:schesslitz = {
+		change_raw_material = goods:grapes
+	}
+	location:karlstadt = {
+		change_raw_material = goods:grapes
+	}
+	location:kitzingen = {
+		change_raw_material = goods:grapes
+	}
+	location:maralbexi = {
+		change_raw_material = goods:grapes
+	}
+	location:agde = {
+		change_raw_material = goods:grapes
+	}
+	location:aire = {
+		change_raw_material = goods:grapes
+	}
+	location:akhisar = {
+		change_raw_material = goods:grapes
+	}
+	location:andravida = {
+		change_raw_material = goods:grapes
+	}
+	location:antalya = {
+		change_raw_material = goods:grapes
+	}
+	location:aqmecit_prybuzhzhya = {
+		change_raw_material = goods:grapes
+	}
+	location:arad = {
+		change_raw_material = goods:grapes
+	}
+	location:arezzo = {
+		change_raw_material = goods:grapes
+	}
+	location:asti = {
+		change_raw_material = goods:grapes
+	}
+	location:auneau = {
+		change_raw_material = goods:grapes
+	}
+	location:avallon = {
+		change_raw_material = goods:grapes
+	}
+	location:avellino = {
+		change_raw_material = goods:grapes
+	}
+	location:aydincik = {
+		change_raw_material = goods:grapes
+	}
+	location:aytos = {
+		change_raw_material = goods:grapes
+	}
+	location:baden = {
+		change_raw_material = goods:grapes
+	}
+	location:barbastro = {
+		change_raw_material = goods:grapes
+	}
+	location:beaugency = {
+		change_raw_material = goods:grapes
+	}
+	location:beaujeu = {
+		change_raw_material = goods:grapes
+	}
+	location:beaune = {
+		change_raw_material = goods:grapes
+	}
+	location:beirut = {
+		change_raw_material = goods:grapes
+	}
+	location:bekarlar = {
+		change_raw_material = goods:grapes
+	}
+	location:belfort = {
+		change_raw_material = goods:grapes
+	}
+	location:benauges = {
+		change_raw_material = goods:grapes
+	}
+	location:bergerac = {
+		change_raw_material = goods:grapes
+	}
+	location:bihar = {
+		change_raw_material = goods:grapes
+	}
+	location:bordeaux = {
+		change_raw_material = goods:grapes
+	}
+	location:bosa = {
+		change_raw_material = goods:grapes
+	}
+	location:brno = {
+		change_raw_material = goods:grapes
+	}
+	location:bruck_leitha = {
+		change_raw_material = goods:grapes
+	}
+	location:buda = {
+		change_raw_material = goods:grapes
+	}
+	location:buzau = {
+		change_raw_material = goods:grapes
+	}
+	location:casale = {
+		change_raw_material = goods:grapes
+	}
+	location:castellane = {
+		change_raw_material = goods:grapes
+	}
+	location:cesena = {
+		change_raw_material = goods:grapes
+	}
+	location:chalons_champagne = {
+		change_raw_material = goods:grapes
+	}
+	location:chambery = {
+		change_raw_material = goods:grapes
+	}
+	location:chania = {
+		change_raw_material = goods:grapes
+	}
+	location:chinchilla = {
+		change_raw_material = goods:grapes
+	}
+	location:cividale = {
+		change_raw_material = goods:grapes
+	}
+	location:cognac = {
+		change_raw_material = goods:grapes
+	}
+	location:constantia_bul = {
+		change_raw_material = goods:grapes
+	}
+	location:corleone = {
+		change_raw_material = goods:grapes
+	}
+	location:dashev = {
+		change_raw_material = goods:grapes
+	}
+	location:devol = {
+		change_raw_material = goods:grapes
+	}
+	location:dresden = {
+		change_raw_material = goods:grapes
+	}
+	location:focsani = {
+		change_raw_material = goods:grapes
+	}
+	location:frejus = {
+		change_raw_material = goods:grapes
+	}
+	location:gagi = {
+		change_raw_material = goods:grapes
+	}
+	location:gjakova = {
+		change_raw_material = goods:grapes
+	}
+	location:gourdon = {
+		change_raw_material = goods:grapes
+	}
+	location:goychay = {
+		change_raw_material = goods:grapes
+	}
+	location:gynaikokastro = {
+		change_raw_material = goods:grapes
+	}
+	location:hachberg = {
+		change_raw_material = goods:grapes
+	}
+	location:hatunsaray = {
+		change_raw_material = goods:grapes
+	}
+	location:haymana = {
+		change_raw_material = goods:grapes
+	}
+	location:hotalich = {
+		change_raw_material = goods:grapes
+	}
+	location:huoqiu = {
+		change_raw_material = goods:grapes
+	}
+	location:iasi = {
+		change_raw_material = goods:grapes
+	}
+	location:ilok = {
+		change_raw_material = goods:grapes
+	}
+	location:jorquera = {
+		change_raw_material = goods:grapes
+	}
+	location:jumilla = {
+		change_raw_material = goods:grapes
+	}
+	location:kaffa = {
+		change_raw_material = goods:grapes
+	}
+	location:kesan = {
+		change_raw_material = goods:grapes
+	}
+	location:khatunabad = {
+		change_raw_material = goods:grapes
+	}
+	location:kilis = {
+		change_raw_material = goods:grapes
+	}
+	location:kljuc = {
+		change_raw_material = goods:grapes
+	}
+	location:konstanz = {
+		change_raw_material = goods:grapes
+	}
+	location:korusi = {
+		change_raw_material = goods:grapes
+	}
+	location:krusevac = {
+		change_raw_material = goods:grapes
+	}
+	location:laguardia = {
+		change_raw_material = goods:grapes
+	}
+	location:lamego = {
+		change_raw_material = goods:grapes
+	}
+	location:lautrec = {
+		change_raw_material = goods:grapes
+	}
+	location:libourne = {
+		change_raw_material = goods:grapes
+	}
+	location:litomerice = {
+		change_raw_material = goods:grapes
+	}
+	location:livadeia = {
+		change_raw_material = goods:grapes
+	}
+	location:logrono = {
+		change_raw_material = goods:grapes
+	}
+	location:lom = {
+		change_raw_material = goods:grapes
+	}
+	location:luleburgaz = {
+		change_raw_material = goods:grapes
+	}
+	location:luoshan = {
+		change_raw_material = goods:grapes
+	}
+	location:luzhou = {
+		change_raw_material = goods:grapes
+	}
+	location:macon = {
+		change_raw_material = goods:grapes
+	}
+	location:mainz = {
+		change_raw_material = goods:grapes
+	}
+	location:manacor = {
+		change_raw_material = goods:grapes
+	}
+	location:maribor = {
+		change_raw_material = goods:grapes
+	}
+	location:marrakesh = {
+		change_raw_material = goods:grapes
+	}
+	location:meda = {
+		change_raw_material = goods:grapes
+	}
+	location:medias = {
+		change_raw_material = goods:grapes
+	}
+	location:melfi = {
+		change_raw_material = goods:grapes
+	}
+	location:mianzhu = {
+		change_raw_material = goods:grapes
+	}
+	location:modena = {
+		change_raw_material = goods:grapes
+	}
+	location:molevon = {
+		change_raw_material = goods:grapes
+	}
+	location:monforte_de_lemos = {
+		change_raw_material = goods:grapes
+	}
+	location:montauban = {
+		change_raw_material = goods:grapes
+	}
+	location:montreux = {
+		change_raw_material = goods:grapes
+	}
+	location:nancy = {
+		change_raw_material = goods:grapes
+	}
+	location:nantes = {
+		change_raw_material = goods:grapes
+	}
+	location:naples = {
+		change_raw_material = goods:grapes
+	}
+	location:nicosia_cyp = {
+		change_raw_material = goods:grapes
+	}
+	location:nis = {
+		change_raw_material = goods:grapes
+	}
+	location:novara = {
+		change_raw_material = goods:grapes
+	}
+	location:novo_mesto = {
+		change_raw_material = goods:grapes
+	}
+	location:nyon = {
+		change_raw_material = goods:grapes
+	}
+	location:orange = {
+		change_raw_material = goods:grapes
+	}
+	location:oreos = {
+		change_raw_material = goods:grapes
+	}
+	location:orhei = {
+		change_raw_material = goods:grapes
+	}
+	location:ourense = {
+		change_raw_material = goods:grapes
+	}
+	location:palestrina = {
+		change_raw_material = goods:grapes
+	}
+	location:palma_del_rio = {
+		change_raw_material = goods:grapes
+	}
+	location:passavant = {
+		change_raw_material = goods:grapes
+	}
+	location:patti = {
+		change_raw_material = goods:grapes
+	}
+	location:penafiel = {
+		change_raw_material = goods:grapes
+	}
+	location:perpignan = {
+		change_raw_material = goods:grapes
+	}
+	location:piacenza = {
+		change_raw_material = goods:grapes
+	}
+	location:pola = {
+		change_raw_material = goods:grapes
+	}
+	location:poligny = {
+		change_raw_material = goods:grapes
+	}
+	location:portel = {
+		change_raw_material = goods:grapes
+	}
+	location:prosek = {
+		change_raw_material = goods:grapes
+	}
+	location:qingxiang = {
+		change_raw_material = goods:grapes
+	}
+	location:qiongzhou = {
+		change_raw_material = goods:grapes
+	}
+	location:ras_ayn = {
+		change_raw_material = goods:grapes
+	}
+	location:reggioem = {
+		change_raw_material = goods:grapes
+	}
+	location:rimini = {
+		change_raw_material = goods:grapes
+	}
+	location:riverie = {
+		change_raw_material = goods:grapes
+	}
+	location:romans = {
+		change_raw_material = goods:grapes
+	}
+	location:romorantin = {
+		change_raw_material = goods:grapes
+	}
+	location:saintes = {
+		change_raw_material = goods:grapes
+	}
+	location:salo_ita = {
+		change_raw_material = goods:grapes
+	}
+	location:salvaterra = {
+		change_raw_material = goods:grapes
+	}
+	location:sandonnino = {
+		change_raw_material = goods:grapes
+	}
+	location:sansevero = {
+		change_raw_material = goods:grapes
+	}
+	location:santarcangelo = {
+		change_raw_material = goods:grapes
+	}
+	location:sarzana = {
+		change_raw_material = goods:grapes
+	}
+	location:saumur = {
+		change_raw_material = goods:grapes
+	}
+	location:settat = {
+		change_raw_material = goods:grapes
+	}
+	location:shaoxing = {
+		change_raw_material = goods:grapes
+	}
+	location:shkoder = {
+		change_raw_material = goods:grapes
+	}
+	location:shuyang = {
+		change_raw_material = goods:grapes
+	}
+	location:silli = {
+		change_raw_material = goods:grapes
+	}
+	location:sinjar = {
+		change_raw_material = goods:grapes
+	}
+	location:somaleh = {
+		change_raw_material = goods:grapes
+	}
+	location:somogyvar = {
+		change_raw_material = goods:grapes
+	}
+	location:sopron = {
+		change_raw_material = goods:grapes
+	}
+	location:speyer = {
+		change_raw_material = goods:grapes
+	}
+	location:st_jean_dangely = {
+		change_raw_material = goods:grapes
+	}
+	location:suruc = {
+		change_raw_material = goods:grapes
+	}
+	location:takestan = {
+		change_raw_material = goods:grapes
+	}
+	location:tarragona = {
+		change_raw_material = goods:grapes
+	}
+	location:telavi = {
+		change_raw_material = goods:grapes
+	}
+	location:theodoro = {
+		change_raw_material = goods:grapes
+	}
+	location:tolna = {
+		change_raw_material = goods:grapes
+	}
+	location:tomelloso = {
+		change_raw_material = goods:grapes
+	}
+	location:toro = {
+		change_raw_material = goods:grapes
+	}
+	location:tours = {
+		change_raw_material = goods:grapes
+	}
+	location:trancoso = {
+		change_raw_material = goods:grapes
+	}
+	location:trebinje = {
+		change_raw_material = goods:grapes
+	}
+	location:trier = {
+		change_raw_material = goods:grapes
+	}
+	location:trikala = {
+		change_raw_material = goods:grapes
+	}
+	location:tripolitsa = {
+		change_raw_material = goods:grapes
+	}
+	location:trnava = {
+		change_raw_material = goods:grapes
+	}
+	location:tsageri = {
+		change_raw_material = goods:grapes
+	}
+	location:tudela = {
+		change_raw_material = goods:grapes
+	}
+	location:urach = {
+		change_raw_material = goods:grapes
+	}
+	location:urla = {
+		change_raw_material = goods:grapes
+	}
+	location:valladolid = {
+		change_raw_material = goods:grapes
+	}
+	location:veliki_preslav = {
+		change_raw_material = goods:grapes
+	}
+	location:verona = {
+		change_raw_material = goods:grapes
+	}
+	location:vertus = {
+		change_raw_material = goods:grapes
+	}
+	location:viana = {
+		change_raw_material = goods:grapes
+	}
+	location:viana_do_castelo = {
+		change_raw_material = goods:grapes
+	}
+	location:villafranca_del_penedes = {
+		change_raw_material = goods:grapes
+	}
+	location:villarobledo = {
+		change_raw_material = goods:grapes
+	}
+	location:villemaur = {
+		change_raw_material = goods:grapes
+	}
+	location:villemur = {
+		change_raw_material = goods:grapes
+	}
+	location:vitry_en_pertois = {
+		change_raw_material = goods:grapes
+	}
+	location:viviers = {
+		change_raw_material = goods:grapes
+	}
+	location:wiener_neustadt = {
+		change_raw_material = goods:grapes
+	}
+	location:worms = {
+		change_raw_material = goods:grapes
+	}
+	location:wurzburg = {
+		change_raw_material = goods:grapes
+	}
+	location:xiaogan = {
+		change_raw_material = goods:grapes
+	}
+	location:xingzhong = {
+		change_raw_material = goods:grapes
+	}
+	location:xylokastro = {
+		change_raw_material = goods:grapes
+	}
+	location:yasukand = {
+		change_raw_material = goods:grapes
+	}
+	location:yuksekkum = {
+		change_raw_material = goods:grapes
+	}
+	location:zielona_gora = {
+		change_raw_material = goods:grapes
+	}
+}
+
+just_fruits_assign_legumes = {
+	location:mutumui = {
+		change_raw_material = goods:legumes
+	}
+	location:taungurung = {
+		change_raw_material = goods:legumes
+	}
+	location:bindjali = {
+		change_raw_material = goods:legumes
+	}
+}
+
+just_fruits_assign_livestock = {
+	location:yambina = {
+		change_raw_material = goods:livestock
+	}
+	location:wathaurong = {
+		change_raw_material = goods:livestock
+	}
+	location:farsala = {
+		change_raw_material = goods:livestock
+	}
+	location:el_alamein = {
+		change_raw_material = goods:livestock
+	}
+	location:argamakli_sarai = {
+		change_raw_material = goods:livestock
+	}
+	location:dire_dawa = {
+		change_raw_material = goods:livestock
+	}
+}
+
+just_fruits_assign_lumber = {
+	location:dangbon = {
+		change_raw_material = goods:lumber
+	}
+	location:orambul = {
+		change_raw_material = goods:lumber
+	}
+	location:balanggarra = {
+		change_raw_material = goods:lumber
+	}
+}
+
+just_fruits_assign_maize = {
+	location:deadose = {
+		change_raw_material = goods:maize
+	}
+	location:aays = {
+		change_raw_material = goods:maize
+	}
+	location:tanimuu = {
+		change_raw_material = goods:maize
+	}
+	location:sana_tx = {
+		change_raw_material = goods:maize
+	}
+	location:ahkwesasne = {
+		change_raw_material = goods:maize
+	}
+	location:ganatchio = {
+		change_raw_material = goods:maize
+	}
+	location:gaiman = {
+		change_raw_material = goods:maize
+	}
+}
+
+just_fruits_assign_mango = {
+	location:lyngngam = {
+		change_raw_material = goods:mango
+	}
+	location:barbakaabad = {
+		change_raw_material = goods:mango
+	}
+	location:patharkandi = {
+		change_raw_material = goods:mango
+	}
+	location:gidhaur = {
+		change_raw_material = goods:mango
+	}
+	location:gunupur = {
+		change_raw_material = goods:mango
+	}
+	location:jyotipur = {
+		change_raw_material = goods:mango
+	}
+	location:akola = {
+		change_raw_material = goods:mango
+	}
+	location:kalahasti = {
+		change_raw_material = goods:mango
+	}
+	location:manyakheta = {
+		change_raw_material = goods:mango
+	}
+	location:srigangapatna = {
+		change_raw_material = goods:mango
+	}
+	location:madgaon = {
+		change_raw_material = goods:mango
+	}
+	location:tenkasi = {
+		change_raw_material = goods:mango
+	}
+	location:kishi = {
+		change_raw_material = goods:mango
+	}
+	location:bansi = {
+		change_raw_material = goods:mango
+	}
+	location:nahil = {
+		change_raw_material = goods:mango
+	}
+	location:pinya = {
+		change_raw_material = goods:mango
+	}
+	location:cateel = {
+		change_raw_material = goods:mango
+	}
+	location:kuripan = {
+		change_raw_material = goods:mango
+	}
+	location:manahoro = {
+		change_raw_material = goods:mango
+	}
+	location:yaqay = {
+		change_raw_material = goods:mango
+	}
+	location:patpatar = {
+		change_raw_material = goods:mango
+	}
+	location:koiali = {
+		change_raw_material = goods:mango
+	}
+	location:baise = {
+		change_raw_material = goods:mango
+	}
+	location:moma = {
+		change_raw_material = goods:mango
+	}
+	location:dar_es_salaam = {
+		change_raw_material = goods:mango
+	}
+	location:kurki = {
+		change_raw_material = goods:mango
+	}
+	location:muhammad_tur = {
+		change_raw_material = goods:mango
+	}
+	location:naserpur = {
+		change_raw_material = goods:mango
+	}
+}
+
+just_fruits_assign_mediterranean_orchard = {
+	location:karahisar_i_teke = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:marmaris = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:murayghan = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:al_muthainiyah = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:ghumayqah = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:al_ula = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:az_zubayir = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:al_kharabah = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:bilghah = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:thadij = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:al_majazah = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:khamir = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:nizwa = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:baraqish = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:mikhlaf_al_hubishiyah = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:hayrabolu = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:akre = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:kirkuk = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:tal_afar = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:raqqa = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:dara = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:masyaf = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:tmimi = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:tarrana = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:ashmunayn = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:lleida = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:los_yebenes = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:alicante = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:zadian = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:urgench = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:firabr = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:anew = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:mashhad_rizeh = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:mazouna = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:el_bayadh = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:volubilis = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:thagia = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:tiznit = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:el_metemma = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:murt = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:hinglaj = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:bent = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:eqlid = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:marvast = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:beyza = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:shahabad_kerman = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:baghin = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:kandahar = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:zabol = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+	location:taif = {
+		change_raw_material = goods:mediterranean_orchard
+	}
+}
+
+just_fruits_assign_millet = {
+	location:bidwell = {
+		change_raw_material = goods:millet
+	}
+	location:bangarang = {
+		change_raw_material = goods:millet
+	}
+	location:porumamilla = {
+		change_raw_material = goods:millet
+	}
+	location:molangur = {
+		change_raw_material = goods:millet
+	}
+	location:debarq = {
+		change_raw_material = goods:millet
+	}
+	location:grindsted = {
+		change_raw_material = goods:millet
+	}
+}
+
+just_fruits_assign_olives = {
+	location:qurayyat_al_milh = {
+		change_raw_material = goods:olives
+	}
+	location:sabina = {
+		change_raw_material = goods:olives
+	}
+	location:assisi = {
+		change_raw_material = goods:olives
+	}
+	location:al_khums = {
+		change_raw_material = goods:olives
+	}
+	location:sbikha = {
+		change_raw_material = goods:olives
+	}
+}
+
+just_fruits_assign_pineapple = {
+	location:ariste = {
+		change_raw_material = goods:pineapple
+	}
+	location:sao_jose_pinhais = {
+		change_raw_material = goods:pineapple
+	}
+	location:cantagalo = {
+		change_raw_material = goods:pineapple
+	}
+	location:papayeca = {
+		change_raw_material = goods:pineapple
+	}
+	location:chuchures = {
+		change_raw_material = goods:pineapple
+	}
+	location:tariaca = {
+		change_raw_material = goods:pineapple
+	}
+	location:niyaj = {
+		change_raw_material = goods:pineapple
+	}
+	location:takuru_puku = {
+		change_raw_material = goods:pineapple
+	}
+	location:iscuande = {
+		change_raw_material = goods:pineapple
+	}
+	location:nirgua = {
+		change_raw_material = goods:pineapple
+	}
+	location:demerara = {
+		change_raw_material = goods:pineapple
+	}
+	location:waini = {
+		change_raw_material = goods:pineapple
+	}
+	location:iaremappo = {
+		change_raw_material = goods:pineapple
+	}
+	location:turuepano = {
+		change_raw_material = goods:pineapple
+	}
+	location:chayrama = {
+		change_raw_material = goods:pineapple
+	}
+	location:necocli = {
+		change_raw_material = goods:pineapple
+	}
+	location:jauregui = {
+		change_raw_material = goods:pineapple
+	}
+	location:yaros = {
+		change_raw_material = goods:pineapple
+	}
+	location:chivilco = {
+		change_raw_material = goods:pineapple
+	}
+	location:cutzamala = {
+		change_raw_material = goods:pineapple
+	}
+	location:calkini = {
+		change_raw_material = goods:pineapple
+	}
+	location:puctlan = {
+		change_raw_material = goods:pineapple
+	}
+	location:arua = {
+		change_raw_material = goods:pineapple
+	}
+	location:guayaquil = {
+		change_raw_material = goods:pineapple
+	}
+}
+
+just_fruits_assign_rice = {
+	location:lakhimpur = {
+		change_raw_material = goods:rice
+	}
+	location:nilakamberu = {
+		change_raw_material = goods:rice
+	}
+	location:adilabad = {
+		change_raw_material = goods:rice
+	}
+}
+
+just_fruits_assign_saffron = {
+	location:kerman = {
+		change_raw_material = goods:saffron
+	}
+}
+
+just_fruits_assign_silk = {
+	location:amorgos = {
+		change_raw_material = goods:silk
+	}
+	location:andritsaina = {
+		change_raw_material = goods:silk
+	}
+	location:peja = {
+		change_raw_material = goods:silk
+	}
+}
+
+just_fruits_assign_stone = {
+	location:zlotoryja = {
+		change_raw_material = goods:stone
+	}
+}
+
+just_fruits_assign_sugar = {
+	location:untari = {
+		change_raw_material = goods:sugar
+	}
+}
+
+just_fruits_assign_tamarind = {
+	location:sarangani = {
+		change_raw_material = goods:tamarind
+	}
+	location:santubong = {
+		change_raw_material = goods:tamarind
+	}
+	location:bengkalis = {
+		change_raw_material = goods:tamarind
+	}
+	location:mussul = {
+		change_raw_material = goods:tamarind
+	}
+	location:soyo = {
+		change_raw_material = goods:tamarind
+	}
+	location:fenoarivo_east = {
+		change_raw_material = goods:tamarind
+	}
+	location:antsohihy = {
+		change_raw_material = goods:tamarind
+	}
+	location:korientze = {
+		change_raw_material = goods:tamarind
+	}
+	location:somana = {
+		change_raw_material = goods:tamarind
+	}
+}
+
+just_fruits_assign_wheat = {
+	location:al_mundassah = {
+		change_raw_material = goods:wheat
+	}
+	location:al_ghazalah = {
+		change_raw_material = goods:wheat
+	}
+	location:laila = {
+		change_raw_material = goods:wheat
+	}
+	location:wehlau = {
+		change_raw_material = goods:wheat
+	}
+	location:sukhnah = {
+		change_raw_material = goods:wheat
+	}
+	location:haylan = {
+		change_raw_material = goods:wheat
+	}
+}
+
+just_fruits_assign_wild_game = {
+	location:waka_waka = {
+		change_raw_material = goods:wild_game
+	}
+	location:ngunawal = {
+		change_raw_material = goods:wild_game
+	}
+	location:wotjobaluk = {
+		change_raw_material = goods:wild_game
+	}
+	location:narrandera = {
+		change_raw_material = goods:wild_game
+	}
+}
+
+just_fruits_assign_wool = {
+	location:selkirk = {
+		change_raw_material = goods:wool
+	}
+}

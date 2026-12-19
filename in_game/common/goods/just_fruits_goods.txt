@@ -1,0 +1,497 @@
+﻿africa_orchard = {
+	method = farming
+	category = raw_material
+	color = goods_africa_orchard
+
+	food = 4
+	default_market_price = 1
+
+	transport_cost = 1
+
+	demand_add = {
+		peasants = 0.001
+		soldiers = 0.002
+		laborers = 0.0015
+		burghers = 0.025
+		clergy = 0.045
+		nobles = 0.045
+	}
+
+
+
+	climate_demand_modifier = {
+		arctic = 0
+		cold_arid = 0.5
+		tropical = 1.2
+		mediterranean = 1.4
+	}
+	no_demand_if_no_market_availability = yes
+	custom_tags = { african_origin_goods old_world_goods }
+}
+
+america_temperate_orchard = {
+	method = farming
+	category = raw_material
+	color = goods_america_temperate_orchard
+
+	food = 4
+	default_market_price = 1
+
+	transport_cost = 2
+
+	demand_add = {
+		peasants = 0.001
+		soldiers = 0.002
+		laborers = 0.0015
+		burghers = 0.025
+		clergy = 0.045
+		nobles = 0.045
+	}
+
+
+
+	climate_demand_modifier = {
+		arctic = 0
+		cold_arid = 0.5
+		tropical = 1.2
+		mediterranean = 1.4
+	}
+	no_demand_if_no_market_availability = yes
+	custom_tags = { american_origin_goods new_world_goods }
+}
+
+america_tropical_orchard = {
+	method = farming
+	category = raw_material
+	color = goods_america_tropical_orchard
+
+	food = 4
+	default_market_price = 3
+
+	transport_cost = 2
+
+	demand_add = {
+		peasants = 0.001
+		soldiers = 0.002
+		laborers = 0.0015
+		burghers = 0.025
+		clergy = 0.045
+		nobles = 0.045
+	}
+
+
+
+	climate_demand_modifier = {
+		arctic = 0
+		cold_arid = 0.5
+		tropical = 1.2
+		mediterranean = 1.4
+	}
+	wealth_impact_threshold = {
+		all = 0.75
+	}
+	no_demand_if_no_market_availability = yes
+	custom_tags = { american_origin_goods new_world_goods }
+}
+
+asia_tropical_orchard = {
+	method = farming
+	category = raw_material
+	color = goods_asia_tropical_orchard
+
+	food = 4
+	default_market_price = 3
+
+	transport_cost = 2
+
+	demand_add = {
+		peasants = 0.001
+		soldiers = 0.002
+		laborers = 0.0015
+		burghers = 0.025
+		clergy = 0.045
+		nobles = 0.045
+	}
+
+
+
+	climate_demand_modifier = {
+		arctic = 0
+		cold_arid = 0.5
+		tropical = 1.2
+		mediterranean = 1.4
+	}
+	wealth_impact_threshold = {
+		all = 0.75
+	}
+	no_demand_if_no_market_availability = yes
+	custom_tags = { asian_origin_goods old_world_goods }
+}
+
+banana = {
+	method = farming
+	category = raw_material
+	color = goods_banana
+
+	food = 4
+	default_market_price = 3
+
+	transport_cost = 2
+
+	demand_add = {
+		peasants = 0.001
+		soldiers = 0.002
+		laborers = 0.0015
+		burghers = 0.025
+		clergy = 0.045
+		nobles = 0.045
+	}
+
+
+
+	climate_demand_modifier = {
+		arctic = 0
+		cold_arid = 0.5
+		tropical = 1.2
+		mediterranean = 1.4
+	}
+	wealth_impact_threshold = {
+		all = 0.75
+	}
+	no_demand_if_no_market_availability = yes
+	custom_tags = { african_origin_goods asian_origin_goods old_world_goods }
+}
+
+citrus_orchard = {
+	method = farming
+	category = raw_material
+	color = goods_citrus_orchard
+
+	food = 4
+	default_market_price = 4
+
+	transport_cost = 2
+
+	demand_add = {
+		peasants = 0.001
+		soldiers = 0.002
+		laborers = 0.0015
+		burghers = 0.025
+		clergy = 0.045
+		nobles = 0.045
+	}
+
+
+
+	climate_demand_modifier = {
+		arctic = 0
+		cold_arid = 0.5
+		tropical = 1.2
+		mediterranean = 1.4
+	}
+	wealth_impact_threshold = {
+		all = 0.75
+	}
+	no_demand_if_no_market_availability = yes
+	custom_tags = { asian_origin_goods old_world_goods }
+}
+
+coconut = {
+	method = farming
+	category = raw_material
+	color = goods_coconut
+
+	food = 4
+	default_market_price = 2
+
+	transport_cost = 1
+
+	demand_add = {
+		peasants = 0.001
+		soldiers = 0.002
+		laborers = 0.0015
+		burghers = 0.025
+		clergy = 0.045
+		nobles = 0.045
+	}
+
+
+
+	climate_demand_modifier = {
+		arctic = 0
+		cold_arid = 0.5
+		tropical = 1.2
+		mediterranean = 1.4
+	}
+	no_demand_if_no_market_availability = yes
+	custom_tags = { asian_origin_goods old_world_goods }
+}
+
+datepalm = {
+	method = farming
+	category = raw_material
+	color = goods_datepalm
+
+	food = 4
+	default_market_price = 3
+
+	transport_cost = 2
+
+	demand_add = {
+		peasants = 0.001
+		soldiers = 0.002
+		laborers = 0.0015
+		burghers = 0.025
+		clergy = 0.045
+		nobles = 0.045
+	}
+
+
+
+	climate_demand_modifier = {
+		arctic = 0
+		cold_arid = 0.5
+		tropical = 1.2
+		mediterranean = 1.4
+	}
+	wealth_impact_threshold = {
+		all = 0.75
+	}
+	no_demand_if_no_market_availability = yes
+	custom_tags = { african_origin_goods asian_origin_goods old_world_goods }
+}
+
+eurasia_stonefruit_orchard = {
+	method = farming
+	category = raw_material
+	color = goods_eurasia_stonefruit_orchard
+
+	food = 4
+	default_market_price = 1
+
+	transport_cost = 2
+
+	demand_add = {
+		peasants = 0.001
+		soldiers = 0.002
+		laborers = 0.0015
+		burghers = 0.025
+		clergy = 0.045
+		nobles = 0.045
+	}
+
+
+
+	climate_demand_modifier = {
+		arctic = 0
+		cold_arid = 0.5
+		tropical = 1.2
+		mediterranean = 1.4
+	}
+	no_demand_if_no_market_availability = yes
+	custom_tags = { eurasian_origin_goods old_world_goods }
+}
+
+eurasia_temperate_orchard = {
+	method = farming
+	category = raw_material
+	color = goods_eurasia_temperate_orchard
+
+	food = 4
+	default_market_price = 1
+
+	transport_cost = 2
+
+	demand_add = {
+		peasants = 0.001
+		soldiers = 0.002
+		laborers = 0.0015
+		burghers = 0.025
+		clergy = 0.045
+		nobles = 0.045
+	}
+
+
+
+	climate_demand_modifier = {
+		arctic = 0
+		cold_arid = 0.5
+		tropical = 1.2
+		mediterranean = 1.4
+	}
+	no_demand_if_no_market_availability = yes
+	custom_tags = { eurasian_origin_goods old_world_goods }
+}
+
+grapes = {
+	method = farming
+	category = raw_material
+	color = goods_grapes
+
+	food = 4
+	default_market_price = 2
+
+	transport_cost = 1
+
+	demand_add = {
+		peasants = 0.001
+		soldiers = 0.002
+		laborers = 0.0015
+		burghers = 0.025
+		clergy = 0.045
+		nobles = 0.045
+	}
+
+
+
+	climate_demand_modifier = {
+		arctic = 0
+		cold_arid = 0.5
+		tropical = 1.2
+		mediterranean = 1.4
+	}
+	no_demand_if_no_market_availability = yes
+	custom_tags = { eurasian_origin_goods old_world_goods }
+}
+
+mango = {
+	method = farming
+	category = raw_material
+	color = goods_mango
+
+	food = 4
+	default_market_price = 4
+
+	transport_cost = 2
+
+	demand_add = {
+		peasants = 0.001
+		soldiers = 0.002
+		laborers = 0.0015
+		burghers = 0.025
+		clergy = 0.045
+		nobles = 0.045
+	}
+
+
+
+	climate_demand_modifier = {
+		arctic = 0
+		cold_arid = 0.5
+		tropical = 1.2
+		mediterranean = 1.4
+	}
+	wealth_impact_threshold = {
+		all = 0.75
+	}
+	no_demand_if_no_market_availability = yes
+	custom_tags = { asian_origin_goods old_world_goods }
+}
+
+mediterranean_orchard = {
+	method = farming
+	category = raw_material
+	color = goods_mediterranean_orchard
+
+	food = 4
+	default_market_price = 3
+
+	transport_cost = 1
+
+	demand_add = {
+		peasants = 0.001
+		soldiers = 0.002
+		laborers = 0.0015
+		burghers = 0.025
+		clergy = 0.045
+		nobles = 0.045
+	}
+
+
+
+	climate_demand_modifier = {
+		arctic = 0
+		cold_arid = 0.5
+		tropical = 1.2
+		mediterranean = 1.4
+	}
+	wealth_impact_threshold = {
+		all = 0.75
+	}
+	no_demand_if_no_market_availability = yes
+	custom_tags = { african_origin_goods eurasian_origin_goods old_world_goods }
+}
+
+pineapple = {
+	method = farming
+	category = raw_material
+	color = goods_pineapple
+
+	food = 4
+	default_market_price = 4
+
+	transport_cost = 1
+
+	demand_add = {
+		peasants = 0.001
+		soldiers = 0.002
+		laborers = 0.0015
+		burghers = 0.025
+		clergy = 0.045
+		nobles = 0.045
+	}
+
+
+
+	climate_demand_modifier = {
+		arctic = 0
+		cold_arid = 0.5
+		tropical = 1.2
+		mediterranean = 1.4
+	}
+	wealth_impact_threshold = {
+		all = 0.75
+	}
+	no_demand_if_no_market_availability = yes
+	custom_tags = { american_origin_goods new_world_goods }
+}
+
+tamarind = {
+	method = farming
+	category = raw_material
+	color = goods_tamarind
+
+	food = 4
+	default_market_price = 3
+
+	transport_cost = 1
+
+	demand_add = {
+		peasants = 0.001
+		soldiers = 0.002
+		laborers = 0.0015
+		burghers = 0.025
+		clergy = 0.045
+		nobles = 0.045
+	}
+
+
+
+	climate_demand_modifier = {
+		arctic = 0
+		cold_arid = 0.5
+		tropical = 1.2
+		mediterranean = 1.4
+	}
+	wealth_impact_threshold = {
+		all = 0.75
+	}
+	no_demand_if_no_market_availability = yes
+	custom_tags = { african_origin_goods asian_origin_goods old_world_goods }
+}
+
+INJECT:fruit = {
+	demand_add = {
+		all = 0
+	}
+}

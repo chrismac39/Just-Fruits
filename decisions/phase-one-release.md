@@ -1,0 +1,232 @@
+# Phase 1 release decisions
+
+Phase 1 implementation is complete. The RGO-placement overlay adds the custom
+raw goods used by the approved fruit review and assigns them at game start.
+The in-game playtest exposed a Qalyub startup-order collision: Just Goods'
+Limestone setter ran after Just Fruits' Citrus assignment. The generated
+package now reapplies every Just Fruits RGO assignment that conflicts with an
+installed Just Goods startup setter through the post-lobby hook. A fresh
+campaign confirmed the correction: Qalyub shows Limestone on the
+country-selection screen, then switches to Citrus after the campaign starts.
+Buildings, production methods, wineries, and broader economic balancing
+remain out of scope.
+
+## Approved locations
+
+The reviewed source of assignments is the [refreshed EU5 1.4.10 inventory](./fruit-location-review-1.4.10.md),
+built from EU5 1.4.10, Historical RGOs - Global 1.4, and Just Goods 1.1.0.
+The inventory has 769 effective vanilla-fruit locations and 760 populated
+proposals. The approved Just Fruits overlay contains 961 assignments: 759
+reviewed assignments, 18 additional location overrides, and 184 effective
+Wine-to-Grapes conversions:
+
+- The nine rows without a fruit proposal are handed to Just Tubers.
+- Fifinda's taro proposal is handed to Just Tubers.
+- All other populated proposals are implemented by Just Fruits.
+- Maiana Atoll is coconut in Just Fruits, superseding Just Tubers' taro
+  proposal when both mods are active.
+- Eighteen locations outside the effective vanilla-fruit inventory receive
+  explicit user-selected RGOs, replacing their effective input resources from
+  the installed vanilla, Historical RGOs - Global, and Just Goods source
+  stack:
+
+  | Location | EU5 ID | Assigned RGO | Effective input RGO |
+  |---|---|---|---|
+  | Cefalu | `cefalu` | Citrus Orchard | `lumber` |
+  | Cosenza | `cosenza` | Citrus Orchard | `lumber` |
+  | Scalea | `scalea` | Citrus Orchard | `lumber` |
+  | Reggiocal | `reggiocal` | Citrus Orchard | `cotton` |
+  | Syracuse | `syracuse` | Citrus Orchard | `sugar` |
+  | Salerno | `salerno` | Citrus Orchard | `medicaments` |
+  | Savona | `savona` | Citrus Orchard | `olives` |
+  | Vintimiglia | `ventimiglia` | Citrus Orchard | `olives` |
+  | Nabeul | `nabeul` | Citrus Orchard | `cotton` |
+  | Qalyub | `qalyub` | Citrus Orchard | `limestone` |
+  | Taif | `taif` | Xeric (`mediterranean_orchard`) | `wheat` |
+  | Sabu | `sabu` | Banana | `fish` |
+  | Sabt Bani Bishr | `sabt_bani_bishr` | Citrus Orchard | `stone` |
+  | Jalalabad | `jalalabad` | Citrus Orchard | `wheat` |
+  | Asadabad Kunar | `asadabad_kunar` | Citrus Orchard | `livestock` |
+  | Khost | `khost` | Citrus Orchard | `livestock` |
+  | Arua | `arua` | Pineapple | `lumber` |
+  | Guayaquil | `guayaquil` | Pineapple | `clay` |
+
+  Just Goods 1.1.0 has no startup setter for the 17 locations other than
+  Qalyub. Qalyub's effective input is `limestone` from a Just Goods startup
+  setter; the Global map template's `beeswax` assignment is superseded. The
+  country-selection screen shows Limestone before the post-lobby finalizer
+  switches Qalyub to Citrus after the campaign starts.
+- Thirteen proposals inside the generated fruit inventory are replaced by
+  explicit user decisions in the maintained configuration: Corfu changes
+  from Grapes to Citrus, Kharibta from Date Palm to Citrus, El Alamein from
+  Citrus to vanilla `livestock`, Habiyah and Al-Hawra to Date Palm, Al-Ula
+  and Zadian to Xeric (`mediterranean_orchard`), Al-Mundassah to vanilla
+  `wheat`, Kerman to vanilla `saffron`, Gaiman from Pineapple to vanilla
+  `maize`, Ariste from Neotropic to Pineapple, Coctu from Coconut to
+  Neotropic, and Iscuande from Coconut to Pineapple. The Livestock request
+  refers to El Alamein in Lower Egypt; Al-Bayda in Cyrenaica remains Citrus.
+- The Global map template contains 191 Wine assignments. Just Goods 1.1.0
+  changes seven of those at game start, so the overlay converts the remaining
+  184 effective Wine RGOs to Grapes and preserves those Just Goods
+  assignments: `arcos_de_la_frontera` to aromatics, `carinena` and `cortona`
+  to sulfur, `morella` to limestone, `mullheim` to antimony, `mykonos` to
+  obsidian, and `salacon` to aromatics. The build compares the configured
+  conversion locations against the installed Global map and Just Goods
+  startup setters.
+- The three Nile Delta locations carrying vanilla's `nile_delta_fruit_base`
+  modifier (Kharibta, Tarrana, and Ushmum-Tannah) have that modifier removed
+  at game start. Each receives a Just Fruits modifier granting +25% local
+  Citrus output and +25% local Xeric (`mediterranean_orchard`) output.
+
+The handoff list, map-review overrides, and overlay counts are recorded in
+[`phase-one-rgo-decisions.json`](../config/phase-one-rgo-decisions.json).
+Until Just Tubers implements its assignments, a Just-Fruits-only game leaves
+the ten handoff locations at their vanilla starting RGO. The recommended
+fruit-free playset includes Just Tubers; load Just Fruits after it so the
+approved coconut assignment at Maiana Atoll wins.
+
+## Goods and playtest economics
+
+The overlay introduces these 15 goods:
+
+`africa_orchard`, `america_temperate_orchard`, `america_tropical_orchard`,
+`asia_tropical_orchard`, `banana`, `citrus_orchard`, `coconut`, `datepalm`,
+`eurasia_stonefruit_orchard`, `eurasia_temperate_orchard`, `grapes`, `mango`,
+`mediterranean_orchard`, `pineapple`, and `tamarind`.
+
+## English display names
+
+The grouped goods use concise biogeographic or ecological labels; descriptions
+identify their representative crops. These labels do not change internal good
+IDs or RGO assignments.
+
+| Good ID | English display name |
+|---|---|
+| `africa_orchard` | Afrotropic |
+| `america_temperate_orchard` | Nearctic |
+| `america_tropical_orchard` | Neotropic |
+| `asia_tropical_orchard` | Paleotropic |
+| `eurasia_stonefruit_orchard` | Drupes |
+| `eurasia_temperate_orchard` | Palearctic |
+| `mediterranean_orchard` | Xeric |
+| `citrus_orchard` | Citrus |
+| `banana` | Banana |
+| `coconut` | Coconut |
+| `datepalm` | Dates |
+| `grapes` | Grapes |
+| `mango` | Mango |
+| `pineapple` | Pineapple |
+| `tamarind` | Tamarind |
+
+Tracked source files under `main_menu/localization/` provide the English strings
+for every supported locale under its matching `l_<locale>:` header. The build
+discovers locale IDs from the installed vanilla
+`main_menu/localization/<locale>/goods_l_<locale>.yml` files and verifies that
+the tracked files contain the expected keys and identical English fallback
+text. These are compatibility fallbacks, not translations.
+
+Each good uses its custom icon and larger illustration. The build also
+packages every game-ready DDS asset under `main_menu/gfx`, including the
+custom modifier artwork; PNG source images remain in the repository for
+editing. The economic baseline adapts the installed Just Goods Cheese
+definition while retaining the fruit goods' farming method, raw-material
+category, and per-good colors:
+
+- Food 4 for all 15 goods. Transport cost is 2 for American and Asian
+  Tropical Orchards, both Temperate Orchards, Eurasian Stone-Fruit Orchard,
+  Banana, Citrus Orchard, Date Palm, and Mango (matching vanilla Fruit).
+  African Orchard, Coconut, Grapes, Mediterranean Orchard, Pineapple, and
+  Tamarind have transport cost 1. All goods have explicit crop-specific
+  default market prices: 1 for African Orchard, American
+  Temperate Orchard, Eurasian Temperate Orchard, and Eurasian Stone-Fruit
+  Orchard; 2 for Coconut and Grapes; 3 for American and Asian Tropical
+  Orchards, Banana, Date Palm, Mediterranean Orchard, and Tamarind; and 4 for
+  Citrus Orchard, Mango, and Pineapple (matching vanilla Cocoa's base price).
+- Cheese's pop-group `demand_add` values: peasants 0.001, soldiers 0.002,
+  laborers 0.0015, burghers 0.025, clergy 0.045, and nobles 0.045.
+- Wealth-impact threshold `all = 0.75` applies to goods with a base price of
+  3 or higher. Goods priced below 3 have no `wealth_impact_threshold` block.
+- Each new fruit is added to the special `pop_demand` list with weight 1.
+- Vanilla `fruit` is retained for existing vanilla references, but its direct
+  population demand and special `pop_demand` weight are set to zero. All four
+  vanilla event special demands stop requesting generic `fruit` and substitute
+  the agreed Just Fruits goods at the vanilla Fruit weight:
+  - Lancaster's findings: Citrus Orchard 10.
+  - Frost Fair: Eurasia Temperate Orchard 3.
+  - The Experienced English Housekeeper: Eurasia Temperate Orchard, America
+    Temperate Orchard, and America Tropical Orchard 2 each. This demand
+    applies to Blackburn and any eligible colonial subject capital market, so
+    the anglosphere-focused basket is available in both.
+  - Cahokia's new traders: America Temperate Orchard 2.5.
+- The event-demand file also defines a visible `just_fruits_<good>_found`
+  special-demand basket of 5 for each of the 15 fruit goods, following Just
+  Goods' special-demand block structure. A yearly country pulse can trigger
+  one event per fruit and country after the country has discovered an area
+  containing that good; the event adds its 5-point demand to the capital
+  market for 36 months.
+- Lancaster's option B still requires a discovered Madagascar location whose
+  market produces a fruit good. The build reads the installed EU5
+  `in_game/events/DHE/flavor_ENG.txt` and `in_game/map_data/definitions.txt`,
+  derives the distinct Just Fruits goods assigned in `madagascar_region`, and
+  generates `in_game/events/0000_just_fruits_lancaster.txt` in the local package.
+  This early-loaded event definition preserves vanilla `flavor_eng.155` and
+  changes only its market-production check from vanilla `fruit` to an OR of
+  those Just Fruits goods (currently African Orchard, Banana, Citrus Orchard,
+  Coconut, Mango, and Tamarind). The build fails if the installed event no
+  longer has the expected single check or a Madagascar location lacks an
+  approved assignment. EU5 event files do not support database-entry `INJECT`
+  for modifying an event, so the generated file uses the documented
+  first-loaded duplicate-event technique; EU5 may log the duplicate event ID
+  as a benign warning. The project maintainer reports that Paradox Development
+  granted permission to redistribute this generated vanilla-derived event
+  block. Retain the written permission with release records. The build creates
+  this event in the local package from the installed EU5 source.
+
+The vanilla fruit climate-demand modifiers remain. All 15 goods also require
+market availability before generating pop demand. The Cheese category
+(`produced`) is intentionally not copied because these goods must remain
+RGO-eligible raw materials.
+
+Just Fruits also defines the goods' standard modifier types and icons, following
+the installed Just Goods definitions. This registers dynamic demand modifiers
+used by the age-specific demand curves.
+
+Origin tags use four historical-origin groups: `american_origin_goods`,
+`african_origin_goods`, `asian_origin_goods`, and `eurasian_origin_goods`.
+Multi-region crop groups carry multiple regional tags. Applicable
+`old_world_goods` or `new_world_goods` tags are retained for compatibility
+with existing game and mod triggers.
+
+Approved age-demand modifiers are added through `TRY_INJECT` patches to the
+six vanilla age definitions:
+
+- American Tropical Orchard, Asian Tropical Orchard, Banana, Date Palm,
+  Eurasian Stone-Fruit Orchard, Eurasian Temperate Orchard, Mediterranean
+  Orchard, and Tamarind use the vanilla tobacco curve:
+  `-0.75, -0.75, -0.25, +0.5, +1.0, +1.5`.
+- Citrus Orchard, Mango, and Pineapple use the same high cash-crop curve:
+  `+0.5, +1.0, +1.5, +2.0, +2.0, +2.0`.
+- African Orchard, American Temperate Orchard, Coconut, and Grapes have no
+  age modifier.
+
+Age modifiers are global for each good, as in vanilla tobacco. They also
+affect source-region demand whenever the good is available there; the market
+gate prevents demand only in markets without access. These are approved
+playtest assumptions, not a balance decision.
+
+## Playtest setup
+
+Build the standalone package with `npm run build:mod`; the validated output is
+written to `dist/just_fruits`. Copy that folder into the EU5 local mod directory
+and enable it after Historical RGOs - Global and Just Goods (including Just
+Goods' dependencies). Its start callback applies 961 assignments: 759
+reviewed locations, 18 additional map-review locations, and 184
+Wine-to-Grapes conversions. It also replaces the three Nile Delta Fruit
+modifiers with Citrus and Xeric bonuses. Start a fresh campaign to exercise
+the callbacks; the country-selection screen may show upstream Limestone at
+Qalyub, which should switch to Citrus after the campaign starts. Existing
+saves will not receive the initial assignments.
+
+When Just Tubers is added to the same playset, load Just Fruits after it so the
+approved coconut assignment at Maiana Atoll wins. No Workshop publishing is
+performed by build or validation.

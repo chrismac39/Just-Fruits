@@ -1,0 +1,95 @@
+﻿TRY_INJECT:age_1_traditions = {
+	goods_demand = {
+		global_america_tropical_orchard_pop_demand = -0.75
+		global_asia_tropical_orchard_pop_demand = -0.75
+		global_banana_pop_demand = -0.75
+		global_citrus_orchard_pop_demand = 0.5
+		global_datepalm_pop_demand = -0.75
+		global_eurasia_stonefruit_orchard_pop_demand = -0.75
+		global_eurasia_temperate_orchard_pop_demand = -0.75
+		global_mango_pop_demand = 0.5
+		global_mediterranean_orchard_pop_demand = -0.75
+		global_pineapple_pop_demand = 0.5
+		global_tamarind_pop_demand = -0.75
+	}
+}
+
+TRY_INJECT:age_2_renaissance = {
+	goods_demand = {
+		global_america_tropical_orchard_pop_demand = -0.75
+		global_asia_tropical_orchard_pop_demand = -0.75
+		global_banana_pop_demand = -0.75
+		global_citrus_orchard_pop_demand = 1
+		global_datepalm_pop_demand = -0.75
+		global_eurasia_stonefruit_orchard_pop_demand = -0.75
+		global_eurasia_temperate_orchard_pop_demand = -0.75
+		global_mango_pop_demand = 1
+		global_mediterranean_orchard_pop_demand = -0.75
+		global_pineapple_pop_demand = 1
+		global_tamarind_pop_demand = -0.75
+	}
+}
+
+TRY_INJECT:age_3_discovery = {
+	goods_demand = {
+		global_america_tropical_orchard_pop_demand = -0.25
+		global_asia_tropical_orchard_pop_demand = -0.25
+		global_banana_pop_demand = -0.25
+		global_citrus_orchard_pop_demand = 1.5
+		global_datepalm_pop_demand = -0.25
+		global_eurasia_stonefruit_orchard_pop_demand = -0.25
+		global_eurasia_temperate_orchard_pop_demand = -0.25
+		global_mango_pop_demand = 1.5
+		global_mediterranean_orchard_pop_demand = -0.25
+		global_pineapple_pop_demand = 1.5
+		global_tamarind_pop_demand = -0.25
+	}
+}
+
+TRY_INJECT:age_4_reformation = {
+	goods_demand = {
+		global_america_tropical_orchard_pop_demand = 0.5
+		global_asia_tropical_orchard_pop_demand = 0.5
+		global_banana_pop_demand = 0.5
+		global_citrus_orchard_pop_demand = 2
+		global_datepalm_pop_demand = 0.5
+		global_eurasia_stonefruit_orchard_pop_demand = 0.5
+		global_eurasia_temperate_orchard_pop_demand = 0.5
+		global_mango_pop_demand = 2
+		global_mediterranean_orchard_pop_demand = 0.5
+		global_pineapple_pop_demand = 2
+		global_tamarind_pop_demand = 0.5
+	}
+}
+
+TRY_INJECT:age_5_absolutism = {
+	goods_demand = {
+		global_america_tropical_orchard_pop_demand = 1
+		global_asia_tropical_orchard_pop_demand = 1
+		global_banana_pop_demand = 1
+		global_citrus_orchard_pop_demand = 2
+		global_datepalm_pop_demand = 1
+		global_eurasia_stonefruit_orchard_pop_demand = 1
+		global_eurasia_temperate_orchard_pop_demand = 1
+		global_mango_pop_demand = 2
+		global_mediterranean_orchard_pop_demand = 1
+		global_pineapple_pop_demand = 2
+		global_tamarind_pop_demand = 1
+	}
+}
+
+TRY_INJECT:age_6_revolutions = {
+	goods_demand = {
+		global_america_tropical_orchard_pop_demand = 1.5
+		global_asia_tropical_orchard_pop_demand = 1.5
+		global_banana_pop_demand = 1.5
+		global_citrus_orchard_pop_demand = 2
+		global_datepalm_pop_demand = 1.5
+		global_eurasia_stonefruit_orchard_pop_demand = 1.5
+		global_eurasia_temperate_orchard_pop_demand = 1.5
+		global_mango_pop_demand = 2
+		global_mediterranean_orchard_pop_demand = 1.5
+		global_pineapple_pop_demand = 2
+		global_tamarind_pop_demand = 1.5
+	}
+}

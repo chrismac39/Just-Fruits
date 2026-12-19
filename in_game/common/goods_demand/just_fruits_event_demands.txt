@@ -1,0 +1,126 @@
+﻿INJECT:eng_lancasters_findings = {
+	fruit = 0
+	citrus_orchard = 10
+}
+
+INJECT:frost_fair = {
+	fruit = 0
+	eurasia_temperate_orchard = 3
+}
+
+INJECT:the_experienced_english_housekeeper = {
+	fruit = 0
+	eurasia_temperate_orchard = 2
+	america_temperate_orchard = 2
+	america_tropical_orchard = 2
+}
+
+INJECT:chk_demand_of_new_traders = {
+	fruit = 0
+	america_temperate_orchard = 2.5
+}
+
+just_fruits_africa_orchard_found = {
+	africa_orchard = 5
+
+	hidden = no
+	category = special_demands
+}
+
+just_fruits_america_temperate_orchard_found = {
+	america_temperate_orchard = 5
+
+	hidden = no
+	category = special_demands
+}
+
+just_fruits_america_tropical_orchard_found = {
+	america_tropical_orchard = 5
+
+	hidden = no
+	category = special_demands
+}
+
+just_fruits_asia_tropical_orchard_found = {
+	asia_tropical_orchard = 5
+
+	hidden = no
+	category = special_demands
+}
+
+just_fruits_banana_found = {
+	banana = 5
+
+	hidden = no
+	category = special_demands
+}
+
+just_fruits_citrus_orchard_found = {
+	citrus_orchard = 5
+
+	hidden = no
+	category = special_demands
+}
+
+just_fruits_coconut_found = {
+	coconut = 5
+
+	hidden = no
+	category = special_demands
+}
+
+just_fruits_datepalm_found = {
+	datepalm = 5
+
+	hidden = no
+	category = special_demands
+}
+
+just_fruits_eurasia_stonefruit_orchard_found = {
+	eurasia_stonefruit_orchard = 5
+
+	hidden = no
+	category = special_demands
+}
+
+just_fruits_eurasia_temperate_orchard_found = {
+	eurasia_temperate_orchard = 5
+
+	hidden = no
+	category = special_demands
+}
+
+just_fruits_grapes_found = {
+	grapes = 5
+
+	hidden = no
+	category = special_demands
+}
+
+just_fruits_mango_found = {
+	mango = 5
+
+	hidden = no
+	category = special_demands
+}
+
+just_fruits_mediterranean_orchard_found = {
+	mediterranean_orchard = 5
+
+	hidden = no
+	category = special_demands
+}
+
+just_fruits_pineapple_found = {
+	pineapple = 5
+
+	hidden = no
+	category = special_demands
+}
+
+just_fruits_tamarind_found = {
+	tamarind = 5
+
+	hidden = no
+	category = special_demands
+}

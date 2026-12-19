@@ -1,0 +1,7 @@
+﻿just_fruits_nile_delta_orchard_bonus = {
+	game_data = {
+		category = location
+	}
+	local_citrus_orchard_output_modifier = 0.25
+	local_mediterranean_orchard_output_modifier = 0.25
+}

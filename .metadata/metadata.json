@@ -1,0 +1,14 @@
+{
+  "name": "RGO Expansion - Fruits",
+  "id": "just_fruits",
+  "version": "0.1.0",
+  "game_id": "eu5",
+  "supported_game_version": "1.4.*",
+  "short_description": "Phase 1 regional fruit and orchard RGO placements for EU5.",
+  "tags": [
+    "Gameplay",
+    "Map"
+  ],
+  "relationships": [],
+  "game_custom_data": {}
+}

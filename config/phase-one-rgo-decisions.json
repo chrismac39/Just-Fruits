@@ -1,0 +1,415 @@
+{
+  "version": 2,
+  "sourceInventory": "decisions/fruit-location-review-1.4.10.md",
+  "approvedProposalCount": 760,
+  "assignmentCount": 961,
+  "tuberHandoffs": [
+    {
+      "locationId": "biobio",
+      "good": "cassava"
+    },
+    {
+      "locationId": "sachchaa_mukku",
+      "good": "cassava"
+    },
+    {
+      "locationId": "lages",
+      "good": "cassava"
+    },
+    {
+      "locationId": "parnagua",
+      "good": "cassava"
+    },
+    {
+      "locationId": "biak",
+      "good": "taro"
+    },
+    {
+      "locationId": "ghari",
+      "good": "taro"
+    },
+    {
+      "locationId": "uvea_atoll",
+      "good": "taro"
+    },
+    {
+      "locationId": "savaii",
+      "good": "taro"
+    },
+    {
+      "locationId": "vauvau",
+      "good": "taro"
+    },
+    {
+      "locationId": "fifinda",
+      "good": "taro"
+    }
+  ],
+  "maianaAtoll": {
+    "locationId": "maiana_atoll",
+    "justFruitsGood": "coconut",
+    "supersededTuberProposal": "taro"
+  },
+  "locationOverrides": [
+    {
+      "locationId": "cefalu",
+      "good": "citrus_orchard",
+      "reason": "User-requested citrus addition after map review."
+    },
+    {
+      "locationId": "cosenza",
+      "good": "citrus_orchard",
+      "reason": "User-requested citrus addition after map review."
+    },
+    {
+      "locationId": "scalea",
+      "good": "citrus_orchard",
+      "reason": "User-requested citrus addition after map review."
+    },
+    {
+      "locationId": "reggiocal",
+      "good": "citrus_orchard",
+      "reason": "User-requested citrus addition after map review."
+    },
+    {
+      "locationId": "syracuse",
+      "good": "citrus_orchard",
+      "reason": "User-requested citrus addition after map review."
+    },
+    {
+      "locationId": "salerno",
+      "good": "citrus_orchard",
+      "reason": "User-requested citrus addition after map review; not assigned by Just Goods 1.1.0."
+    },
+    {
+      "locationId": "savona",
+      "good": "citrus_orchard",
+      "reason": "User-requested citrus addition after map review."
+    },
+    {
+      "locationId": "ventimiglia",
+      "good": "citrus_orchard",
+      "reason": "User-requested citrus addition after map review (spelled Vintimiggia in the request)."
+    },
+    {
+      "locationId": "nabeul",
+      "good": "citrus_orchard",
+      "reason": "User-requested citrus addition; replaces the installed cotton assignment."
+    },
+    {
+      "locationId": "qalyub",
+      "good": "citrus_orchard",
+      "reason": "User-requested citrus addition; supersedes Just Goods 1.1.0's game-start limestone assignment."
+    },
+    {
+      "locationId": "taif",
+      "good": "mediterranean_orchard",
+      "reason": "User-requested Xeric assignment; replaces vanilla wheat."
+    },
+    {
+      "locationId": "sabu",
+      "good": "banana",
+      "reason": "User-requested Banana assignment; replaces vanilla fish."
+    },
+    {
+      "locationId": "sabt_bani_bishr",
+      "good": "citrus_orchard",
+      "reason": "User-requested Citrus assignment for Sabt Bani Bishr; replaces vanilla stone."
+    },
+    {
+      "locationId": "jalalabad",
+      "good": "citrus_orchard",
+      "reason": "User-requested Citrus assignment; replaces vanilla wheat."
+    },
+    {
+      "locationId": "asadabad_kunar",
+      "good": "citrus_orchard",
+      "reason": "User-requested Citrus assignment; replaces vanilla livestock."
+    },
+    {
+      "locationId": "khost",
+      "good": "citrus_orchard",
+      "reason": "User-requested Citrus assignment; replaces vanilla livestock."
+    },
+    {
+      "locationId": "arua",
+      "good": "pineapple",
+      "reason": "User-requested Pineapple assignment; replaces vanilla lumber."
+    },
+    {
+      "locationId": "guayaquil",
+      "good": "pineapple",
+      "reason": "User-requested Pineapple assignment; replaces vanilla clay."
+    }
+  ],
+  "reviewedOverrides": [
+    {
+      "locationId": "corfu",
+      "expectedProposal": "grapes",
+      "good": "citrus_orchard",
+      "reason": "User-requested Citrus addition supersedes the reviewed Grapes proposal."
+    },
+    {
+      "locationId": "kharibta",
+      "expectedProposal": "datepalm",
+      "good": "citrus_orchard",
+      "reason": "User-requested Citrus addition supersedes the reviewed Date Palm proposal."
+    },
+    {
+      "locationId": "el_alamein",
+      "expectedProposal": "citrus_orchard",
+      "good": "livestock",
+      "reason": "User-requested Livestock assignment for the Egypt location in Lower Egypt."
+    },
+    {
+      "locationId": "habiyah",
+      "expectedProposal": "citrus_orchard",
+      "good": "datepalm",
+      "reason": "User-requested Date Palm assignment for Habiyah in Dawasir."
+    },
+    {
+      "locationId": "al_hawra",
+      "expectedProposal": "mango",
+      "good": "datepalm",
+      "reason": "User-requested Date Palm assignment for Al-Hawra."
+    },
+    {
+      "locationId": "al_ula",
+      "expectedProposal": "citrus_orchard",
+      "good": "mediterranean_orchard",
+      "reason": "User-requested Xeric assignment for Al-Ula."
+    },
+    {
+      "locationId": "al_mundassah",
+      "expectedProposal": "citrus_orchard",
+      "good": "wheat",
+      "reason": "User-requested Wheat assignment for Al-Mundassah."
+    },
+    {
+      "locationId": "kerman",
+      "expectedProposal": "citrus_orchard",
+      "good": "saffron",
+      "reason": "User-requested Saffron assignment for Kerman."
+    },
+    {
+      "locationId": "zadian",
+      "expectedProposal": "citrus_orchard",
+      "good": "mediterranean_orchard",
+      "reason": "User-requested Xeric assignment for Zadian."
+    },
+    {
+      "locationId": "gaiman",
+      "expectedProposal": "pineapple",
+      "good": "maize",
+      "reason": "User-requested Maize assignment for Gaiman in La Plata."
+    },
+    {
+      "locationId": "ariste",
+      "expectedProposal": "america_tropical_orchard",
+      "good": "pineapple",
+      "reason": "User-requested Pineapple assignment for Ariste."
+    },
+    {
+      "locationId": "coctu",
+      "expectedProposal": "coconut",
+      "good": "america_tropical_orchard",
+      "reason": "User-requested Neotropic assignment for Coctu."
+    },
+    {
+      "locationId": "iscuande",
+      "expectedProposal": "coconut",
+      "good": "pineapple",
+      "reason": "User-requested Pineapple assignment for Iscuande."
+    }
+  ],
+  "wineToGrapes": {
+    "sourceGood": "wine",
+    "targetGood": "grapes",
+    "locations": [
+      "agde",
+      "aire",
+      "akhisar",
+      "andravida",
+      "antalya",
+      "aqmecit_prybuzhzhya",
+      "arad",
+      "arezzo",
+      "asti",
+      "auneau",
+      "avallon",
+      "avellino",
+      "aydincik",
+      "aytos",
+      "baden",
+      "barbastro",
+      "beaugency",
+      "beaujeu",
+      "beaune",
+      "beirut",
+      "bekarlar",
+      "belfort",
+      "benauges",
+      "bergerac",
+      "bihar",
+      "bordeaux",
+      "bosa",
+      "brno",
+      "bruck_leitha",
+      "buda",
+      "buzau",
+      "casale",
+      "castellane",
+      "cesena",
+      "chalons_champagne",
+      "chambery",
+      "chania",
+      "chinchilla",
+      "cividale",
+      "cognac",
+      "constantia_bul",
+      "corleone",
+      "dashev",
+      "devol",
+      "dresden",
+      "focsani",
+      "frejus",
+      "gagi",
+      "gjakova",
+      "gourdon",
+      "goychay",
+      "gynaikokastro",
+      "hachberg",
+      "hatunsaray",
+      "haymana",
+      "hotalich",
+      "huoqiu",
+      "iasi",
+      "ilok",
+      "jorquera",
+      "jumilla",
+      "kaffa",
+      "kesan",
+      "khatunabad",
+      "kilis",
+      "kljuc",
+      "konstanz",
+      "korusi",
+      "krusevac",
+      "laguardia",
+      "lamego",
+      "lautrec",
+      "libourne",
+      "litomerice",
+      "livadeia",
+      "logrono",
+      "lom",
+      "luleburgaz",
+      "luoshan",
+      "luzhou",
+      "macon",
+      "mainz",
+      "manacor",
+      "maribor",
+      "marrakesh",
+      "meda",
+      "medias",
+      "melfi",
+      "mianzhu",
+      "modena",
+      "molevon",
+      "monforte_de_lemos",
+      "montauban",
+      "montreux",
+      "nancy",
+      "nantes",
+      "naples",
+      "nicosia_cyp",
+      "nis",
+      "novara",
+      "novo_mesto",
+      "nyon",
+      "orange",
+      "oreos",
+      "orhei",
+      "ourense",
+      "palestrina",
+      "palma_del_rio",
+      "passavant",
+      "patti",
+      "penafiel",
+      "perpignan",
+      "piacenza",
+      "pola",
+      "poligny",
+      "portel",
+      "prosek",
+      "qingxiang",
+      "qiongzhou",
+      "ras_ayn",
+      "reggioem",
+      "rimini",
+      "riverie",
+      "romans",
+      "romorantin",
+      "saintes",
+      "salo_ita",
+      "salvaterra",
+      "sandonnino",
+      "sansevero",
+      "santarcangelo",
+      "sarzana",
+      "saumur",
+      "settat",
+      "shaoxing",
+      "shkoder",
+      "shuyang",
+      "silli",
+      "sinjar",
+      "somaleh",
+      "somogyvar",
+      "sopron",
+      "speyer",
+      "st_jean_dangely",
+      "suruc",
+      "takestan",
+      "tarragona",
+      "telavi",
+      "theodoro",
+      "tolna",
+      "tomelloso",
+      "toro",
+      "tours",
+      "trancoso",
+      "trebinje",
+      "trier",
+      "trikala",
+      "tripolitsa",
+      "trnava",
+      "tsageri",
+      "tudela",
+      "urach",
+      "urla",
+      "valladolid",
+      "veliki_preslav",
+      "verona",
+      "vertus",
+      "viana",
+      "viana_do_castelo",
+      "villafranca_del_penedes",
+      "villarobledo",
+      "villemaur",
+      "villemur",
+      "vitry_en_pertois",
+      "viviers",
+      "wiener_neustadt",
+      "worms",
+      "wurzburg",
+      "xiaogan",
+      "xingzhong",
+      "xylokastro",
+      "yasukand",
+      "yuksekkum",
+      "zielona_gora"
+    ]
+  }
+}
