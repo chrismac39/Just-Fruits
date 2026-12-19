@@ -168,10 +168,10 @@ category, and per-good colors:
   approved assignment. EU5 event files do not support database-entry `INJECT`
   for modifying an event, so the generated file uses the documented
   first-loaded duplicate-event technique; EU5 may log the duplicate event ID
-  as a benign warning. Because this generated file contains a full
-  vanilla-derived event block, it remains package-only and is not mirrored into
-  tracked source. It is for local playtesting; verify redistribution
-  permissions before including it in a Workshop release.
+  as a benign warning. The project maintainer reports that Paradox Development
+  granted permission to redistribute this generated vanilla-derived event
+  block. Retain the written permission with release records. The build creates
+  this event in the local package from the installed EU5 source.
 
 The vanilla fruit climate-demand modifiers remain. All 15 goods also require
 market availability before generating pop demand. The Cheese category
